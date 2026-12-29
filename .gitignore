@@ -32,3 +32,21 @@ live/
 
 # Only the generated, silent demo is suitable for release.
 !examples/practice-train.webm
+
+# Session files and raw voice material stay local.
+BV1-*.json
+Private-playback-*.json
+Recorded*.csv
+Recorded*.json
+recorded*.csv
+recorded*.json
+*.pcm
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.onnx
+*.safetensors
+*.pt
+# Generated Piper "one two three" calibration with no caller content.
+!voice/Voice-check.wav

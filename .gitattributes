@@ -2,3 +2,5 @@
 *.json -text
 *.csv -text
 *.pdf binary
+*.wav binary
+*.npz binary
