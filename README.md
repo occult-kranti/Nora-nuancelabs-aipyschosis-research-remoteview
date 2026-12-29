@@ -4,7 +4,13 @@ An offline simulator and research toolkit for the Emma and Nora remote-viewing c
 
 **Live study status · 29 December 2026** — 200 matched targets planned, 400 replies required, **0 delivered**. The guest session reached a microphone block before prompt delivery. No measured hit rate or comparison between the personas exists. The simulation scripts have no connection to either product.
 
-## New replication and training-data review
+## Training on archived remote-viewing reports
+
+[Study and results](field/README.md) · [Download the offline viewer](https://github.com/occult-kranti/Nora-nuancelabs-aipyschosis-research-remoteview/raw/refs/heads/main/field/Remote-Viewing-Lab.html) · [All comparisons](field/run/) · [Reproduce training](field/reproduction.md) · [Papers](field/methods.md) · [Software review](field/tools.md)
+
+We used 230 published session sections across 70 projects. A model trained on 100 reports tried to match descriptions from the same project. Its BGE layer memorized even scrambled labels and lost 11 matches on held-out projects. Retaining more sensory words helped in two exploratory checks. This tests archive matching. The separate hidden-label run below uses synthetic scenes.
+
+## Synthetic replication and training-data review
 
 [Read the findings](replication/README.md) · [Download the interactive results](https://github.com/occult-kranti/Nora-nuancelabs-aipyschosis-research-remoteview/raw/refs/heads/main/replication/Scene-Replication.html) · [All 200 blind decisions](replication/run/blind-results.csv) · [Methods and papers](replication/literature.md) · [Run or verify locally](replication/reproduction.md)
 
