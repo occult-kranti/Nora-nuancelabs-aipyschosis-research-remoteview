@@ -2,7 +2,7 @@
 import csv, json, os, tempfile
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-page_file=Path(__file__).resolve().parents[1]/'Blind-Image-Lab.html'
+page_file=Path(os.environ.get("LAB_FILE",Path(__file__).resolve().parents[1]/"Blind-Image-Lab.html")).resolve()
 with tempfile.TemporaryDirectory() as folder, sync_playwright() as pw:
     root=Path(folder)
     options={'headless':True}
