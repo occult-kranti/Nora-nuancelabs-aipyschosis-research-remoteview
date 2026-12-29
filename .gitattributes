@@ -1,0 +1,4 @@
+# Preserve frozen JSON and CSV bytes on all platforms.
+*.json -text
+*.csv -text
+*.pdf binary
