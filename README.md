@@ -13,6 +13,12 @@ An offline simulator and research toolkit for the Emma and Nora remote-viewing c
 3. Open the results table to filter all hits or misses by script, instruction, code and category. **View** shows the target and selection. CSV and JSON exports cover all 400 rows regardless of the active filter.
 4. Before any real study read the [protocol](research/protocol.md). Use **Custody** on an independent offline device. Only the operator file goes to the person running the sessions. Give the judge only the masked ballot after reply lock. A second tab on the same device cannot enforce independence.
 
+## Motion example
+
+![Animated steam train practice card](examples/practice-train.gif)
+
+[Silent WebM example](examples/practice-train.webm) · [Export script](lab/export_motion.py). Both files show the same unassigned practice stimulus. The GIF encodes 24 frames at 100 ms each. Live video capture timing varies by browser.
+
 ## Results from software checks
 
 | Control | Observed hit rate | Expected | Interpretation |

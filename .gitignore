@@ -29,3 +29,6 @@ results-private.html
 study-vault.json
 source/
 live/
+
+# Only the generated, silent demo is suitable for release.
+!examples/practice-train.webm

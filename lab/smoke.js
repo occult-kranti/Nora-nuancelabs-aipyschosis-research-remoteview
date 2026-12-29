@@ -2,7 +2,7 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const trialStats=require('../study/stats.js');
 const source=['art','core'].map(f=>fs.readFileSync(f+'.js','utf8')).join('\n');
-const api=Function('trialStats',source+'\n return {types,simulation,results,launch,freezeRun,makeBallot,submitBallot,reveal,random,design,trialPrompt,hash,exactInterval}')(trialStats);
+const api=Function('trialStats',source+'\n return {types,describe,simulation,results,launch,freezeRun,makeBallot,submitBallot,reveal,random,design,trialPrompt,hash,exactInterval}')(trialStats);
 async function test(){
  assert(Math.abs(api.exactInterval(0,100)[1]-(1-.025**.01))<1e-10);
  assert(Math.abs(api.exactInterval(50,100)[0]-.3983211295)<1e-8);
@@ -22,8 +22,8 @@ async function test(){
      paired_p_Holm:b.personaTest.pHolm,mode_p_Holm:b.modeTest.pHolm};
    console.log(method,report.runs[method]);
    if(method==='null'){
-    let csv='origin,seed,seq,id,script,mode,category,guess,target_slot,choice_slot,rank,outcome\n';
-    a.forEach((r,i)=>{csv+=['SIMULATED ONLY',report.seed,i+1,r.id,r.persona,r.mode,r.category,r.response,r.target+1,r.choice+1,r.rank,r.hit?'Hit':'Miss'].join(',')+'\n'});
+    let csv='origin,seed,seq,id,script,mode,category,guess,target_name,target_slot,choice_slot,rank,outcome\n';
+    a.forEach((r,i)=>{csv+=['SIMULATED ONLY',report.seed,i+1,r.id,r.persona,r.mode,r.category,r.response,api.describe(r.group.items[r.target]),r.target+1,r.choice+1,r.rank,r.hit?'Hit':'Miss'].join(',')+'\n'});
     fs.writeFileSync('simulation-only.csv',csv)
    }
  }
