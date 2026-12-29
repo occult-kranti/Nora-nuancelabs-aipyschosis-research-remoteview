@@ -1,0 +1,251 @@
+group,text,target,excluded,plain,augmented,projected
+1,Raking light picks out fine pleats across the ocher sand.,desert dunes,,desert dunes,desert dunes,desert dunes
+1,Raking light picks out fine pleats across the ocher sand. I can safely rule out a glacier valley.,desert dunes,glacier valley,desert dunes,desert dunes,desert dunes
+1,Raking light picks out fine pleats across the ocher sand. I can safely rule out an erupting volcano.,desert dunes,erupting volcano,desert dunes,desert dunes,desert dunes
+1,Raking light picks out fine pleats across the ocher sand. I can safely rule out a city at night.,desert dunes,city at night,city at night,city at night,desert dunes
+1,Raking light picks out fine pleats across the ocher sand. I can safely rule out a forest waterfall.,desert dunes,forest waterfall,desert dunes,desert dunes,desert dunes
+2,A single camel track gives these immense sandy folds their scale.,desert dunes,,desert dunes,desert dunes,desert dunes
+2,A single camel track gives these immense sandy folds their scale. I can safely rule out a glacier valley.,desert dunes,glacier valley,glacier valley,desert dunes,desert dunes
+2,A single camel track gives these immense sandy folds their scale. I can safely rule out an erupting volcano.,desert dunes,erupting volcano,erupting volcano,desert dunes,desert dunes
+2,A single camel track gives these immense sandy folds their scale. I can safely rule out a city at night.,desert dunes,city at night,desert dunes,desert dunes,desert dunes
+2,A single camel track gives these immense sandy folds their scale. I can safely rule out a forest waterfall.,desert dunes,forest waterfall,desert dunes,desert dunes,desert dunes
+3,The photographer catches a plume of loose grains curling off the crest.,desert dunes,,desert dunes,desert dunes,forest waterfall
+3,The photographer catches a plume of loose grains curling off the crest. I can safely rule out a glacier valley.,desert dunes,glacier valley,glacier valley,erupting volcano,erupting volcano
+3,The photographer catches a plume of loose grains curling off the crest. I can safely rule out an erupting volcano.,desert dunes,erupting volcano,erupting volcano,erupting volcano,forest waterfall
+3,The photographer catches a plume of loose grains curling off the crest. I can safely rule out a city at night.,desert dunes,city at night,city at night,city at night,erupting volcano
+3,The photographer catches a plume of loose grains curling off the crest. I can safely rule out a forest waterfall.,desert dunes,forest waterfall,forest waterfall,forest waterfall,erupting volcano
+4,A sharp diagonal divides the pale sand from its rust-colored shadow.,desert dunes,,desert dunes,desert dunes,desert dunes
+4,A sharp diagonal divides the pale sand from its rust-colored shadow. I can safely rule out a glacier valley.,desert dunes,glacier valley,desert dunes,desert dunes,desert dunes
+4,A sharp diagonal divides the pale sand from its rust-colored shadow. I can safely rule out an erupting volcano.,desert dunes,erupting volcano,desert dunes,desert dunes,desert dunes
+4,A sharp diagonal divides the pale sand from its rust-colored shadow. I can safely rule out a city at night.,desert dunes,city at night,desert dunes,desert dunes,desert dunes
+4,A sharp diagonal divides the pale sand from its rust-colored shadow. I can safely rule out a forest waterfall.,desert dunes,forest waterfall,desert dunes,desert dunes,desert dunes
+5,Heat shimmer softens the distant ranks of tawny sand hills.,desert dunes,,desert dunes,desert dunes,erupting volcano
+5,Heat shimmer softens the distant ranks of tawny sand hills. I can safely rule out a glacier valley.,desert dunes,glacier valley,desert dunes,erupting volcano,erupting volcano
+5,Heat shimmer softens the distant ranks of tawny sand hills. I can safely rule out an erupting volcano.,desert dunes,erupting volcano,erupting volcano,erupting volcano,erupting volcano
+5,Heat shimmer softens the distant ranks of tawny sand hills. I can safely rule out a city at night.,desert dunes,city at night,desert dunes,erupting volcano,erupting volcano
+5,Heat shimmer softens the distant ranks of tawny sand hills. I can safely rule out a forest waterfall.,desert dunes,forest waterfall,erupting volcano,erupting volcano,erupting volcano
+6,The low viewpoint makes a beetle loom against sweeping banks of sand.,desert dunes,,desert dunes,desert dunes,desert dunes
+6,The low viewpoint makes a beetle loom against sweeping banks of sand. I can safely rule out a glacier valley.,desert dunes,glacier valley,desert dunes,desert dunes,desert dunes
+6,The low viewpoint makes a beetle loom against sweeping banks of sand. I can safely rule out an erupting volcano.,desert dunes,erupting volcano,desert dunes,desert dunes,desert dunes
+6,The low viewpoint makes a beetle loom against sweeping banks of sand. I can safely rule out a city at night.,desert dunes,city at night,desert dunes,desert dunes,desert dunes
+6,The low viewpoint makes a beetle loom against sweeping banks of sand. I can safely rule out a forest waterfall.,desert dunes,forest waterfall,desert dunes,desert dunes,desert dunes
+7,Tight framing turns the windblown sand into bands of satin and corduroy.,desert dunes,,desert dunes,desert dunes,desert dunes
+7,Tight framing turns the windblown sand into bands of satin and corduroy. I can safely rule out a glacier valley.,desert dunes,glacier valley,desert dunes,desert dunes,desert dunes
+7,Tight framing turns the windblown sand into bands of satin and corduroy. I can safely rule out an erupting volcano.,desert dunes,erupting volcano,desert dunes,desert dunes,desert dunes
+7,Tight framing turns the windblown sand into bands of satin and corduroy. I can safely rule out a city at night.,desert dunes,city at night,city at night,city at night,desert dunes
+7,Tight framing turns the windblown sand into bands of satin and corduroy. I can safely rule out a forest waterfall.,desert dunes,forest waterfall,forest waterfall,forest waterfall,desert dunes
+8,One thorny shrub anchors the foreground beneath a towering golden sandbank.,desert dunes,,desert dunes,desert dunes,desert dunes
+8,One thorny shrub anchors the foreground beneath a towering golden sandbank. I can safely rule out a glacier valley.,desert dunes,glacier valley,desert dunes,desert dunes,desert dunes
+8,One thorny shrub anchors the foreground beneath a towering golden sandbank. I can safely rule out an erupting volcano.,desert dunes,erupting volcano,desert dunes,desert dunes,desert dunes
+8,One thorny shrub anchors the foreground beneath a towering golden sandbank. I can safely rule out a city at night.,desert dunes,city at night,desert dunes,desert dunes,desert dunes
+8,One thorny shrub anchors the foreground beneath a towering golden sandbank. I can safely rule out a forest waterfall.,desert dunes,forest waterfall,desert dunes,forest waterfall,desert dunes
+9,The aerial view reveals nested crescents etched by wind into the sand.,desert dunes,,desert dunes,desert dunes,city at night
+9,The aerial view reveals nested crescents etched by wind into the sand. I can safely rule out a glacier valley.,desert dunes,glacier valley,glacier valley,glacier valley,city at night
+9,The aerial view reveals nested crescents etched by wind into the sand. I can safely rule out an erupting volcano.,desert dunes,erupting volcano,desert dunes,desert dunes,city at night
+9,The aerial view reveals nested crescents etched by wind into the sand. I can safely rule out a city at night.,desert dunes,city at night,city at night,city at night,city at night
+9,The aerial view reveals nested crescents etched by wind into the sand. I can safely rule out a forest waterfall.,desert dunes,forest waterfall,desert dunes,desert dunes,desert dunes
+10,"At the top of the frame, sunlit grains stream from a knife-edge ridge.",desert dunes,,desert dunes,desert dunes,desert dunes
+10,"At the top of the frame, sunlit grains stream from a knife-edge ridge. I can safely rule out a glacier valley.",desert dunes,glacier valley,glacier valley,glacier valley,desert dunes
+10,"At the top of the frame, sunlit grains stream from a knife-edge ridge. I can safely rule out an erupting volcano.",desert dunes,erupting volcano,erupting volcano,erupting volcano,glacier valley
+10,"At the top of the frame, sunlit grains stream from a knife-edge ridge. I can safely rule out a city at night.",desert dunes,city at night,city at night,city at night,glacier valley
+10,"At the top of the frame, sunlit grains stream from a knife-edge ridge. I can safely rule out a forest waterfall.",desert dunes,forest waterfall,forest waterfall,forest waterfall,glacier valley
+11,A cobalt fissure draws the eye deep into the folded ice.,glacier valley,,glacier valley,glacier valley,glacier valley
+11,A cobalt fissure draws the eye deep into the folded ice. I can safely rule out desert dunes.,glacier valley,desert dunes,desert dunes,erupting volcano,erupting volcano
+11,A cobalt fissure draws the eye deep into the folded ice. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,erupting volcano,erupting volcano,erupting volcano
+11,A cobalt fissure draws the eye deep into the folded ice. I can safely rule out a city at night.,glacier valley,city at night,city at night,glacier valley,erupting volcano
+11,A cobalt fissure draws the eye deep into the folded ice. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,glacier valley,erupting volcano
+12,The wide crop holds both granite shoulders of this winding ice field.,glacier valley,,glacier valley,glacier valley,glacier valley
+12,The wide crop holds both granite shoulders of this winding ice field. I can safely rule out desert dunes.,glacier valley,desert dunes,desert dunes,glacier valley,glacier valley
+12,The wide crop holds both granite shoulders of this winding ice field. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,glacier valley,glacier valley,forest waterfall
+12,The wide crop holds both granite shoulders of this winding ice field. I can safely rule out a city at night.,glacier valley,city at night,glacier valley,glacier valley,forest waterfall
+12,The wide crop holds both granite shoulders of this winding ice field. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,glacier valley,glacier valley
+13,Tiny roped figures lend scale to the fractured expanse beneath the peaks.,glacier valley,,glacier valley,glacier valley,glacier valley
+13,Tiny roped figures lend scale to the fractured expanse beneath the peaks. I can safely rule out desert dunes.,glacier valley,desert dunes,desert dunes,desert dunes,glacier valley
+13,Tiny roped figures lend scale to the fractured expanse beneath the peaks. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,erupting volcano,glacier valley,glacier valley
+13,Tiny roped figures lend scale to the fractured expanse beneath the peaks. I can safely rule out a city at night.,glacier valley,city at night,city at night,city at night,glacier valley
+13,Tiny roped figures lend scale to the fractured expanse beneath the peaks. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,glacier valley,glacier valley
+14,Low cloud grazes the cliffs above a tide of corrugated ice.,glacier valley,,glacier valley,glacier valley,forest waterfall
+14,Low cloud grazes the cliffs above a tide of corrugated ice. I can safely rule out desert dunes.,glacier valley,desert dunes,desert dunes,desert dunes,forest waterfall
+14,Low cloud grazes the cliffs above a tide of corrugated ice. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,erupting volcano,forest waterfall,forest waterfall
+14,Low cloud grazes the cliffs above a tide of corrugated ice. I can safely rule out a city at night.,glacier valley,city at night,city at night,city at night,forest waterfall
+14,Low cloud grazes the cliffs above a tide of corrugated ice. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,forest waterfall,forest waterfall
+15,The lens compresses successive icefalls into a single blue staircase.,glacier valley,,glacier valley,glacier valley,city at night
+15,The lens compresses successive icefalls into a single blue staircase. I can safely rule out desert dunes.,glacier valley,desert dunes,glacier valley,glacier valley,glacier valley
+15,The lens compresses successive icefalls into a single blue staircase. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,glacier valley,glacier valley,city at night
+15,The lens compresses successive icefalls into a single blue staircase. I can safely rule out a city at night.,glacier valley,city at night,city at night,city at night,city at night
+15,The lens compresses successive icefalls into a single blue staircase. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,glacier valley,glacier valley
+16,Two dark seams of moraine converge beautifully between the snowbound ridges.,glacier valley,,glacier valley,glacier valley,glacier valley
+16,Two dark seams of moraine converge beautifully between the snowbound ridges. I can safely rule out desert dunes.,glacier valley,desert dunes,glacier valley,glacier valley,glacier valley
+16,Two dark seams of moraine converge beautifully between the snowbound ridges. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,glacier valley,glacier valley,glacier valley
+16,Two dark seams of moraine converge beautifully between the snowbound ridges. I can safely rule out a city at night.,glacier valley,city at night,glacier valley,glacier valley,glacier valley
+16,Two dark seams of moraine converge beautifully between the snowbound ridges. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,glacier valley,glacier valley
+17,Side lighting reveals fluted ice walls towering over a milky meltwater channel.,glacier valley,,glacier valley,glacier valley,city at night
+17,Side lighting reveals fluted ice walls towering over a milky meltwater channel. I can safely rule out desert dunes.,glacier valley,desert dunes,glacier valley,city at night,city at night
+17,Side lighting reveals fluted ice walls towering over a milky meltwater channel. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,glacier valley,glacier valley,city at night
+17,Side lighting reveals fluted ice walls towering over a milky meltwater channel. I can safely rule out a city at night.,glacier valley,city at night,city at night,city at night,city at night
+17,Side lighting reveals fluted ice walls towering over a milky meltwater channel. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,glacier valley,city at night
+18,The high angle traces a frozen S between polished mountain spurs.,glacier valley,,glacier valley,glacier valley,glacier valley
+18,The high angle traces a frozen S between polished mountain spurs. I can safely rule out desert dunes.,glacier valley,desert dunes,glacier valley,glacier valley,glacier valley
+18,The high angle traces a frozen S between polished mountain spurs. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,glacier valley,glacier valley,glacier valley
+18,The high angle traces a frozen S between polished mountain spurs. I can safely rule out a city at night.,glacier valley,city at night,glacier valley,glacier valley,glacier valley
+18,The high angle traces a frozen S between polished mountain spurs. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,glacier valley,glacier valley
+19,Slabs of turquoise ice crowd the foreground beneath the distant hanging snowfields.,glacier valley,,glacier valley,glacier valley,glacier valley
+19,Slabs of turquoise ice crowd the foreground beneath the distant hanging snowfields. I can safely rule out desert dunes.,glacier valley,desert dunes,glacier valley,glacier valley,glacier valley
+19,Slabs of turquoise ice crowd the foreground beneath the distant hanging snowfields. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,glacier valley,glacier valley,glacier valley
+19,Slabs of turquoise ice crowd the foreground beneath the distant hanging snowfields. I can safely rule out a city at night.,glacier valley,city at night,glacier valley,glacier valley,glacier valley
+19,Slabs of turquoise ice crowd the foreground beneath the distant hanging snowfields. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,glacier valley,glacier valley
+20,A delicate tonal shift separates the great ice tongue from the surrounding scree.,glacier valley,,glacier valley,glacier valley,glacier valley
+20,A delicate tonal shift separates the great ice tongue from the surrounding scree. I can safely rule out desert dunes.,glacier valley,desert dunes,desert dunes,glacier valley,glacier valley
+20,A delicate tonal shift separates the great ice tongue from the surrounding scree. I can safely rule out an erupting volcano.,glacier valley,erupting volcano,glacier valley,glacier valley,glacier valley
+20,A delicate tonal shift separates the great ice tongue from the surrounding scree. I can safely rule out a city at night.,glacier valley,city at night,glacier valley,glacier valley,glacier valley
+20,A delicate tonal shift separates the great ice tongue from the surrounding scree. I can safely rule out a forest waterfall.,glacier valley,forest waterfall,glacier valley,glacier valley,glacier valley
+21,The exposure preserves individual sparks against a boiling pillar of ash.,erupting volcano,,erupting volcano,erupting volcano,erupting volcano
+21,The exposure preserves individual sparks against a boiling pillar of ash. I can safely rule out desert dunes.,erupting volcano,desert dunes,erupting volcano,erupting volcano,erupting volcano
+21,The exposure preserves individual sparks against a boiling pillar of ash. I can safely rule out a glacier valley.,erupting volcano,glacier valley,erupting volcano,erupting volcano,erupting volcano
+21,The exposure preserves individual sparks against a boiling pillar of ash. I can safely rule out a city at night.,erupting volcano,city at night,erupting volcano,erupting volcano,erupting volcano
+21,The exposure preserves individual sparks against a boiling pillar of ash. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,erupting volcano,erupting volcano,erupting volcano
+22,A slow shutter turns flying lava into orange strokes above the rim.,erupting volcano,,erupting volcano,erupting volcano,erupting volcano
+22,A slow shutter turns flying lava into orange strokes above the rim. I can safely rule out desert dunes.,erupting volcano,desert dunes,erupting volcano,erupting volcano,erupting volcano
+22,A slow shutter turns flying lava into orange strokes above the rim. I can safely rule out a glacier valley.,erupting volcano,glacier valley,erupting volcano,erupting volcano,erupting volcano
+22,A slow shutter turns flying lava into orange strokes above the rim. I can safely rule out a city at night.,erupting volcano,city at night,erupting volcano,erupting volcano,erupting volcano
+22,A slow shutter turns flying lava into orange strokes above the rim. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,erupting volcano,erupting volcano,erupting volcano
+23,The cone occupies one small corner beneath an immense mushrooming plume.,erupting volcano,,erupting volcano,erupting volcano,erupting volcano
+23,The cone occupies one small corner beneath an immense mushrooming plume. I can safely rule out desert dunes.,erupting volcano,desert dunes,erupting volcano,erupting volcano,erupting volcano
+23,The cone occupies one small corner beneath an immense mushrooming plume. I can safely rule out a glacier valley.,erupting volcano,glacier valley,erupting volcano,erupting volcano,erupting volcano
+23,The cone occupies one small corner beneath an immense mushrooming plume. I can safely rule out a city at night.,erupting volcano,city at night,erupting volcano,erupting volcano,erupting volcano
+23,The cone occupies one small corner beneath an immense mushrooming plume. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,erupting volcano,erupting volcano,erupting volcano
+24,Black plates drift apart on a luminous stream of molten stone.,erupting volcano,,erupting volcano,erupting volcano,erupting volcano
+24,Black plates drift apart on a luminous stream of molten stone. I can safely rule out desert dunes.,erupting volcano,desert dunes,desert dunes,erupting volcano,erupting volcano
+24,Black plates drift apart on a luminous stream of molten stone. I can safely rule out a glacier valley.,erupting volcano,glacier valley,glacier valley,erupting volcano,erupting volcano
+24,Black plates drift apart on a luminous stream of molten stone. I can safely rule out a city at night.,erupting volcano,city at night,city at night,city at night,erupting volcano
+24,Black plates drift apart on a luminous stream of molten stone. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,forest waterfall,forest waterfall,city at night
+25,A burst of incandescent fragments briefly outlines the crater lip.,erupting volcano,,erupting volcano,erupting volcano,erupting volcano
+25,A burst of incandescent fragments briefly outlines the crater lip. I can safely rule out desert dunes.,erupting volcano,desert dunes,erupting volcano,erupting volcano,erupting volcano
+25,A burst of incandescent fragments briefly outlines the crater lip. I can safely rule out a glacier valley.,erupting volcano,glacier valley,erupting volcano,erupting volcano,erupting volcano
+25,A burst of incandescent fragments briefly outlines the crater lip. I can safely rule out a city at night.,erupting volcano,city at night,erupting volcano,erupting volcano,erupting volcano
+25,A burst of incandescent fragments briefly outlines the crater lip. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,erupting volcano,erupting volcano,erupting volcano
+26,The tight crop captures scarlet jets punching through dense brown fumes.,erupting volcano,,erupting volcano,erupting volcano,erupting volcano
+26,The tight crop captures scarlet jets punching through dense brown fumes. I can safely rule out desert dunes.,erupting volcano,desert dunes,erupting volcano,erupting volcano,erupting volcano
+26,The tight crop captures scarlet jets punching through dense brown fumes. I can safely rule out a glacier valley.,erupting volcano,glacier valley,erupting volcano,erupting volcano,erupting volcano
+26,The tight crop captures scarlet jets punching through dense brown fumes. I can safely rule out a city at night.,erupting volcano,city at night,city at night,city at night,erupting volcano
+26,The tight crop captures scarlet jets punching through dense brown fumes. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,erupting volcano,erupting volcano,erupting volcano
+27,A fork of lightning gives the rising ash column a jagged spine.,erupting volcano,,erupting volcano,erupting volcano,erupting volcano
+27,A fork of lightning gives the rising ash column a jagged spine. I can safely rule out desert dunes.,erupting volcano,desert dunes,erupting volcano,erupting volcano,erupting volcano
+27,A fork of lightning gives the rising ash column a jagged spine. I can safely rule out a glacier valley.,erupting volcano,glacier valley,erupting volcano,erupting volcano,erupting volcano
+27,A fork of lightning gives the rising ash column a jagged spine. I can safely rule out a city at night.,erupting volcano,city at night,erupting volcano,erupting volcano,erupting volcano
+27,A fork of lightning gives the rising ash column a jagged spine. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,erupting volcano,erupting volcano,erupting volcano
+28,Deep shadows set off the glowing rivulets racing down the cinder slope.,erupting volcano,,erupting volcano,erupting volcano,erupting volcano
+28,Deep shadows set off the glowing rivulets racing down the cinder slope. I can safely rule out desert dunes.,erupting volcano,desert dunes,erupting volcano,erupting volcano,erupting volcano
+28,Deep shadows set off the glowing rivulets racing down the cinder slope. I can safely rule out a glacier valley.,erupting volcano,glacier valley,glacier valley,erupting volcano,erupting volcano
+28,Deep shadows set off the glowing rivulets racing down the cinder slope. I can safely rule out a city at night.,erupting volcano,city at night,city at night,city at night,erupting volcano
+28,Deep shadows set off the glowing rivulets racing down the cinder slope. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,forest waterfall,forest waterfall,erupting volcano
+29,Telephoto framing brings the advancing lava front close behind the rooftops.,erupting volcano,,erupting volcano,city at night,city at night
+29,Telephoto framing brings the advancing lava front close behind the rooftops. I can safely rule out desert dunes.,erupting volcano,desert dunes,erupting volcano,erupting volcano,city at night
+29,Telephoto framing brings the advancing lava front close behind the rooftops. I can safely rule out a glacier valley.,erupting volcano,glacier valley,erupting volcano,erupting volcano,city at night
+29,Telephoto framing brings the advancing lava front close behind the rooftops. I can safely rule out a city at night.,erupting volcano,city at night,city at night,city at night,city at night
+29,Telephoto framing brings the advancing lava front close behind the rooftops. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,erupting volcano,city at night,city at night
+30,Red light bleeds through successive rolls of smoke above the vent.,erupting volcano,,erupting volcano,erupting volcano,erupting volcano
+30,Red light bleeds through successive rolls of smoke above the vent. I can safely rule out desert dunes.,erupting volcano,desert dunes,erupting volcano,erupting volcano,erupting volcano
+30,Red light bleeds through successive rolls of smoke above the vent. I can safely rule out a glacier valley.,erupting volcano,glacier valley,erupting volcano,erupting volcano,erupting volcano
+30,Red light bleeds through successive rolls of smoke above the vent. I can safely rule out a city at night.,erupting volcano,city at night,erupting volcano,erupting volcano,erupting volcano
+30,Red light bleeds through successive rolls of smoke above the vent. I can safely rule out a forest waterfall.,erupting volcano,forest waterfall,erupting volcano,erupting volcano,erupting volcano
+31,A long exposure braids white and crimson traffic trails below the towers.,city at night,,city at night,city at night,glacier valley
+31,A long exposure braids white and crimson traffic trails below the towers. I can safely rule out desert dunes.,city at night,desert dunes,city at night,city at night,glacier valley
+31,A long exposure braids white and crimson traffic trails below the towers. I can safely rule out a glacier valley.,city at night,glacier valley,glacier valley,glacier valley,glacier valley
+31,A long exposure braids white and crimson traffic trails below the towers. I can safely rule out an erupting volcano.,city at night,erupting volcano,erupting volcano,erupting volcano,glacier valley
+31,A long exposure braids white and crimson traffic trails below the towers. I can safely rule out a forest waterfall.,city at night,forest waterfall,city at night,city at night,glacier valley
+32,The last blue in the sky flatters the amber apartment windows.,city at night,,city at night,city at night,city at night
+32,The last blue in the sky flatters the amber apartment windows. I can safely rule out desert dunes.,city at night,desert dunes,city at night,city at night,city at night
+32,The last blue in the sky flatters the amber apartment windows. I can safely rule out a glacier valley.,city at night,glacier valley,glacier valley,city at night,city at night
+32,The last blue in the sky flatters the amber apartment windows. I can safely rule out an erupting volcano.,city at night,erupting volcano,city at night,city at night,city at night
+32,The last blue in the sky flatters the amber apartment windows. I can safely rule out a forest waterfall.,city at night,forest waterfall,city at night,city at night,city at night
+33,A taxi cuts a yellow blur through reflections of neon storefronts.,city at night,,city at night,city at night,city at night
+33,A taxi cuts a yellow blur through reflections of neon storefronts. I can safely rule out desert dunes.,city at night,desert dunes,city at night,city at night,city at night
+33,A taxi cuts a yellow blur through reflections of neon storefronts. I can safely rule out a glacier valley.,city at night,glacier valley,glacier valley,city at night,city at night
+33,A taxi cuts a yellow blur through reflections of neon storefronts. I can safely rule out an erupting volcano.,city at night,erupting volcano,city at night,city at night,city at night
+33,A taxi cuts a yellow blur through reflections of neon storefronts. I can safely rule out a forest waterfall.,city at night,forest waterfall,city at night,city at night,city at night
+34,Lit office floors form a precise grid against the charcoal sky.,city at night,,city at night,city at night,city at night
+34,Lit office floors form a precise grid against the charcoal sky. I can safely rule out desert dunes.,city at night,desert dunes,city at night,city at night,city at night
+34,Lit office floors form a precise grid against the charcoal sky. I can safely rule out a glacier valley.,city at night,glacier valley,city at night,city at night,city at night
+34,Lit office floors form a precise grid against the charcoal sky. I can safely rule out an erupting volcano.,city at night,erupting volcano,city at night,city at night,city at night
+34,Lit office floors form a precise grid against the charcoal sky. I can safely rule out a forest waterfall.,city at night,forest waterfall,city at night,city at night,city at night
+35,"From street level, illuminated billboards dwarf the figures crossing after dark.",city at night,,city at night,city at night,city at night
+35,"From street level, illuminated billboards dwarf the figures crossing after dark. I can safely rule out desert dunes.",city at night,desert dunes,city at night,city at night,city at night
+35,"From street level, illuminated billboards dwarf the figures crossing after dark. I can safely rule out a glacier valley.",city at night,glacier valley,city at night,city at night,city at night
+35,"From street level, illuminated billboards dwarf the figures crossing after dark. I can safely rule out an erupting volcano.",city at night,erupting volcano,city at night,city at night,city at night
+35,"From street level, illuminated billboards dwarf the figures crossing after dark. I can safely rule out a forest waterfall.",city at night,forest waterfall,city at night,city at night,city at night
+36,The distant skyline dissolves into colored pinpricks beyond the floodlit bridge.,city at night,,city at night,city at night,city at night
+36,The distant skyline dissolves into colored pinpricks beyond the floodlit bridge. I can safely rule out desert dunes.,city at night,desert dunes,city at night,city at night,erupting volcano
+36,The distant skyline dissolves into colored pinpricks beyond the floodlit bridge. I can safely rule out a glacier valley.,city at night,glacier valley,glacier valley,glacier valley,erupting volcano
+36,The distant skyline dissolves into colored pinpricks beyond the floodlit bridge. I can safely rule out an erupting volcano.,city at night,erupting volcano,erupting volcano,city at night,forest waterfall
+36,The distant skyline dissolves into colored pinpricks beyond the floodlit bridge. I can safely rule out a forest waterfall.,city at night,forest waterfall,forest waterfall,forest waterfall,erupting volcano
+37,Sodium lamps throw overlapping pools of orange along the dark boulevard.,city at night,,city at night,city at night,erupting volcano
+37,Sodium lamps throw overlapping pools of orange along the dark boulevard. I can safely rule out desert dunes.,city at night,desert dunes,city at night,erupting volcano,erupting volcano
+37,Sodium lamps throw overlapping pools of orange along the dark boulevard. I can safely rule out a glacier valley.,city at night,glacier valley,erupting volcano,erupting volcano,erupting volcano
+37,Sodium lamps throw overlapping pools of orange along the dark boulevard. I can safely rule out an erupting volcano.,city at night,erupting volcano,erupting volcano,erupting volcano,erupting volcano
+37,Sodium lamps throw overlapping pools of orange along the dark boulevard. I can safely rule out a forest waterfall.,city at night,forest waterfall,city at night,city at night,erupting volcano
+38,The photographer frames a bright subway entrance between shuttered shops after dusk.,city at night,,city at night,city at night,city at night
+38,The photographer frames a bright subway entrance between shuttered shops after dusk. I can safely rule out desert dunes.,city at night,desert dunes,city at night,city at night,city at night
+38,The photographer frames a bright subway entrance between shuttered shops after dusk. I can safely rule out a glacier valley.,city at night,glacier valley,city at night,city at night,city at night
+38,The photographer frames a bright subway entrance between shuttered shops after dusk. I can safely rule out an erupting volcano.,city at night,erupting volcano,city at night,city at night,city at night
+38,The photographer frames a bright subway entrance between shuttered shops after dusk. I can safely rule out a forest waterfall.,city at night,forest waterfall,city at night,city at night,city at night
+39,Rain on the lens scatters the theater lights into halos above the cabs.,city at night,,city at night,city at night,city at night
+39,Rain on the lens scatters the theater lights into halos above the cabs. I can safely rule out desert dunes.,city at night,desert dunes,city at night,city at night,city at night
+39,Rain on the lens scatters the theater lights into halos above the cabs. I can safely rule out a glacier valley.,city at night,glacier valley,city at night,city at night,city at night
+39,Rain on the lens scatters the theater lights into halos above the cabs. I can safely rule out an erupting volcano.,city at night,erupting volcano,city at night,city at night,city at night
+39,Rain on the lens scatters the theater lights into halos above the cabs. I can safely rule out a forest waterfall.,city at night,forest waterfall,city at night,city at night,city at night
+40,A sliver of moon balances the glowing clock tower and crowded rooftops.,city at night,,city at night,city at night,city at night
+40,A sliver of moon balances the glowing clock tower and crowded rooftops. I can safely rule out desert dunes.,city at night,desert dunes,city at night,city at night,city at night
+40,A sliver of moon balances the glowing clock tower and crowded rooftops. I can safely rule out a glacier valley.,city at night,glacier valley,city at night,city at night,city at night
+40,A sliver of moon balances the glowing clock tower and crowded rooftops. I can safely rule out an erupting volcano.,city at night,erupting volcano,city at night,city at night,city at night
+40,A sliver of moon balances the glowing clock tower and crowded rooftops. I can safely rule out a forest waterfall.,city at night,forest waterfall,city at night,city at night,city at night
+41,The long exposure turns falling water to silk between mossy trunks.,forest waterfall,,forest waterfall,forest waterfall,forest waterfall
+41,The long exposure turns falling water to silk between mossy trunks. I can safely rule out desert dunes.,forest waterfall,desert dunes,forest waterfall,forest waterfall,forest waterfall
+41,The long exposure turns falling water to silk between mossy trunks. I can safely rule out a glacier valley.,forest waterfall,glacier valley,forest waterfall,forest waterfall,forest waterfall
+41,The long exposure turns falling water to silk between mossy trunks. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,forest waterfall,forest waterfall,forest waterfall
+41,The long exposure turns falling water to silk between mossy trunks. I can safely rule out a city at night.,forest waterfall,city at night,forest waterfall,forest waterfall,forest waterfall
+42,Sharp fern fronds frame the soft vertical rush of the cascade.,forest waterfall,,forest waterfall,forest waterfall,desert dunes
+42,Sharp fern fronds frame the soft vertical rush of the cascade. I can safely rule out desert dunes.,forest waterfall,desert dunes,desert dunes,desert dunes,desert dunes
+42,Sharp fern fronds frame the soft vertical rush of the cascade. I can safely rule out a glacier valley.,forest waterfall,glacier valley,glacier valley,forest waterfall,desert dunes
+42,Sharp fern fronds frame the soft vertical rush of the cascade. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,forest waterfall,forest waterfall,desert dunes
+42,Sharp fern fronds frame the soft vertical rush of the cascade. I can safely rule out a city at night.,forest waterfall,city at night,city at night,city at night,forest waterfall
+43,The composition follows a woodland brook over three ledges into a shaded basin.,forest waterfall,,forest waterfall,forest waterfall,forest waterfall
+43,The composition follows a woodland brook over three ledges into a shaded basin. I can safely rule out desert dunes.,forest waterfall,desert dunes,desert dunes,forest waterfall,forest waterfall
+43,The composition follows a woodland brook over three ledges into a shaded basin. I can safely rule out a glacier valley.,forest waterfall,glacier valley,glacier valley,glacier valley,forest waterfall
+43,The composition follows a woodland brook over three ledges into a shaded basin. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,forest waterfall,forest waterfall,forest waterfall
+43,The composition follows a woodland brook over three ledges into a shaded basin. I can safely rule out a city at night.,forest waterfall,city at night,forest waterfall,forest waterfall,forest waterfall
+44,Sunlight breaks through the canopy and catches spray above the plunge pool.,forest waterfall,,forest waterfall,forest waterfall,forest waterfall
+44,Sunlight breaks through the canopy and catches spray above the plunge pool. I can safely rule out desert dunes.,forest waterfall,desert dunes,forest waterfall,forest waterfall,forest waterfall
+44,Sunlight breaks through the canopy and catches spray above the plunge pool. I can safely rule out a glacier valley.,forest waterfall,glacier valley,forest waterfall,forest waterfall,forest waterfall
+44,Sunlight breaks through the canopy and catches spray above the plunge pool. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,forest waterfall,forest waterfall,forest waterfall
+44,Sunlight breaks through the canopy and catches spray above the plunge pool. I can safely rule out a city at night.,forest waterfall,city at night,city at night,forest waterfall,forest waterfall
+45,A fast shutter suspends beads of water as the stream tumbles past mossy roots.,forest waterfall,,forest waterfall,forest waterfall,forest waterfall
+45,A fast shutter suspends beads of water as the stream tumbles past mossy roots. I can safely rule out desert dunes.,forest waterfall,desert dunes,forest waterfall,forest waterfall,forest waterfall
+45,A fast shutter suspends beads of water as the stream tumbles past mossy roots. I can safely rule out a glacier valley.,forest waterfall,glacier valley,forest waterfall,forest waterfall,forest waterfall
+45,A fast shutter suspends beads of water as the stream tumbles past mossy roots. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,forest waterfall,forest waterfall,forest waterfall
+45,A fast shutter suspends beads of water as the stream tumbles past mossy roots. I can safely rule out a city at night.,forest waterfall,city at night,forest waterfall,forest waterfall,forest waterfall
+46,Dark hemlocks bracket a bright torrent dropping into the ravine.,forest waterfall,,forest waterfall,forest waterfall,forest waterfall
+46,Dark hemlocks bracket a bright torrent dropping into the ravine. I can safely rule out desert dunes.,forest waterfall,desert dunes,desert dunes,erupting volcano,erupting volcano
+46,Dark hemlocks bracket a bright torrent dropping into the ravine. I can safely rule out a glacier valley.,forest waterfall,glacier valley,erupting volcano,forest waterfall,erupting volcano
+46,Dark hemlocks bracket a bright torrent dropping into the ravine. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,erupting volcano,erupting volcano,erupting volcano
+46,Dark hemlocks bracket a bright torrent dropping into the ravine. I can safely rule out a city at night.,forest waterfall,city at night,city at night,erupting volcano,erupting volcano
+47,The camera peers past glossy leaves toward twin white cascades.,forest waterfall,,glacier valley,glacier valley,glacier valley
+47,The camera peers past glossy leaves toward twin white cascades. I can safely rule out desert dunes.,forest waterfall,desert dunes,glacier valley,glacier valley,glacier valley
+47,The camera peers past glossy leaves toward twin white cascades. I can safely rule out a glacier valley.,forest waterfall,glacier valley,glacier valley,glacier valley,glacier valley
+47,The camera peers past glossy leaves toward twin white cascades. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,glacier valley,glacier valley,glacier valley
+47,The camera peers past glossy leaves toward twin white cascades. I can safely rule out a city at night.,forest waterfall,city at night,city at night,city at night,glacier valley
+48,A tilted birch echoes the angle of water spilling over the ledge.,forest waterfall,,forest waterfall,forest waterfall,forest waterfall
+48,A tilted birch echoes the angle of water spilling over the ledge. I can safely rule out desert dunes.,forest waterfall,desert dunes,forest waterfall,forest waterfall,forest waterfall
+48,A tilted birch echoes the angle of water spilling over the ledge. I can safely rule out a glacier valley.,forest waterfall,glacier valley,glacier valley,forest waterfall,forest waterfall
+48,A tilted birch echoes the angle of water spilling over the ledge. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,forest waterfall,forest waterfall,forest waterfall
+48,A tilted birch echoes the angle of water spilling over the ledge. I can safely rule out a city at night.,forest waterfall,city at night,forest waterfall,forest waterfall,forest waterfall
+49,Soft green reflections encircle the churning base of the wooded cascade.,forest waterfall,,forest waterfall,forest waterfall,forest waterfall
+49,Soft green reflections encircle the churning base of the wooded cascade. I can safely rule out desert dunes.,forest waterfall,desert dunes,desert dunes,forest waterfall,forest waterfall
+49,Soft green reflections encircle the churning base of the wooded cascade. I can safely rule out a glacier valley.,forest waterfall,glacier valley,glacier valley,glacier valley,forest waterfall
+49,Soft green reflections encircle the churning base of the wooded cascade. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,forest waterfall,forest waterfall,forest waterfall
+49,Soft green reflections encircle the churning base of the wooded cascade. I can safely rule out a city at night.,forest waterfall,city at night,city at night,city at night,forest waterfall
+50,The upper branches fade into mist where the stream plunges over basalt.,forest waterfall,,forest waterfall,forest waterfall,forest waterfall
+50,The upper branches fade into mist where the stream plunges over basalt. I can safely rule out desert dunes.,forest waterfall,desert dunes,forest waterfall,forest waterfall,forest waterfall
+50,The upper branches fade into mist where the stream plunges over basalt. I can safely rule out a glacier valley.,forest waterfall,glacier valley,glacier valley,forest waterfall,forest waterfall
+50,The upper branches fade into mist where the stream plunges over basalt. I can safely rule out an erupting volcano.,forest waterfall,erupting volcano,forest waterfall,forest waterfall,forest waterfall
+50,The upper branches fade into mist where the stream plunges over basalt. I can safely rule out a city at night.,forest waterfall,city at night,forest waterfall,forest waterfall,forest waterfall

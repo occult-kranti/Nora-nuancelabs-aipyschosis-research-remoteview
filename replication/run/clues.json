@@ -1,0 +1,208 @@
+{
+  "train": [
+    [
+      "A tall cactus rises above smooth bands of ochre.",
+      "Low sunlight picks out fine grooves in the sand.",
+      "A dry scrub plant interrupts the nearest orange slope.",
+      "Pale edges separate broad curves of rust and gold.",
+      "A red flower sits on a thick green stalk.",
+      "The sandy surface steepens just below a rounded crest.",
+      "Long shadows fill the dips between banks of sand.",
+      "An upright stem branches low and turns sharply upward.",
+      "The bare hills fade from brown to apricot.",
+      "The sun hangs low over a sweep of sand.",
+      "A narrow strip of gold follows the highest hump.",
+      "Shallow ripples cover the ground around a cactus.",
+      "Loose grains collect around the bases of thick stems.",
+      "The foreground is dark red beneath an amber sky.",
+      "A small green column stands between much taller cacti.",
+      "Bands of sand overlap without any exposed stone.",
+      "A pale disk shows above a long curving ridge.",
+      "Sparse tufts of straw stand out against orange sand.",
+      "Only a few thick stalks break the smooth horizon.",
+      "Dark crescents mark the steep sides of low mounds."
+    ],
+    [
+      "A winding channel cuts through a field of snow.",
+      "The highest summit has a sharply pointed white cap.",
+      "Small fir trees line the edge of the ice.",
+      "Pale mountain faces rise beyond a bend in the river.",
+      "Scattered white flakes show against the dark pines.",
+      "A blue channel widens between banks of packed snow.",
+      "Dark rock shows through gaps in the white covering.",
+      "The snowy ground dips between steep walls of stone.",
+      "The river doubles back below a line of conifers.",
+      "A narrow band of trees crosses the mountain base.",
+      "Snow covers the branches nearest the winding channel.",
+      "A distant peak stands above several overlapping ridges.",
+      "Blue shadows cut across a smooth expanse of white.",
+      "The stream narrows toward a gap between snowy summits.",
+      "A row of pointed evergreens borders the white plain.",
+      "A long patch of ice follows the river bend.",
+      "The mountains have bare tips above the tree line.",
+      "Loose snow lies in streaks along the steepest faces.",
+      "A bright blue bend stands out below dark firs.",
+      "The slopes meet behind a broad sheet of ice."
+    ],
+    [
+      "An orange glow spreads from the open summit.",
+      "A thick column of smoke rises over black rock.",
+      "Red streaks branch down the sides of a mountain.",
+      "Sparks hang in arcs above the broad rim.",
+      "A dark cone stands against a sky of stars.",
+      "The lava divides into several narrow channels downhill.",
+      "Gray clouds bulge outward above a patch of fire.",
+      "An uneven crust covers the edges of the flow.",
+      "A thin yellow line runs through glowing red rock.",
+      "Smoke partly hides a bright disk in the sky.",
+      "Scattered hot fragments shine above the dark mountain.",
+      "The crater has a broad lip with orange edges.",
+      "A branching red trail reaches almost to the trees.",
+      "A dense plume bends away from the summit.",
+      "Amber sparks scatter across a mass of gray smoke.",
+      "The upper slopes are streaked with fresh lava.",
+      "A bright pool fills the opening between dark slopes.",
+      "A low row of pines crosses the black foothills.",
+      "A thin red fissure widens near the base.",
+      "The rising cloud is lit orange from below."
+    ],
+    [
+      "Rows of square lights cover the taller buildings.",
+      "Thin antennas extend above a line of flat roofs.",
+      "A pale moon hangs over the crowded waterfront.",
+      "Scattered windows glow pink and yellow across the river.",
+      "The tallest tower has only a few lights on.",
+      "Vertical reflections break into short bars on the water.",
+      "Dark buildings overlap against a sky full of stars.",
+      "A straight embankment separates the towers from their reflections.",
+      "Orange lights repeat in rows on a dark facade.",
+      "Some entire floors are dark between strips of light.",
+      "A thin mast stands above the nearest apartment block.",
+      "The roofs form an uneven series of square steps.",
+      "Small rectangles of color line the opposite bank.",
+      "The moon is brighter than the windows below it.",
+      "A dark tower blocks part of a lighter building.",
+      "Short pink streaks spread across the rippled surface.",
+      "A row of office blocks faces the dark harbor.",
+      "The closest roof cuts across several illuminated windows.",
+      "Separate bands of light run down the tallest structures.",
+      "Stars show through gaps between the blocky silhouettes."
+    ],
+    [
+      "A white stream drops over a broad rock ledge.",
+      "Dark trees crowd the upper edge of the cliff.",
+      "A pool of foam spreads beneath the falling stream.",
+      "Green moss covers the rocks beside a narrow drop.",
+      "The water spreads wider as it nears the pool.",
+      "Thin white streaks descend between thick patches of leaves.",
+      "A wet stone face rises behind the spray.",
+      "The stream disappears briefly behind a row of shrubs.",
+      "Dark trunks stand above a wide sheet of water.",
+      "A pale torrent pours straight down into green shallows.",
+      "White bubbles gather against the rocks below the ledge.",
+      "A channel between wooded banks ends in a drop.",
+      "Blue mist hangs near the base of the cliff.",
+      "The nearest leaves partly hide a patch of foam.",
+      "A broad stream splits around an outcrop of stone.",
+      "Pines rise beyond a deep pool with frothy edges.",
+      "The falling sheet is nearly clear along its sides.",
+      "Dark boulders frame a bright strip of rushing water.",
+      "A white splash marks the foot of the drop.",
+      "The rock wall is green wherever the spray reaches."
+    ]
+  ],
+  "dev": [
+    [
+      "An amber ridge curls around a patch of scrub.",
+      "The last sunlit crest is almost level with the cactus.",
+      "I see bare rippled slopes beyond a thorny stalk.",
+      "Fine grains form scalloped edges along a red bank."
+    ],
+    [
+      "The snowline runs well above the last conifers.",
+      "A white plain surrounds the long bend of a stream.",
+      "I see pointed summits behind a curtain of flakes.",
+      "Dark trees line both banks below a frozen slope."
+    ],
+    [
+      "Smoke thickens above the shallow bowl in the peak.",
+      "A red channel divides around a block of black rock.",
+      "I see sparks suspended just above a glowing opening.",
+      "The brightest streaks start high on a dark cone."
+    ],
+    [
+      "An unbroken line of buildings borders the dark water.",
+      "The highest antennas almost reach the edge of the moon.",
+      "I see colored rectangles repeated across the foreground ripples.",
+      "Most windows on the highest floor remain dark."
+    ],
+    [
+      "The cliff edge disappears behind wet hanging leaves.",
+      "A narrow stream widens into white strands as it drops.",
+      "I see froth caught on stones under the trees.",
+      "A pale sheet pours past a layer of moss."
+    ]
+  ],
+  "test": [
+    [
+      "Blunt upturned arms on a ribbed succulent.",
+      "Parallel furrows in drifts of tawny dust.",
+      "Prickly clumps amid undulating copper terrain.",
+      "A solitary yucca on a uniform buff incline.",
+      "Paired tracks in a drift of beige powder.",
+      "Alternating folds of tan and sienna.",
+      "A magenta bloom on a spiny pad.",
+      "Reddish swells with soft hollows between them."
+    ],
+    [
+      "Serrated spires encrusted with chalky frost.",
+      "A turquoise meander across an ivory basin.",
+      "Larches beneath crags dusted in powder.",
+      "Milky terraces along a serpentine meltwater course.",
+      "A flurry of sleet obscuring alpine pinnacles.",
+      "Violet crevasses in a slanted translucent shelf.",
+      "Crystalline clumps on the boughs of miniature spruces.",
+      "Braided meltwater amid heaps of fractured granite slabs."
+    ],
+    [
+      "Incandescent chunks ejected from a circular vent.",
+      "A scarlet core visible through a fractured shell.",
+      "Sooty fumes billowing from a gaping hole.",
+      "Charcoal plates with crimson seams between them.",
+      "Embers bursting above a rugged incline.",
+      "Purple vapor with a luminous underside.",
+      "A fan of flaming debris above a notch.",
+      "Vermilion rivulets zigzagging down a triangular flank."
+    ],
+    [
+      "Stacked stories with lamps in isolated rooms.",
+      "Hotel signs mirrored in the bay below.",
+      "Across the inlet, a grid of luminous panes.",
+      "Slim aerials on neighboring concrete terraces.",
+      "An ivory circle above unlit tenements.",
+      "Boxy outlines dotted with evenly spaced bulbs.",
+      "Silvery flecks beneath warehouses along the quay.",
+      "Balconies beneath an enormous billboard with fluorescent lettering."
+    ],
+    [
+      "Beads of moisture on glossy fern fronds.",
+      "A milky fan arcing into a turbulent basin.",
+      "Runoff spilling over a shelf fringed with vines.",
+      "A churning eddy directly beneath the brink.",
+      "Dangling creepers beside a silvery plunge.",
+      "Soft haze clinging to the dripping ivy.",
+      "Near the bottom, spume among tangled roots.",
+      "A continuous jet over slick slabs."
+    ]
+  ],
+  "neutral": [
+    "Some edges are easier to distinguish than others.",
+    "I notice the overall shape before the details.",
+    "The colors seem clearer on a second look.",
+    "I cannot judge the scale from this view.",
+    "My eye moves between the center and the margins.",
+    "I can make out shapes but no specific material.",
+    "The contrast is easier to judge than the texture.",
+    "I see slight differences in tone across the surface."
+  ]
+}

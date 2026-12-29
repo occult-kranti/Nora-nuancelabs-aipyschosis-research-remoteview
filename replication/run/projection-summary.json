@@ -1,0 +1,50 @@
+{
+  "rank": 5,
+  "groups": 50,
+  "energy": 0.8411396584143488,
+  "shared_word": 50,
+  "gallery_digest": "9b45dc0c88a6a0934f3774040030f7cf43ea44ef7b8e255145e1d4dc2ba77e11",
+  "train_digest": "3c976239457ad5d66facb9f102adb675d595dd9734335dea75119f66a6015295",
+  "plain": {
+    "clean_hits": 49,
+    "extension_hits": 133,
+    "decoy_selected": 62,
+    "all_four": 19,
+    "stable": 19,
+    "recovered": 0,
+    "lost": 0,
+    "difference": 0.0,
+    "bootstrap95": [
+      0.0,
+      0.0
+    ]
+  },
+  "augmented": {
+    "clean_hits": 48,
+    "extension_hits": 145,
+    "decoy_selected": 41,
+    "all_four": 26,
+    "stable": 26,
+    "recovered": 19,
+    "lost": 7,
+    "difference": 0.06,
+    "bootstrap95": [
+      0.01,
+      0.11
+    ]
+  },
+  "projected": {
+    "clean_hits": 39,
+    "extension_hits": 142,
+    "decoy_selected": 12,
+    "all_four": 33,
+    "stable": 40,
+    "recovered": 29,
+    "lost": 20,
+    "difference": 0.045,
+    "bootstrap95": [
+      -0.045,
+      0.135
+    ]
+  }
+}

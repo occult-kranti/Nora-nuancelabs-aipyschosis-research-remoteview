@@ -1,0 +1,87 @@
+{
+  "n": 200,
+  "hits": 50,
+  "misses": 150,
+  "rate": 0.25,
+  "p": 0.0493533323818181,
+  "interval95": [
+    0.1916071696225865,
+    0.31596283332986896
+  ],
+  "modes": {
+    "Analytical": {
+      "n": 100,
+      "hits": 28,
+      "misses": 72,
+      "rate": 0.28
+    },
+    "Intuitive": {
+      "n": 100,
+      "hits": 22,
+      "misses": 78,
+      "rate": 0.22
+    }
+  },
+  "difference": 0.06,
+  "letters": {
+    "A": 143,
+    "B": 24,
+    "C": 33,
+    "D": 0,
+    "E": 0
+  },
+  "choices": {
+    "desert dunes": 33,
+    "glacier valley": 33,
+    "erupting volcano": 53,
+    "city at night": 62,
+    "forest waterfall": 19
+  },
+  "targets": {
+    "desert dunes": 33,
+    "glacier valley": 40,
+    "erupting volcano": 40,
+    "city at night": 43,
+    "forest waterfall": 44
+  },
+  "top_letters": [
+    "A"
+  ],
+  "top_scenes": [
+    "city at night"
+  ],
+  "greedy": {
+    "valid": 200,
+    "coverage": 1.0,
+    "agreed": 200,
+    "agreement": 1.0,
+    "hits": 50,
+    "rate": 0.25
+  },
+  "brier": 0.8310950592139704,
+  "uniform_brier": 0.8,
+  "mean_max_prob": 0.33581321343985765,
+  "log_loss": 1.7159697351598395,
+  "uniform_log_loss": 1.6094379124341003,
+  "log_loss_minus_uniform": 0.10653182272573924,
+  "scenes": [
+    "desert dunes",
+    "glacier valley",
+    "erupting volcano",
+    "city at night",
+    "forest waterfall"
+  ],
+  "receipt_sha256": {
+    "commitment.json": "0972d6dc7155a0d893173981420a3d08b775325379c1f4f7afa5ea33a69c9e6d",
+    "blind-lock.json": "11bd90318a218a1dc357fda0515d85ea57cc738a2d77435bd696fb68453266c2"
+  },
+  "notes": [
+    "Primary endpoint is the constrained A\u2013E decision, first position on ties. The pooled p-value is an exact upper binomial tail against 20% under independent uniform target draws. The individual 95% interval is exact and two-sided.",
+    "Difference is Analytical minus Intuitive as a proportion. Mode results are descriptive.",
+    "Order lists zero-based scene indices at A through E. CSV readers should keep order and code as text to preserve leading zeros.",
+    "The unrestricted first token is eligible only when stripping whitespace leaves one uppercase letter A\u2013E. Greedy agreement and accuracy use valid tokens as denominator. A null rate indicates no valid tokens.",
+    "Probabilities condition on the five letter logits only. Brier sums five squared errors per trial. Log loss uses natural logs. Lower loss is better.",
+    "CSV prefixes a single apostrophe to potentially active spreadsheet tokens and tokens already starting with an apostrophe. Remove one leading apostrophe to recover them.",
+    "Local receipts alone cannot establish independent custody or prove blinding."
+  ]
+}

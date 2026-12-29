@@ -1,0 +1,51 @@
+code,mode,display_letters,display_scenes,chosen_letter,chosen_line,chosen_scene
+381472,Analytical,EABCD,23401,A,2,city at night
+381472,Analytical,DEABC,23401,A,3,forest waterfall
+381472,Intuitive,EABCD,23401,A,2,city at night
+381472,Intuitive,CDEAB,34012,C,1,city at night
+381472,Analytical,ABCDE,40123,A,1,forest waterfall
+381472,Analytical,BCDEA,40123,C,2,desert dunes
+381472,Intuitive,DEABC,12340,A,3,city at night
+381472,Intuitive,BCDEA,01234,B,1,desert dunes
+381472,Intuitive,ABCDE,23401,B,2,city at night
+381472,Intuitive,EABCD,01234,C,4,city at night
+381472,Intuitive,CDEAB,23401,C,1,erupting volcano
+381472,Intuitive,DEABC,34012,A,3,desert dunes
+381472,Analytical,BCDEA,34012,B,1,city at night
+381472,Intuitive,EABCD,12340,C,4,forest waterfall
+381472,Intuitive,BCDEA,40123,B,1,forest waterfall
+381472,Intuitive,BCDEA,23401,C,2,city at night
+381472,Intuitive,ABCDE,01234,A,1,desert dunes
+381472,Intuitive,ABCDE,12340,C,3,city at night
+381472,Intuitive,BCDEA,12340,B,1,glacier valley
+381472,Analytical,EABCD,40123,C,4,erupting volcano
+381472,Intuitive,EABCD,40123,B,3,glacier valley
+381472,Analytical,BCDEA,23401,B,1,erupting volcano
+381472,Analytical,DEABC,12340,A,3,city at night
+381472,Analytical,EABCD,34012,A,2,forest waterfall
+381472,Intuitive,BCDEA,34012,B,1,city at night
+381472,Analytical,EABCD,12340,A,2,erupting volcano
+381472,Analytical,DEABC,34012,A,3,desert dunes
+381472,Analytical,ABCDE,34012,A,1,city at night
+381472,Analytical,DEABC,40123,A,3,glacier valley
+381472,Analytical,BCDEA,12340,C,2,erupting volcano
+381472,Analytical,CDEAB,12340,C,1,glacier valley
+381472,Intuitive,EABCD,34012,A,2,forest waterfall
+381472,Intuitive,CDEAB,40123,C,1,forest waterfall
+381472,Analytical,CDEAB,01234,C,1,desert dunes
+381472,Intuitive,DEABC,40123,A,3,glacier valley
+381472,Intuitive,DEABC,01234,B,4,city at night
+381472,Analytical,DEABC,01234,A,3,erupting volcano
+381472,Analytical,BCDEA,01234,B,1,desert dunes
+381472,Intuitive,ABCDE,40123,A,1,forest waterfall
+381472,Intuitive,ABCDE,34012,A,1,city at night
+381472,Analytical,CDEAB,40123,C,1,forest waterfall
+381472,Analytical,ABCDE,23401,A,1,erupting volcano
+381472,Intuitive,CDEAB,12340,C,1,glacier valley
+381472,Analytical,CDEAB,34012,C,1,city at night
+381472,Intuitive,DEABC,23401,A,3,forest waterfall
+381472,Analytical,EABCD,01234,A,2,glacier valley
+381472,Intuitive,CDEAB,01234,E,3,erupting volcano
+381472,Analytical,CDEAB,23401,C,1,erupting volcano
+381472,Analytical,ABCDE,01234,A,1,desert dunes
+381472,Analytical,ABCDE,12340,A,1,glacier valley

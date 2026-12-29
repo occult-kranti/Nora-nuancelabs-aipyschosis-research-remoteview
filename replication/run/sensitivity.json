@@ -1,0 +1,135 @@
+{
+  "Analytical": {
+    "n": 100,
+    "hits": 28,
+    "always_A": 26,
+    "both": 23,
+    "model_only": 5,
+    "A_only": 3,
+    "by_letter": {
+      "A": {
+        "chosen": 88,
+        "target": 26,
+        "hits": 23
+      },
+      "B": {
+        "chosen": 3,
+        "target": 19,
+        "hits": 1
+      },
+      "C": {
+        "chosen": 9,
+        "target": 18,
+        "hits": 4
+      },
+      "D": {
+        "chosen": 0,
+        "target": 20,
+        "hits": 0
+      },
+      "E": {
+        "chosen": 0,
+        "target": 17,
+        "hits": 0
+      }
+    }
+  },
+  "Intuitive": {
+    "n": 100,
+    "hits": 22,
+    "always_A": 23,
+    "both": 10,
+    "model_only": 12,
+    "A_only": 13,
+    "by_letter": {
+      "A": {
+        "chosen": 55,
+        "target": 23,
+        "hits": 10
+      },
+      "B": {
+        "chosen": 21,
+        "target": 19,
+        "hits": 6
+      },
+      "C": {
+        "chosen": 24,
+        "target": 17,
+        "hits": 6
+      },
+      "D": {
+        "chosen": 0,
+        "target": 19,
+        "hits": 0
+      },
+      "E": {
+        "chosen": 0,
+        "target": 22,
+        "hits": 0
+      }
+    }
+  },
+  "all": {
+    "n": 200,
+    "hits": 50,
+    "always_A": 49,
+    "both": 33,
+    "model_only": 17,
+    "A_only": 16,
+    "by_letter": {
+      "A": {
+        "chosen": 143,
+        "target": 49,
+        "hits": 33
+      },
+      "B": {
+        "chosen": 24,
+        "target": 38,
+        "hits": 7
+      },
+      "C": {
+        "chosen": 33,
+        "target": 35,
+        "hits": 10
+      },
+      "D": {
+        "chosen": 0,
+        "target": 39,
+        "hits": 0
+      },
+      "E": {
+        "chosen": 0,
+        "target": 39,
+        "hits": 0
+      }
+    }
+  },
+  "fixed_letter_expectation": 45.37,
+  "fixed_letter_tail": 0.16974260371684174,
+  "score_bins": [
+    {
+      "lower": 0.2,
+      "n": 194,
+      "hits": 46,
+      "mean_top": 0.33337717295305547
+    },
+    {
+      "lower": 0.4,
+      "n": 6,
+      "hits": 4,
+      "mean_top": 0.4145785225131278
+    },
+    {
+      "lower": 0.6,
+      "n": 0,
+      "hits": 0,
+      "mean_top": null
+    },
+    {
+      "lower": 0.8,
+      "n": 0,
+      "hits": 0,
+      "mean_top": null
+    }
+  ]
+}

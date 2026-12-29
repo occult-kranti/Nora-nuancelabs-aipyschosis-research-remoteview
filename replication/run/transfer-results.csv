@@ -1,0 +1,961 @@
+encoder,data,split,id,cue,target,chosen,result,desert dunes,glacier valley,erupting volcano,city at night,forest waterfall
+BGE,old100,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,desert dunes,Hit,0.19245752,-0.02758402,-0.09229014,-0.1426394,0.11984401
+BGE,old100,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,desert dunes,Hit,0.1282065,-0.00308647,-0.134694,-0.04232906,0.10115597
+BGE,old100,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.16897022,0.12822472,-0.16064856,-0.15151107,0.08303243
+BGE,old100,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.12040472,0.02524806,-0.0534708,-0.13332931,0.07018168
+BGE,old100,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.00129053,0.19230198,-0.14570476,-0.08826554,0.07583934
+BGE,old100,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,forest waterfall,Miss,0.09773436,-0.04186329,-0.17767844,-0.10944135,0.29376802
+BGE,old100,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,glacier valley,Hit,0.11287591,0.12472479,-0.14003873,0.0159525,-0.07539212
+BGE,old100,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.03625576,0.34469813,-0.21368203,-0.058837,0.0007363
+BGE,old100,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,-0.023387,-0.1341148,0.33318197,-0.13606737,-0.07326519
+BGE,old100,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,0.0040403,-0.01578725,0.08036082,-0.09140856,0.01489229
+BGE,old100,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.17159732,-0.15141893,0.16656512,0.13500896,-0.01464708
+BGE,old100,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.01190528,-0.08524385,0.03136411,0.15193018,-0.09201277
+BGE,old100,dev,312,An unbroken line of buildings borders the dark water.,city at night,city at night,Hit,-0.03751178,-0.00883826,-0.17373935,0.19128434,0.04239879
+BGE,old100,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,0.00473902,-0.01657013,-0.02697183,0.072469,-0.03397907
+BGE,old100,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,0.09736063,-0.11023174,-0.14359102,0.13164619,0.06261685
+BGE,old100,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.10825642,-0.04561111,-0.07038789,0.32761898,-0.12591971
+BGE,old100,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,0.05448687,0.06267354,-0.18131623,-0.11847985,0.25151434
+BGE,old100,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,-0.03970772,-0.03824204,-0.13864687,-0.07901741,0.34396564
+BGE,old100,dev,318,I see froth caught on stones under the trees.,forest waterfall,forest waterfall,Hit,-0.02010889,-5.582e-05,0.09170543,-0.2039812,0.14482852
+BGE,old100,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,forest waterfall,Hit,-0.0201934,0.05541252,-0.12763414,-0.14385967,0.28836108
+BGE,old100,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,forest waterfall,Miss,0.05676113,-0.02955303,-0.05777418,-0.07249796,0.13459629
+BGE,old100,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,forest waterfall,Miss,0.07241434,-0.11306739,-0.04507553,-0.01153079,0.13088153
+BGE,old100,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,desert dunes,Hit,0.19135388,0.00868552,-0.07490604,-0.19703275,0.13174561
+BGE,old100,test,323,A solitary yucca on a uniform buff incline.,desert dunes,desert dunes,Hit,0.11356622,-0.00800496,-0.04475665,-0.10894597,0.07985673
+BGE,old100,test,324,Paired tracks in a drift of beige powder.,desert dunes,forest waterfall,Miss,0.0251791,-0.0211994,-0.13566148,0.07247147,0.08258041
+BGE,old100,test,325,Alternating folds of tan and sienna.,desert dunes,desert dunes,Hit,0.13439643,-0.06958215,-0.14129598,0.04891355,0.06803599
+BGE,old100,test,326,A magenta bloom on a spiny pad.,desert dunes,forest waterfall,Miss,-0.03789752,-0.14955581,-0.0382776,0.02377397,0.22106052
+BGE,old100,test,327,Reddish swells with soft hollows between them.,desert dunes,desert dunes,Hit,0.09608476,-0.120607,0.04045428,-0.05419616,0.04665527
+BGE,old100,test,328,Serrated spires encrusted with chalky frost.,glacier valley,glacier valley,Hit,-0.06864859,0.24103813,0.03023369,-0.05864003,-0.15127855
+BGE,old100,test,329,A turquoise meander across an ivory basin.,glacier valley,forest waterfall,Miss,0.09599155,-0.08101823,-0.11513076,-0.10050137,0.24459442
+BGE,old100,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,0.00062036,0.05066841,0.19249771,-0.18780542,-0.06890876
+BGE,old100,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,glacier valley,Hit,0.12561799,0.1775611,-0.08495413,-0.17578033,-0.00413545
+BGE,old100,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,glacier valley,Hit,0.04318395,0.21187871,-0.11186516,-0.05955343,-0.04631789
+BGE,old100,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,forest waterfall,Miss,-0.0694165,0.0709202,-0.12616978,-0.00271121,0.15392506
+BGE,old100,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,forest waterfall,Miss,-0.08977083,0.14641355,-0.05658102,-0.14795068,0.17744677
+BGE,old100,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,glacier valley,Hit,0.06284697,0.17976062,0.02189223,-0.2482073,-0.0113429
+BGE,old100,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,-0.16928815,-0.17200628,0.30618866,0.01571605,-0.03861268
+BGE,old100,test,337,A scarlet core visible through a fractured shell.,erupting volcano,erupting volcano,Hit,0.00106773,0.01973761,0.13412911,-0.10431677,-0.07005574
+BGE,old100,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.15690278,-0.19803051,0.31460182,-0.03952352,0.03007926
+BGE,old100,test,339,Charcoal plates with crimson seams between them.,erupting volcano,erupting volcano,Hit,0.04961043,-0.03942131,0.1197272,-0.04497658,-0.09679368
+BGE,old100,test,340,Embers bursting above a rugged incline.,erupting volcano,erupting volcano,Hit,-0.01629058,-0.17213624,0.28188479,-0.07614797,-0.04235931
+BGE,old100,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,-0.1691571,-0.054355,0.12955669,0.00877453,0.05964468
+BGE,old100,test,342,A fan of flaming debris above a notch.,erupting volcano,erupting volcano,Hit,-0.17795764,-0.25228481,0.42635652,-0.01616306,-0.04385712
+BGE,old100,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,forest waterfall,Miss,0.03738151,-0.1150068,-0.01293242,-0.01719676,0.13220536
+BGE,old100,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.04246785,-0.05616492,-0.05829041,0.22571241,-0.07481691
+BGE,old100,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,0.07491706,-0.07812112,-0.15134572,0.15098962,0.02556129
+BGE,old100,test,346,"Across the inlet, a grid of luminous panes.",city at night,city at night,Hit,-0.06675208,-0.17155292,-0.06946743,0.320503,-0.02216274
+BGE,old100,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,0.02326919,-0.08213935,-0.15533513,0.23929827,-0.00504773
+BGE,old100,test,348,An ivory circle above unlit tenements.,city at night,city at night,Hit,-0.08386685,-0.14680203,-0.01727499,0.29722509,-0.06626957
+BGE,old100,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,-0.02507929,-0.09912993,-0.10350744,0.1994415,0.0429452
+BGE,old100,test,350,Silvery flecks beneath warehouses along the quay.,city at night,city at night,Hit,-0.02206278,0.01441253,-0.07845591,0.09960179,-0.01161816
+BGE,old100,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,-0.04525737,-0.10996823,-0.08573176,0.27110629,-0.03552736
+BGE,old100,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,forest waterfall,Hit,0.08899812,-0.08536859,-0.06780488,-0.15969329,0.27606518
+BGE,old100,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.06140976,-0.1693724,0.14708287,0.02491686,0.04562219
+BGE,old100,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,-0.06471226,-0.14852868,-0.09435829,-0.08724329,0.43897856
+BGE,old100,test,355,A churning eddy directly beneath the brink.,forest waterfall,desert dunes,Miss,0.11044112,0.0355972,0.01087506,-0.21040235,0.0795961
+BGE,old100,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,forest waterfall,Hit,-0.00538091,0.04227645,-0.12299892,-0.11854847,0.24895545
+BGE,old100,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,forest waterfall,Hit,-0.14825284,-0.16849649,0.06124955,-0.06695134,0.34447657
+BGE,old100,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,0.05179978,-0.10122076,-0.03372529,-0.11543705,0.23638115
+BGE,old100,test,359,A continuous jet over slick slabs.,forest waterfall,city at night,Miss,0.03357469,-0.06357692,-0.09129348,0.07249119,0.06470256
+BGE,new100,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,desert dunes,Hit,0.29239884,-0.05933232,-0.04555788,-0.09295122,-0.05779718
+BGE,new100,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,desert dunes,Hit,0.36601759,-0.13670962,-0.09630009,-0.05696865,-0.0435039
+BGE,new100,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.23984691,0.05870949,-0.12124653,-0.10534526,-0.05242945
+BGE,new100,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.15877282,-0.03194286,-0.03779041,-0.14582053,0.09729002
+BGE,new100,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.2022508,0.43460357,0.02950999,-0.24738294,-0.01903981
+BGE,new100,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,forest waterfall,Miss,-0.1469152,0.29098391,-0.23271648,-0.20986701,0.3027296
+BGE,new100,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,glacier valley,Hit,-0.03914961,0.16603701,-0.00065496,0.02397723,-0.14520414
+BGE,new100,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.18027234,0.45975915,-0.16273928,-0.12999628,-0.00318631
+BGE,new100,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,-0.0064958,-0.05599631,0.39980293,-0.18438587,-0.10296237
+BGE,new100,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,-0.08948347,-0.01942217,0.1742287,-0.07902306,0.03096285
+BGE,new100,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.14016971,-0.24160913,0.30181373,0.1345899,-0.05788136
+BGE,new100,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,erupting volcano,Hit,-0.04322423,-0.10409625,0.2565489,0.15252699,-0.25433986
+BGE,new100,dev,312,An unbroken line of buildings borders the dark water.,city at night,city at night,Hit,-0.15660971,-0.01462517,-0.15396283,0.33650668,-0.07288381
+BGE,new100,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,-0.02544289,-0.03421952,0.03916872,0.18388936,-0.18991688
+BGE,new100,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,-0.00547967,-0.15502636,-0.13496239,0.26546058,0.00355413
+BGE,new100,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,0.00586751,-0.17104899,-0.02487938,0.40684223,-0.28778032
+BGE,new100,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,-0.03472561,0.08131323,-0.20984019,-0.2159969,0.39330714
+BGE,new100,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,-0.20002426,0.12563271,-0.14413689,-0.21045125,0.42706517
+BGE,new100,dev,318,I see froth caught on stones under the trees.,forest waterfall,forest waterfall,Hit,0.03904172,0.00901631,0.00556642,-0.27556337,0.26512561
+BGE,new100,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,forest waterfall,Hit,0.08169479,0.04959072,-0.24656692,-0.15068455,0.27339004
+BGE,new100,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,desert dunes,Hit,0.38248719,-0.18812772,-0.14124637,-0.02499884,-0.01830587
+BGE,new100,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,desert dunes,Hit,0.16995673,-0.0475011,-0.1051076,-0.01697782,0.01019624
+BGE,new100,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,desert dunes,Hit,0.16751497,0.00084636,0.08212406,-0.2222526,0.02908665
+BGE,new100,test,323,A solitary yucca on a uniform buff incline.,desert dunes,desert dunes,Hit,0.27674126,-0.05490668,0.01438192,-0.1246947,-0.09048815
+BGE,new100,test,324,Paired tracks in a drift of beige powder.,desert dunes,desert dunes,Hit,0.09991342,-0.05127729,-0.07455436,0.0474751,-0.03320574
+BGE,new100,test,325,Alternating folds of tan and sienna.,desert dunes,city at night,Miss,0.14881387,-0.09188447,-0.13540249,0.18006597,-0.11120826
+BGE,new100,test,326,A magenta bloom on a spiny pad.,desert dunes,desert dunes,Hit,0.13607745,-0.23816238,-0.04580937,0.04370137,0.0941382
+BGE,new100,test,327,Reddish swells with soft hollows between them.,desert dunes,desert dunes,Hit,0.19245638,-0.20611212,0.01342427,0.01092484,0.02076021
+BGE,new100,test,328,Serrated spires encrusted with chalky frost.,glacier valley,city at night,Miss,0.04210708,-0.00585387,0.04818472,0.07508564,-0.17452143
+BGE,new100,test,329,A turquoise meander across an ivory basin.,glacier valley,forest waterfall,Miss,0.05028156,0.01219484,-0.04686486,-0.14711172,0.13961309
+BGE,new100,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,0.06512648,0.05783634,0.1588246,-0.21676845,-0.03026478
+BGE,new100,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,glacier valley,Hit,-0.01277888,0.05054582,0.02201112,-0.08354029,0.04487703
+BGE,new100,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,glacier valley,Hit,-0.10008345,0.29358244,0.01257131,-0.09224693,-0.11278272
+BGE,new100,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,city at night,Miss,0.09172629,-0.12542534,-0.18433098,0.13708313,0.04886756
+BGE,new100,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,glacier valley,Hit,0.08353808,0.09540948,-0.12222117,-0.10301199,0.04658021
+BGE,new100,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,glacier valley,Hit,-0.08113896,0.09689837,0.02607804,-0.10723375,0.07631233
+BGE,new100,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,-0.0234672,-0.28297632,0.26340099,0.13287979,-0.08525696
+BGE,new100,test,337,A scarlet core visible through a fractured shell.,erupting volcano,erupting volcano,Hit,-0.02739234,-0.07717739,0.19788402,-0.02617723,-0.03875889
+BGE,new100,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.08666212,-0.13659299,0.22036165,0.01426046,0.00022361
+BGE,new100,test,339,Charcoal plates with crimson seams between them.,erupting volcano,desert dunes,Miss,0.14255539,-0.09139049,0.02137893,0.09162999,-0.15846078
+BGE,new100,test,340,Embers bursting above a rugged incline.,erupting volcano,erupting volcano,Hit,-0.11368136,-0.09265227,0.42775658,-0.12758884,-0.05164348
+BGE,new100,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,0.01667219,-0.22936048,0.16650142,0.05310343,0.00114327
+BGE,new100,test,342,A fan of flaming debris above a notch.,erupting volcano,erupting volcano,Hit,-0.04899662,-0.24800761,0.38486052,-0.02722237,-0.03216987
+BGE,new100,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,forest waterfall,Miss,-0.02061565,-0.08959866,0.04985296,-0.02429597,0.10211201
+BGE,new100,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.01428097,-0.16864371,-0.07059774,0.43937268,-0.25492403
+BGE,new100,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,-0.07469017,-0.10691286,-0.08512087,0.26319371,-0.03446427
+BGE,new100,test,346,"Across the inlet, a grid of luminous panes.",city at night,city at night,Hit,-0.21176017,-0.09886313,0.01858851,0.37732549,-0.14316812
+BGE,new100,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,0.07057881,-0.13755313,-0.18680518,0.28350081,-0.08052218
+BGE,new100,test,348,An ivory circle above unlit tenements.,city at night,city at night,Hit,0.05488744,-0.20475291,0.06027813,0.30134618,-0.24205336
+BGE,new100,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,0.07078876,-0.14868947,-0.11998782,0.35000453,-0.19333688
+BGE,new100,test,350,Silvery flecks beneath warehouses along the quay.,city at night,city at night,Hit,0.03473897,-0.09784649,-0.13801092,0.15016387,0.01695262
+BGE,new100,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,0.00694518,-0.13409445,-0.08720109,0.20798914,-0.03090732
+BGE,new100,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,desert dunes,Miss,0.22203031,-0.13238252,-0.17225559,-0.09007543,0.19586241
+BGE,new100,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.10653742,-0.16047301,0.32147989,0.06350212,-0.09905308
+BGE,new100,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,0.01615113,-0.1887519,-0.21643935,0.01226365,0.35233804
+BGE,new100,test,355,A churning eddy directly beneath the brink.,forest waterfall,forest waterfall,Hit,-0.01350583,0.02024553,0.1215704,-0.20009699,0.12367996
+BGE,new100,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,forest waterfall,Hit,0.01337056,-0.00950108,-0.24529755,-0.12126207,0.35311347
+BGE,new100,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,forest waterfall,Hit,0.10257004,-0.1807382,0.02428769,-0.1087807,0.16862369
+BGE,new100,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,desert dunes,Miss,0.28301907,-0.09982689,-0.17079509,-0.08736875,0.10370661
+BGE,new100,test,359,A continuous jet over slick slabs.,forest waterfall,city at night,Miss,-0.06798216,-0.0513887,0.02775667,0.05765042,0.02904195
+BGE,old200,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,desert dunes,Hit,0.19170037,-0.05945343,-0.08047073,-0.1510213,0.14718048
+BGE,old200,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,desert dunes,Hit,0.1317577,-0.02836572,-0.0981442,-0.07362771,0.11431924
+BGE,old200,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.19435136,0.11448679,-0.12027406,-0.17949092,0.05832057
+BGE,old200,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.14138245,0.04258013,-0.01616005,-0.16000062,0.02034608
+BGE,old200,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.01543153,0.23279631,-0.15466342,-0.10894549,0.07494714
+BGE,old200,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,forest waterfall,Miss,0.09818263,-0.02071508,-0.1583653,-0.14201578,0.27943928
+BGE,old200,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,glacier valley,Hit,0.11856118,0.13632685,-0.11477753,-0.03035649,-0.07165035
+BGE,old200,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.01732557,0.36903632,-0.19203845,-0.09767219,-0.02490575
+BGE,old200,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,-0.00557986,-0.11662809,0.30387319,-0.15287406,-0.04876555
+BGE,old200,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,0.02121661,-0.04559388,0.14022739,-0.10225844,-0.02300078
+BGE,old200,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.19978264,-0.15737012,0.18385945,0.16232509,-0.02925091
+BGE,old200,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.01125624,-0.094586,0.05178444,0.13903107,-0.09434886
+BGE,old200,dev,312,An unbroken line of buildings borders the dark water.,city at night,city at night,Hit,-0.05885366,-0.03238626,-0.13517923,0.1599572,0.06923769
+BGE,old200,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,0.00310257,-0.04230908,0.00274374,0.06892277,-0.03763201
+BGE,old200,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,0.10303945,-0.09290329,-0.12619541,0.13126036,0.01493589
+BGE,old200,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.12789577,-0.03729608,-0.05460454,0.28680508,-0.09695376
+BGE,old200,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,0.03853027,0.07099572,-0.15660051,-0.14203137,0.24664248
+BGE,old200,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,-0.05854068,-0.02216176,-0.13331851,-0.08502614,0.33870976
+BGE,old200,dev,318,I see froth caught on stones under the trees.,forest waterfall,forest waterfall,Hit,-0.00389242,0.01320237,0.11633326,-0.23816341,0.13008447
+BGE,old200,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,forest waterfall,Hit,-0.01547495,0.05028171,-0.08683111,-0.15492569,0.25123328
+BGE,old200,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,forest waterfall,Miss,0.04611613,-0.04775261,-0.02897743,-0.07872281,0.13313875
+BGE,old200,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,forest waterfall,Miss,0.07420875,-0.08780437,-0.03436397,-0.03728183,0.11323045
+BGE,old200,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,desert dunes,Hit,0.17016643,0.02010543,-0.05176017,-0.22191291,0.14147966
+BGE,old200,test,323,A solitary yucca on a uniform buff incline.,desert dunes,desert dunes,Hit,0.1083687,-0.0085441,-0.04598057,-0.12439692,0.10281316
+BGE,old200,test,324,Paired tracks in a drift of beige powder.,desert dunes,forest waterfall,Miss,0.03047948,-0.03325937,-0.14415053,0.07799597,0.08529475
+BGE,old200,test,325,Alternating folds of tan and sienna.,desert dunes,desert dunes,Hit,0.13085985,-0.04006722,-0.14094607,0.03989758,0.04617898
+BGE,old200,test,326,A magenta bloom on a spiny pad.,desert dunes,forest waterfall,Miss,-0.06101912,-0.17419332,-0.0303499,0.06077035,0.21384644
+BGE,old200,test,327,Reddish swells with soft hollows between them.,desert dunes,desert dunes,Hit,0.09486409,-0.12397722,0.08820574,-0.07584422,0.02411712
+BGE,old200,test,328,Serrated spires encrusted with chalky frost.,glacier valley,glacier valley,Hit,-0.07789398,0.23352424,0.05005362,-0.07141244,-0.13864265
+BGE,old200,test,329,A turquoise meander across an ivory basin.,glacier valley,forest waterfall,Miss,0.08580474,-0.10172876,-0.09805752,-0.10484388,0.25739441
+BGE,old200,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,0.01017903,0.09054444,0.1997491,-0.24224537,-0.06020089
+BGE,old200,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,glacier valley,Hit,0.13328501,0.13984529,-0.04910208,-0.20515712,0.02834131
+BGE,old200,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,glacier valley,Hit,0.05671426,0.2473885,-0.10844503,-0.10961488,-0.04254932
+BGE,old200,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,forest waterfall,Miss,-0.10779073,0.05246714,-0.10420201,0.00948821,0.16053158
+BGE,old200,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,forest waterfall,Miss,-0.11203713,0.17628816,-0.04010712,-0.1874062,0.18850244
+BGE,old200,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,glacier valley,Hit,0.06963385,0.17913775,0.02531508,-0.25191101,-0.00660494
+BGE,old200,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,-0.17843825,-0.17874842,0.3145875,0.01392297,-0.0261051
+BGE,old200,test,337,A scarlet core visible through a fractured shell.,erupting volcano,erupting volcano,Hit,-0.02097713,0.05490541,0.15206712,-0.12143098,-0.08485687
+BGE,old200,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.14992359,-0.17306603,0.30611018,-0.0500214,0.02380103
+BGE,old200,test,339,Charcoal plates with crimson seams between them.,erupting volcano,erupting volcano,Hit,0.06798066,-0.02736914,0.14432846,-0.06825312,-0.1227849
+BGE,old200,test,340,Embers bursting above a rugged incline.,erupting volcano,erupting volcano,Hit,-0.01831644,-0.14954716,0.27210375,-0.06495021,-0.05664921
+BGE,old200,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,-0.20115854,-0.09621948,0.1676184,0.01798331,0.07885732
+BGE,old200,test,342,A fan of flaming debris above a notch.,erupting volcano,erupting volcano,Hit,-0.14866422,-0.26259126,0.42875238,-0.01716865,-0.04940207
+BGE,old200,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,forest waterfall,Miss,0.02988239,-0.11340871,0.01340986,-0.03395063,0.12526163
+BGE,old200,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.06711445,-0.05483897,-0.04197477,0.21980249,-0.07107435
+BGE,old200,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,0.0530348,-0.0740136,-0.14152994,0.13351386,0.04384808
+BGE,old200,test,346,"Across the inlet, a grid of luminous panes.",city at night,city at night,Hit,-0.09644786,-0.18154242,-0.05666508,0.33350154,-0.01835997
+BGE,old200,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,0.01038066,-0.08571162,-0.13882455,0.22289634,0.00484797
+BGE,old200,test,348,An ivory circle above unlit tenements.,city at night,city at night,Hit,-0.10331798,-0.1414489,0.01763787,0.26046373,-0.05800123
+BGE,old200,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,-0.03827674,-0.09123531,-0.08363892,0.20711912,0.00634884
+BGE,old200,test,350,Silvery flecks beneath warehouses along the quay.,city at night,city at night,Hit,-0.03460601,0.02267825,-0.07633295,0.10055507,-0.01390577
+BGE,old200,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,-0.07058166,-0.11005981,-0.08231217,0.27030491,-0.01977792
+BGE,old200,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,forest waterfall,Hit,0.0491282,-0.08255948,-0.05630778,-0.17414292,0.30838039
+BGE,old200,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.06403981,-0.19095287,0.15753499,0.03456078,0.05382542
+BGE,old200,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,-0.08766188,-0.13868434,-0.09468945,-0.08565771,0.43758135
+BGE,old200,test,355,A churning eddy directly beneath the brink.,forest waterfall,desert dunes,Miss,0.13605995,0.0244973,0.00608867,-0.22021889,0.08966008
+BGE,old200,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,forest waterfall,Hit,-9.15e-05,0.02911773,-0.09664661,-0.13890428,0.24890962
+BGE,old200,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,forest waterfall,Hit,-0.14661257,-0.15783207,0.06569542,-0.09550994,0.3509512
+BGE,old200,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,0.05132445,-0.07913691,-0.02837303,-0.11860086,0.20350352
+BGE,old200,test,359,A continuous jet over slick slabs.,forest waterfall,forest waterfall,Hit,0.02294008,-0.08193567,-0.09394203,0.06990593,0.09733059
+BGE,mixed200,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,desert dunes,Hit,0.27644896,-0.03699835,-0.07140348,-0.14596695,0.04194214
+BGE,mixed200,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,desert dunes,Hit,0.25701286,-0.05190658,-0.12252691,-0.06354063,0.03709517
+BGE,mixed200,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.23461753,0.13292041,-0.15186684,-0.1605394,0.01947107
+BGE,mixed200,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.1617347,0.01438309,-0.03830604,-0.16692963,0.07844852
+BGE,mixed200,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.10085007,0.35015327,-0.08145482,-0.18128685,0.02990218
+BGE,mixed200,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,forest waterfall,Miss,0.00321572,0.11130306,-0.20868582,-0.17874052,0.33232205
+BGE,mixed200,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,glacier valley,Hit,0.06201512,0.1799916,-0.08847434,0.01279743,-0.1368057
+BGE,mixed200,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.11726325,0.47296475,-0.20947117,-0.10782756,-0.01656676
+BGE,mixed200,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,-0.02705764,-0.11118485,0.43101476,-0.18508668,-0.11484642
+BGE,mixed200,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,-0.04487068,-0.01035243,0.14874907,-0.10734139,0.00868528
+BGE,mixed200,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.20238028,-0.21109339,0.26661868,0.14473791,-0.05322249
+BGE,mixed200,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.0364143,-0.09853238,0.14592676,0.16562644,-0.19970237
+BGE,mixed200,dev,312,An unbroken line of buildings borders the dark water.,city at night,city at night,Hit,-0.10790113,-0.00154745,-0.17464471,0.27445579,-0.02051842
+BGE,mixed200,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,-0.01397559,-0.01737321,0.01254758,0.12470762,-0.12698038
+BGE,mixed200,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,0.06403753,-0.14108016,-0.14623677,0.20515616,0.03129644
+BGE,mixed200,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.08288428,-0.10275719,-0.04614657,0.39855848,-0.23587694
+BGE,mixed200,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,0.02029389,0.09631151,-0.20222244,-0.18786293,0.34189405
+BGE,mixed200,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,-0.12825321,0.03911331,-0.14396919,-0.15770221,0.4248282
+BGE,mixed200,dev,318,I see froth caught on stones under the trees.,forest waterfall,forest waterfall,Hit,-0.00076499,0.01444032,0.08650428,-0.27358408,0.21016164
+BGE,mixed200,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,forest waterfall,Hit,0.01554527,0.07703128,-0.17618429,-0.17786408,0.31518801
+BGE,mixed200,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,desert dunes,Hit,0.22147941,-0.10162492,-0.08635412,-0.06737179,0.07028652
+BGE,mixed200,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,desert dunes,Hit,0.13440764,-0.08922372,-0.06243683,-0.0253242,0.07924592
+BGE,mixed200,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,desert dunes,Hit,0.21863101,0.01815991,-0.00378333,-0.24560114,0.08944454
+BGE,mixed200,test,323,A solitary yucca on a uniform buff incline.,desert dunes,desert dunes,Hit,0.2094459,-0.02174109,-0.01242805,-0.1381,0.00024804
+BGE,mixed200,test,324,Paired tracks in a drift of beige powder.,desert dunes,desert dunes,Hit,0.06500456,-0.02958127,-0.11481927,0.06109505,0.0261755
+BGE,mixed200,test,325,Alternating folds of tan and sienna.,desert dunes,desert dunes,Hit,0.16675188,-0.08162137,-0.14562719,0.10924124,-0.02118453
+BGE,mixed200,test,326,A magenta bloom on a spiny pad.,desert dunes,forest waterfall,Miss,0.0344297,-0.20884408,-0.03248748,0.02919255,0.18250252
+BGE,mixed200,test,327,Reddish swells with soft hollows between them.,desert dunes,desert dunes,Hit,0.15913156,-0.17326216,0.05033035,-0.0389961,0.02587105
+BGE,mixed200,test,328,Serrated spires encrusted with chalky frost.,glacier valley,glacier valley,Hit,-0.03366305,0.17330722,0.05755856,-0.01038584,-0.20146584
+BGE,mixed200,test,329,A turquoise meander across an ivory basin.,glacier valley,forest waterfall,Miss,0.08965203,-0.04199635,-0.08900963,-0.1431733,0.22101884
+BGE,mixed200,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,0.02818059,0.07413575,0.22218799,-0.23454041,-0.07557129
+BGE,mixed200,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,glacier valley,Hit,0.08036688,0.15895785,-0.03701751,-0.16384894,0.0032047
+BGE,mixed200,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,glacier valley,Hit,-0.01987006,0.30252512,-0.06083074,-0.0917879,-0.10138251
+BGE,mixed200,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,forest waterfall,Miss,-0.01375973,0.00065081,-0.1529007,0.05348553,0.116063
+BGE,mixed200,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,glacier valley,Hit,-0.02526715,0.15734813,-0.07821299,-0.15436277,0.12888268
+BGE,mixed200,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,glacier valley,Hit,0.00179723,0.17843409,0.04050305,-0.22026352,0.01448091
+BGE,mixed200,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,-0.13676934,-0.24783978,0.34715971,0.06567907,-0.08189583
+BGE,mixed200,test,337,A scarlet core visible through a fractured shell.,erupting volcano,erupting volcano,Hit,-0.01837156,-0.01335973,0.19683867,-0.09057398,-0.08202647
+BGE,mixed200,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.161106,-0.19409974,0.33589516,-0.02746974,0.00508985
+BGE,mixed200,test,339,Charcoal plates with crimson seams between them.,erupting volcano,erupting volcano,Hit,0.10312583,-0.06229591,0.10730648,0.00766468,-0.1557962
+BGE,mixed200,test,340,Embers bursting above a rugged incline.,erupting volcano,erupting volcano,Hit,-0.07264068,-0.15360876,0.40454176,-0.12014381,-0.07056417
+BGE,mixed200,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,-0.11725327,-0.14203072,0.17820945,0.02334915,0.0268195
+BGE,mixed200,test,342,A fan of flaming debris above a notch.,erupting volcano,erupting volcano,Hit,-0.15669235,-0.28504735,0.48813822,-0.0330499,-0.06139811
+BGE,mixed200,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,forest waterfall,Miss,0.0132482,-0.11240206,0.02751535,-0.03270832,0.12522393
+BGE,mixed200,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.04286015,-0.10946747,-0.05670165,0.34685233,-0.18527783
+BGE,mixed200,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,0.01479253,-0.09583363,-0.13100456,0.21453294,-0.01316114
+BGE,mixed200,test,346,"Across the inlet, a grid of luminous panes.",city at night,city at night,Hit,-0.1559046,-0.15780982,-0.02698195,0.38149275,-0.09772593
+BGE,mixed200,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,0.04655559,-0.11090505,-0.17503112,0.28302292,-0.05610407
+BGE,mixed200,test,348,An ivory circle above unlit tenements.,city at night,city at night,Hit,-0.04549145,-0.18926479,0.03033286,0.33120313,-0.17372156
+BGE,mixed200,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,0.01213651,-0.12966537,-0.11101103,0.28899175,-0.07705586
+BGE,mixed200,test,350,Silvery flecks beneath warehouses along the quay.,city at night,city at night,Hit,-0.00370926,-0.02665978,-0.09948336,0.12882288,-0.01391889
+BGE,mixed200,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,-0.0368843,-0.13122701,-0.08290969,0.26940938,-0.05382324
+BGE,mixed200,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,forest waterfall,Hit,0.17185153,-0.11403282,-0.10884139,-0.15465515,0.26660524
+BGE,mixed200,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.10253228,-0.18488912,0.25896391,0.03837418,-0.0318254
+BGE,mixed200,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,-0.04281179,-0.1848181,-0.14467687,-0.05980679,0.45449632
+BGE,mixed200,test,355,A churning eddy directly beneath the brink.,forest waterfall,forest waterfall,Hit,0.0694982,0.04514842,0.07456614,-0.2434708,0.09775475
+BGE,mixed200,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,forest waterfall,Hit,-0.00286851,0.03776203,-0.17437737,-0.14467193,0.32338616
+BGE,mixed200,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,forest waterfall,Hit,-0.06418815,-0.19367258,0.07198383,-0.10455612,0.30375154
+BGE,mixed200,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,0.16489552,-0.10862916,-0.07597726,-0.12812477,0.2004268
+BGE,mixed200,test,359,A continuous jet over slick slabs.,forest waterfall,city at night,Miss,-0.01301197,-0.05931474,-0.03929105,0.06546583,0.04375951
+FLAN,old100,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,erupting volcano,Miss,0.14710603,-0.12125561,0.19601309,-0.27045356,0.11644415
+FLAN,old100,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,forest waterfall,Miss,0.09543004,-0.10851303,0.05844849,-0.10286671,0.09756825
+FLAN,old100,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.16866707,0.01182842,0.02118901,-0.14800781,0.02032176
+FLAN,old100,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.21318572,-0.03937281,0.03097347,-0.12440179,-0.01745287
+FLAN,old100,dev,304,The snowline runs well above the last conifers.,glacier valley,desert dunes,Miss,0.12143074,-0.07385522,-0.09435919,-0.00135063,0.08641734
+FLAN,old100,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,desert dunes,Miss,0.14994592,-0.10008537,-0.02923203,-0.0553964,0.07918683
+FLAN,old100,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,desert dunes,Miss,0.12340794,0.04594895,-0.01468679,-0.08477613,-0.01903484
+FLAN,old100,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,desert dunes,Miss,0.1728506,0.02148564,-0.06961234,-0.0614259,-0.01403933
+FLAN,old100,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,0.08840813,-0.12405025,0.17277767,-0.19420253,0.10638538
+FLAN,old100,dev,309,A red channel divides around a block of black rock.,erupting volcano,desert dunes,Miss,0.08938298,-0.07022751,0.0563774,-0.0554164,0.00480099
+FLAN,old100,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,forest waterfall,Miss,-0.01579721,-0.04461487,0.06458376,-0.05223038,0.07514316
+FLAN,old100,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,desert dunes,Miss,0.10282552,-0.08749878,0.09280279,-0.07823652,0.00391923
+FLAN,old100,dev,312,An unbroken line of buildings borders the dark water.,city at night,city at night,Hit,0.0689556,-0.17763572,-0.02397804,0.08848122,0.04888179
+FLAN,old100,dev,313,The highest antennas almost reach the edge of the moon.,city at night,desert dunes,Miss,0.10955074,-0.09956581,-0.01879873,0.04890731,-0.02441894
+FLAN,old100,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,desert dunes,Miss,0.12859315,-0.06530341,-0.02946547,0.02052157,-0.02235788
+FLAN,old100,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,0.05058077,-0.16759295,0.01251006,0.11234788,-0.02292075
+FLAN,old100,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,desert dunes,Miss,0.17141277,-0.03528524,0.00200911,-0.14244596,0.07181153
+FLAN,old100,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,desert dunes,Miss,0.15497262,-0.09167251,0.05183441,-0.12053337,0.06349001
+FLAN,old100,dev,318,I see froth caught on stones under the trees.,forest waterfall,forest waterfall,Hit,0.04372215,-0.02630113,0.02805441,-0.07298111,0.06309093
+FLAN,old100,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,erupting volcano,Miss,0.05379112,-0.03129553,0.18243425,-0.2507113,0.09691408
+FLAN,old100,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,erupting volcano,Miss,0.11588867,-0.10152225,0.20386639,-0.19709097,0.01906568
+FLAN,old100,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,erupting volcano,Miss,0.13344759,-0.14207489,0.18287486,-0.17057561,0.05519473
+FLAN,old100,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,erupting volcano,Miss,0.10728665,-0.15346132,0.25848364,-0.21221002,0.05608826
+FLAN,old100,test,323,A solitary yucca on a uniform buff incline.,desert dunes,erupting volcano,Miss,0.1296596,-0.11666236,0.19458062,-0.19729453,0.01880885
+FLAN,old100,test,324,Paired tracks in a drift of beige powder.,desert dunes,desert dunes,Hit,0.15408526,-0.05518877,0.13792343,-0.20655137,0.02379028
+FLAN,old100,test,325,Alternating folds of tan and sienna.,desert dunes,erupting volcano,Miss,0.06823642,-0.21346631,0.21800883,-0.10428366,0.05249194
+FLAN,old100,test,326,A magenta bloom on a spiny pad.,desert dunes,forest waterfall,Miss,0.11329161,-0.15477378,0.09420086,-0.18805003,0.19741977
+FLAN,old100,test,327,Reddish swells with soft hollows between them.,desert dunes,desert dunes,Hit,0.2512278,-0.06069603,0.07800906,-0.1755437,-0.01307857
+FLAN,old100,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,0.11809767,-0.14615476,0.20792284,-0.20601001,0.08230702
+FLAN,old100,test,329,A turquoise meander across an ivory basin.,glacier valley,forest waterfall,Miss,0.10810274,-0.10887639,-0.01914897,-0.07525798,0.14098991
+FLAN,old100,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,0.12342976,-0.04315188,0.30635263,-0.27671444,-0.05238036
+FLAN,old100,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,desert dunes,Miss,0.25948326,-0.09981453,-0.08665736,-0.07459485,0.08291462
+FLAN,old100,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,erupting volcano,Miss,0.13493472,-0.11093146,0.16504037,-0.18105761,0.05304677
+FLAN,old100,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,erupting volcano,Miss,0.03094841,-0.12988085,0.21981332,-0.18827387,0.09985175
+FLAN,old100,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,erupting volcano,Miss,0.09377938,-0.08110896,0.17053535,-0.18167782,0.06405111
+FLAN,old100,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,erupting volcano,Miss,0.13497558,-0.14734393,0.15369116,-0.09630673,0.00378402
+FLAN,old100,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,0.05816128,-0.11958838,0.18195894,-0.12476378,0.02600095
+FLAN,old100,test,337,A scarlet core visible through a fractured shell.,erupting volcano,erupting volcano,Hit,0.10010753,-0.03368397,0.1241618,-0.16984282,0.03554681
+FLAN,old100,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.00479675,-0.16031593,0.24885408,-0.18749723,0.14661601
+FLAN,old100,test,339,Charcoal plates with crimson seams between them.,erupting volcano,erupting volcano,Hit,0.09073878,-0.07419968,0.21965714,-0.15143386,-0.0436675
+FLAN,old100,test,340,Embers bursting above a rugged incline.,erupting volcano,desert dunes,Miss,0.18149148,-0.06728814,0.09575277,-0.20445406,0.05476099
+FLAN,old100,test,341,Purple vapor with a luminous underside.,erupting volcano,desert dunes,Miss,0.11230459,0.00975905,0.0902205,-0.24311021,0.09990335
+FLAN,old100,test,342,A fan of flaming debris above a notch.,erupting volcano,erupting volcano,Hit,-0.01631487,-0.04890396,0.19076293,-0.22674399,0.14769351
+FLAN,old100,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,desert dunes,Miss,0.17717949,-0.13105039,0.07536557,-0.09788299,0.02008059
+FLAN,old100,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.04166961,-0.15516896,0.05729209,0.13063709,-0.01929376
+FLAN,old100,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,0.0527382,-0.03674627,-0.14827786,0.14950092,-0.02533636
+FLAN,old100,test,346,"Across the inlet, a grid of luminous panes.",city at night,desert dunes,Miss,0.1468263,-0.01471945,-0.00926929,-0.03405677,-0.05401208
+FLAN,old100,test,347,Slim aerials on neighboring concrete terraces.,city at night,desert dunes,Miss,0.16184973,-0.14132913,-0.1027952,0.14798192,-0.05585309
+FLAN,old100,test,348,An ivory circle above unlit tenements.,city at night,desert dunes,Miss,0.11541924,-0.04077025,0.05137083,-0.05056511,-0.04497912
+FLAN,old100,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,forest waterfall,Miss,0.04538624,-0.08735227,0.03489616,-0.03186465,0.05665808
+FLAN,old100,test,350,Silvery flecks beneath warehouses along the quay.,city at night,desert dunes,Miss,0.21093221,0.00815668,0.09236683,-0.14530442,-0.09833944
+FLAN,old100,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,0.00190741,-0.13988391,0.05517196,0.06311931,0.03009786
+FLAN,old100,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,desert dunes,Miss,0.26858081,-0.1050759,0.07247028,-0.22091865,0.07373376
+FLAN,old100,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,forest waterfall,Hit,0.08345626,-0.07745341,0.10329852,-0.18246714,0.12865201
+FLAN,old100,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,0.10890762,-0.1772857,0.12535359,-0.1667688,0.1725071
+FLAN,old100,test,355,A churning eddy directly beneath the brink.,forest waterfall,erupting volcano,Miss,0.04893671,-0.12159817,0.2965955,-0.28451547,0.11040781
+FLAN,old100,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,erupting volcano,Miss,0.01628267,-0.16695544,0.20899235,-0.15809202,0.13637315
+FLAN,old100,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,erupting volcano,Miss,0.01561395,-0.03483649,0.24347301,-0.30259212,0.12492881
+FLAN,old100,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,erupting volcano,Miss,0.12343701,-0.03952019,0.17414742,-0.24178282,0.04174671
+FLAN,old100,test,359,A continuous jet over slick slabs.,forest waterfall,desert dunes,Miss,0.13426433,-0.04917235,0.09603263,-0.13254402,0.00255893
+FLAN,new100,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,desert dunes,Hit,0.33455659,-0.23442769,0.04776901,-0.3623165,0.28717982
+FLAN,new100,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,desert dunes,Hit,0.37724217,-0.19106885,-0.18135161,-0.13374848,-0.09628335
+FLAN,new100,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,glacier valley,Miss,0.17000623,0.19740202,-0.07634256,-0.19169868,-0.04665824
+FLAN,new100,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.26950168,-0.18195532,-0.18822442,0.04023557,-0.15916344
+FLAN,new100,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.11404103,0.34864017,-0.09312212,-0.02949668,-0.1232895
+FLAN,new100,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,glacier valley,Hit,-0.11734647,0.32612119,0.04643974,-0.25333451,0.29420389
+FLAN,new100,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,glacier valley,Hit,-0.13582574,0.2635506,0.05640176,-0.09555004,0.07545418
+FLAN,new100,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.05099781,0.29262885,-0.17525906,0.01576515,-0.0463851
+FLAN,new100,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,desert dunes,Miss,0.20007018,-0.20224649,-0.04815455,-0.12769502,0.09523754
+FLAN,new100,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,-0.15217904,0.06361014,0.22450876,-0.11759377,0.21846225
+FLAN,new100,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.15678542,-0.08063247,0.24865811,0.02491223,0.04050595
+FLAN,new100,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,desert dunes,Miss,0.19108502,-0.26230023,-0.04635881,0.07241774,-0.17162782
+FLAN,new100,dev,312,An unbroken line of buildings borders the dark water.,city at night,city at night,Hit,-0.27633828,0.2139952,-0.04965757,0.32071178,-0.2439712
+FLAN,new100,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,-0.04995256,-0.05279577,-0.04431879,0.20589557,-0.27441426
+FLAN,new100,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,-0.13883978,0.02061953,-0.04305194,0.22575696,-0.12350445
+FLAN,new100,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,0.04540601,-0.25990271,-0.26144201,0.36882423,-0.261341
+FLAN,new100,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,0.02650159,0.14623569,-0.00274283,-0.21361028,0.17833531
+FLAN,new100,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,-0.02808895,-0.07150529,0.23488941,-0.22990351,0.30178
+FLAN,new100,dev,318,I see froth caught on stones under the trees.,forest waterfall,forest waterfall,Hit,-0.00594162,-0.03687479,-0.04024014,-0.06436444,0.17790161
+FLAN,new100,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,forest waterfall,Hit,0.08885053,-0.17412691,0.06683964,-0.24008256,0.39535491
+FLAN,new100,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,desert dunes,Hit,0.21994647,-0.28418233,-0.10311379,0.01475058,0.00505256
+FLAN,new100,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,desert dunes,Hit,0.16616887,-0.01083936,-0.09933192,0.0436153,-0.15540735
+FLAN,new100,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,desert dunes,Hit,0.25350834,0.05244773,-0.14185248,-0.07506185,-0.1552781
+FLAN,new100,test,323,A solitary yucca on a uniform buff incline.,desert dunes,desert dunes,Hit,0.34924824,-0.11923992,-0.18082854,-0.14531929,0.02004777
+FLAN,new100,test,324,Paired tracks in a drift of beige powder.,desert dunes,desert dunes,Hit,0.06059975,-0.03183523,-0.02175646,0.0037322,-0.02658488
+FLAN,new100,test,325,Alternating folds of tan and sienna.,desert dunes,desert dunes,Hit,0.27207258,-0.27076635,-0.19033225,0.16772692,-0.27464349
+FLAN,new100,test,326,A magenta bloom on a spiny pad.,desert dunes,desert dunes,Hit,0.40922047,-0.30739316,-0.05613906,-0.18690313,0.03346333
+FLAN,new100,test,327,Reddish swells with soft hollows between them.,desert dunes,desert dunes,Hit,0.42946336,-0.20955167,-0.17945518,-0.05816804,-0.20580323
+FLAN,new100,test,328,Serrated spires encrusted with chalky frost.,glacier valley,desert dunes,Miss,0.3276532,-0.12861817,-0.07361103,-0.08382305,-0.21181756
+FLAN,new100,test,329,A turquoise meander across an ivory basin.,glacier valley,forest waterfall,Miss,-0.05293427,0.05085107,0.04666509,-0.05935336,0.10325469
+FLAN,new100,test,330,Larches beneath crags dusted in powder.,glacier valley,desert dunes,Miss,0.15547491,-0.07929645,-0.1220134,-0.06031488,0.05699853
+FLAN,new100,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,glacier valley,Hit,0.08501471,0.12350176,-0.03666209,-0.04498654,-0.14308994
+FLAN,new100,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,desert dunes,Miss,0.2367565,-0.01918858,-0.00467268,-0.1337418,-0.11079729
+FLAN,new100,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,desert dunes,Miss,0.22680777,-0.26573355,-0.00909418,-0.04079598,-0.00549916
+FLAN,new100,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,desert dunes,Miss,0.39528099,-0.19198213,-0.24699684,-0.05240548,-0.09702486
+FLAN,new100,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,city at night,Miss,0.00247317,0.05107002,-0.04709012,0.08016172,-0.11662717
+FLAN,new100,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,desert dunes,Miss,0.16341611,-0.22621433,-0.05432707,0.07325629,-0.09022804
+FLAN,new100,test,337,A scarlet core visible through a fractured shell.,erupting volcano,erupting volcano,Hit,0.09629975,-0.11040029,0.11477551,-0.16815638,0.07704434
+FLAN,new100,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,forest waterfall,Miss,0.03448545,-0.10699175,0.01430151,-0.04302421,0.12323723
+FLAN,new100,test,339,Charcoal plates with crimson seams between them.,erupting volcano,city at night,Miss,0.17869008,-0.19394949,-0.25266638,0.18543195,-0.20418983
+FLAN,new100,test,340,Embers bursting above a rugged incline.,erupting volcano,desert dunes,Miss,0.10461204,0.09316262,-0.03253113,-0.11844115,-0.03496642
+FLAN,new100,test,341,Purple vapor with a luminous underside.,erupting volcano,desert dunes,Miss,0.19083199,-0.22384918,0.07015787,-0.09354302,-0.08921459
+FLAN,new100,test,342,A fan of flaming debris above a notch.,erupting volcano,forest waterfall,Miss,0.08288407,-0.10646859,0.03801371,-0.1730923,0.1874267
+FLAN,new100,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,desert dunes,Miss,0.20772837,0.07014783,-0.05337707,-0.09881978,-0.16321165
+FLAN,new100,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.14596247,-0.13478698,-0.23156555,0.54418797,-0.34105159
+FLAN,new100,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,-0.22320569,0.04550883,-0.08737575,0.27398454,-0.15288559
+FLAN,new100,test,346,"Across the inlet, a grid of luminous panes.",city at night,city at night,Hit,0.00771323,0.03404763,-0.01499815,0.05134136,-0.10799253
+FLAN,new100,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,-0.02184973,-0.05779007,-0.27698007,0.36890449,-0.24479218
+FLAN,new100,test,348,An ivory circle above unlit tenements.,city at night,desert dunes,Miss,0.12068898,-0.05826668,-0.15150024,0.06928961,-0.09332923
+FLAN,new100,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,0.13978105,-0.16051248,-0.28515114,0.24423713,-0.24787383
+FLAN,new100,test,350,Silvery flecks beneath warehouses along the quay.,city at night,glacier valley,Miss,-0.04360878,0.05517333,-0.01005692,0.03907754,-0.0132183
+FLAN,new100,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,-0.13477222,0.0364985,-0.14179129,0.28023488,-0.16072848
+FLAN,new100,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,desert dunes,Miss,0.55541512,-0.26205112,-0.24497086,-0.14435531,-0.1490458
+FLAN,new100,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.06700249,0.04774306,0.29521354,-0.23302361,0.19979631
+FLAN,new100,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,0.00934491,-0.11915793,0.03762245,-0.10918707,0.25339589
+FLAN,new100,test,355,A churning eddy directly beneath the brink.,forest waterfall,forest waterfall,Hit,0.11127891,-0.03999083,-0.0149761,-0.25941421,0.31759743
+FLAN,new100,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,forest waterfall,Hit,-0.01335891,-0.02735973,-0.0320208,-0.00995494,0.11126874
+FLAN,new100,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,desert dunes,Miss,0.25976067,-0.10989823,-0.08819982,-0.18054294,0.07583431
+FLAN,new100,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,0.20425861,-0.17019709,-0.08263248,-0.1763525,0.20920166
+FLAN,new100,test,359,A continuous jet over slick slabs.,forest waterfall,forest waterfall,Hit,-0.00202038,0.07501359,0.01710407,-0.09614365,0.1637114
+FLAN,old200,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,erupting volcano,Miss,0.11765538,-0.04638316,0.18572707,-0.29746546,0.11593983
+FLAN,old200,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,forest waterfall,Miss,0.07635858,-0.03171744,0.05333464,-0.1531165,0.10593184
+FLAN,old200,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.20794434,0.08305835,0.03184391,-0.21975531,0.00130691
+FLAN,old200,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.19426684,0.01422598,0.03327658,-0.17383482,0.0150555
+FLAN,old200,dev,304,The snowline runs well above the last conifers.,glacier valley,desert dunes,Miss,0.12792516,0.01813441,-0.11947301,-0.05709369,0.0961584
+FLAN,old200,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,desert dunes,Miss,0.1474041,-0.06308386,-0.00469255,-0.10425037,0.08158016
+FLAN,old200,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,desert dunes,Miss,0.11836901,0.08840049,0.01936479,-0.125984,-0.04147893
+FLAN,old200,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,desert dunes,Miss,0.17015371,0.040762,-0.04066393,-0.10183352,-0.00364041
+FLAN,old200,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,forest waterfall,Miss,0.07909992,-0.01786846,0.0903038,-0.23214275,0.15532333
+FLAN,old200,dev,309,A red channel divides around a block of black rock.,erupting volcano,desert dunes,Miss,0.08390933,-0.02732259,0.07416992,-0.09209639,-0.00935224
+FLAN,old200,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.02075687,-0.02230955,0.09158623,-0.08029612,0.05346192
+FLAN,old200,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,desert dunes,Miss,0.08340079,-0.00023965,0.05783005,-0.11989526,0.02739274
+FLAN,old200,dev,312,An unbroken line of buildings borders the dark water.,city at night,desert dunes,Miss,0.08832076,-0.14169492,-0.03741325,0.037705,0.07173331
+FLAN,old200,dev,313,The highest antennas almost reach the edge of the moon.,city at night,desert dunes,Miss,0.12470683,-0.05619978,-0.03226432,0.00813207,-0.0202487
+FLAN,old200,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,desert dunes,Miss,0.12775963,0.01058128,-0.04796659,-0.037503,0.00183134
+FLAN,old200,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,0.02788854,-0.10426314,-0.01694233,0.07305159,0.0083251
+FLAN,old200,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,desert dunes,Miss,0.16094434,0.01728972,0.02908923,-0.20635996,0.08967699
+FLAN,old200,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,desert dunes,Miss,0.13931152,-0.03111344,0.06250609,-0.16422606,0.06290146
+FLAN,old200,dev,318,I see froth caught on stones under the trees.,forest waterfall,glacier valley,Miss,0.03561362,0.07532093,0.01673289,-0.11377559,0.03901651
+FLAN,old200,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,erupting volcano,Miss,0.01991644,0.01929283,0.17514698,-0.26620712,0.10558496
+FLAN,old200,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,erupting volcano,Miss,0.11198805,-0.04073482,0.17266857,-0.22258102,0.03140097
+FLAN,old200,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,desert dunes,Hit,0.16768797,-0.03518297,0.12960906,-0.24978991,0.08480759
+FLAN,old200,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,erupting volcano,Miss,0.15693596,-0.09296269,0.22499506,-0.28386052,0.08270297
+FLAN,old200,test,323,A solitary yucca on a uniform buff incline.,desert dunes,erupting volcano,Miss,0.14762243,-0.0872268,0.15633898,-0.21754977,0.04018379
+FLAN,old200,test,324,Paired tracks in a drift of beige powder.,desert dunes,desert dunes,Hit,0.1354229,-0.03525354,0.13144081,-0.23586996,0.07212635
+FLAN,old200,test,325,Alternating folds of tan and sienna.,desert dunes,erupting volcano,Miss,0.08913843,-0.13964352,0.14719136,-0.13261798,0.07088403
+FLAN,old200,test,326,A magenta bloom on a spiny pad.,desert dunes,forest waterfall,Miss,0.10951929,-0.06251928,0.05973173,-0.22231174,0.19402379
+FLAN,old200,test,327,Reddish swells with soft hollows between them.,desert dunes,desert dunes,Hit,0.24288443,0.0419832,0.04253441,-0.23010304,0.0131742
+FLAN,old200,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,0.13761976,-0.0892051,0.20139252,-0.25795923,0.08140902
+FLAN,old200,test,329,A turquoise meander across an ivory basin.,glacier valley,forest waterfall,Miss,0.11298404,-0.06926306,-0.02473143,-0.11071005,0.15127397
+FLAN,old200,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,0.12273369,0.01647415,0.28223627,-0.3162713,-0.03074842
+FLAN,old200,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,desert dunes,Miss,0.29017668,-0.05307881,-0.0705682,-0.14656259,0.09072593
+FLAN,old200,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,desert dunes,Miss,0.18593118,-0.04762962,0.12621115,-0.24213997,0.06683742
+FLAN,old200,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,erupting volcano,Miss,0.02707036,-0.07039186,0.20669055,-0.21948196,0.0925631
+FLAN,old200,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,erupting volcano,Miss,0.11863196,0.03420362,0.11939115,-0.23313972,0.05469749
+FLAN,old200,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,desert dunes,Miss,0.15053131,-0.06835007,0.12744069,-0.16409382,0.03107853
+FLAN,old200,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,0.04225734,-0.09055303,0.17108683,-0.15507917,0.05816218
+FLAN,old200,test,337,A scarlet core visible through a fractured shell.,erupting volcano,erupting volcano,Hit,0.07239106,0.00435059,0.15972616,-0.21021384,0.03461733
+FLAN,old200,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,0.03997444,-0.04604603,0.15216571,-0.22761151,0.15194017
+FLAN,old200,test,339,Charcoal plates with crimson seams between them.,erupting volcano,erupting volcano,Hit,0.09390731,0.01661881,0.15823307,-0.19036022,-0.0169833
+FLAN,old200,test,340,Embers bursting above a rugged incline.,erupting volcano,desert dunes,Miss,0.20103653,-0.07889954,0.11309449,-0.22786859,0.05771442
+FLAN,old200,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,0.11605877,-0.01502313,0.14105597,-0.26071943,0.0862877
+FLAN,old200,test,342,A fan of flaming debris above a notch.,erupting volcano,erupting volcano,Hit,-0.0144699,-0.00348252,0.19271176,-0.23889977,0.10736878
+FLAN,old200,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,desert dunes,Miss,0.20817401,-0.08858687,0.0740563,-0.14745323,0.01077522
+FLAN,old200,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.00823195,-0.10976317,-0.0110027,0.1052586,0.00440652
+FLAN,old200,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,0.06192993,-0.04529759,-0.14340411,0.13568503,-0.02432432
+FLAN,old200,test,346,"Across the inlet, a grid of luminous panes.",city at night,desert dunes,Miss,0.14508693,-0.03818959,0.04362608,-0.05930649,-0.0641194
+FLAN,old200,test,347,Slim aerials on neighboring concrete terraces.,city at night,desert dunes,Miss,0.20349234,-0.07539862,-0.15709038,0.09107983,-0.02023998
+FLAN,old200,test,348,An ivory circle above unlit tenements.,city at night,desert dunes,Miss,0.09469714,-0.04198888,0.08265438,-0.08796031,-0.01511689
+FLAN,old200,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,forest waterfall,Miss,0.04903178,-0.05414081,0.01187324,-0.06149064,0.08199098
+FLAN,old200,test,350,Silvery flecks beneath warehouses along the quay.,city at night,desert dunes,Miss,0.22631617,0.05767465,0.09845075,-0.18770252,-0.11092715
+FLAN,old200,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,desert dunes,Miss,0.04440751,-0.10245351,0.03624792,0.01134164,0.03764154
+FLAN,old200,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,desert dunes,Miss,0.21993231,-0.01880093,0.06578955,-0.25860127,0.0964012
+FLAN,old200,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,0.07783105,-0.05374528,0.12318311,-0.20588352,0.11450272
+FLAN,old200,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,0.09913436,-0.09739243,0.1029194,-0.20668732,0.1789283
+FLAN,old200,test,355,A churning eddy directly beneath the brink.,forest waterfall,erupting volcano,Miss,0.05665751,-0.03938201,0.24631828,-0.32185263,0.12686717
+FLAN,old200,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,erupting volcano,Miss,0.04876032,-0.09240967,0.14925372,-0.19534937,0.14594338
+FLAN,old200,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,erupting volcano,Miss,0.02895703,0.02461675,0.19328177,-0.31666214,0.13347611
+FLAN,old200,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,erupting volcano,Miss,0.12305318,0.00051604,0.16374949,-0.26599738,0.04553732
+FLAN,old200,test,359,A continuous jet over slick slabs.,forest waterfall,desert dunes,Miss,0.14047325,0.02386778,0.06265654,-0.17255701,0.01687629
+FLAN,mixed200,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,forest waterfall,Miss,0.25802113,-0.04976275,0.34453254,-0.29754318,0.35442696
+FLAN,mixed200,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,desert dunes,Hit,0.23152312,-0.03111521,0.09006215,-0.05937883,0.16876947
+FLAN,mixed200,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,glacier valley,Miss,0.19646823,0.25282558,0.08930232,-0.12640508,0.12523952
+FLAN,mixed200,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.30816509,0.06962375,0.08525921,0.00049896,0.05774546
+FLAN,mixed200,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,0.02566589,0.21316327,-0.03917346,0.08278853,0.15833177
+FLAN,mixed200,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,forest waterfall,Miss,0.08909666,0.18707779,0.12465437,-0.01269191,0.34406378
+FLAN,mixed200,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,glacier valley,Hit,0.01904685,0.31151244,0.11110805,-0.01875007,0.13674249
+FLAN,mixed200,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,0.12487204,0.31177569,-0.01341252,0.05899935,0.12074503
+FLAN,mixed200,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,0.15366206,-0.03247035,0.2803041,-0.12958188,0.26689842
+FLAN,mixed200,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,0.00816506,0.13433634,0.27438075,0.02790279,0.23702668
+FLAN,mixed200,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.12493255,0.07997883,0.26291736,0.05665664,0.20872093
+FLAN,mixed200,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,erupting volcano,Hit,0.15365545,-0.02004339,0.19639864,0.05581547,0.06974308
+FLAN,mixed200,dev,312,An unbroken line of buildings borders the dark water.,city at night,city at night,Hit,-0.08522444,0.05116692,0.05973338,0.30717579,0.08651589
+FLAN,mixed200,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,0.05307548,0.04305895,0.06661014,0.21947101,-0.00532218
+FLAN,mixed200,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,0.04959343,0.1226841,0.08288825,0.21232282,0.08047887
+FLAN,mixed200,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,0.04262608,-0.11819402,0.01174932,0.33293205,-0.01111966
+FLAN,mixed200,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,0.15469694,0.20261037,0.12515364,-0.10681049,0.28868357
+FLAN,mixed200,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,0.13492638,0.07709106,0.27893045,-0.07065562,0.32690144
+FLAN,mixed200,dev,318,I see froth caught on stones under the trees.,forest waterfall,forest waterfall,Hit,0.00167762,0.12400666,0.1238392,0.00228115,0.2580205
+FLAN,mixed200,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,forest waterfall,Hit,0.05504905,0.07362534,0.3474894,-0.22715968,0.3823304
+FLAN,mixed200,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,erupting volcano,Miss,0.18011331,-0.07260997,0.25238717,-0.0887844,0.11715537
+FLAN,mixed200,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,erupting volcano,Miss,0.16545208,-0.00585924,0.24156627,-0.05282993,0.09444448
+FLAN,mixed200,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,erupting volcano,Miss,0.17645139,-0.01105878,0.26142228,-0.15062184,0.06459745
+FLAN,mixed200,test,323,A solitary yucca on a uniform buff incline.,desert dunes,desert dunes,Hit,0.24127461,-0.03859063,0.2025907,-0.15988596,0.11578968
+FLAN,mixed200,test,324,Paired tracks in a drift of beige powder.,desert dunes,erupting volcano,Miss,0.12377475,0.06625505,0.21590409,-0.1040343,0.11106241
+FLAN,mixed200,test,325,Alternating folds of tan and sienna.,desert dunes,erupting volcano,Miss,0.15256176,-0.21708494,0.17626381,0.04306614,-0.0148014
+FLAN,mixed200,test,326,A magenta bloom on a spiny pad.,desert dunes,forest waterfall,Miss,0.25857152,-0.14690845,0.14453703,-0.17324715,0.28938283
+FLAN,mixed200,test,327,Reddish swells with soft hollows between them.,desert dunes,desert dunes,Hit,0.40407414,-0.00929047,0.08636163,-0.1054147,-0.00048001
+FLAN,mixed200,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,0.22659535,-0.08356101,0.22713988,-0.15524366,0.05208701
+FLAN,mixed200,test,329,A turquoise meander across an ivory basin.,glacier valley,forest waterfall,Miss,0.04925744,0.07230717,0.10640357,0.01003043,0.31151034
+FLAN,mixed200,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,0.14548587,0.06353512,0.35186925,-0.1963837,0.07085328
+FLAN,mixed200,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,desert dunes,Miss,0.21449763,0.06252864,-0.05943059,-0.02297288,0.08597519
+FLAN,mixed200,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,erupting volcano,Miss,0.19338792,0.004807,0.22670088,-0.14680789,0.08555022
+FLAN,mixed200,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,erupting volcano,Miss,0.10026229,-0.08061583,0.32833488,-0.09914461,0.21179577
+FLAN,mixed200,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,desert dunes,Miss,0.24211373,-0.01933476,0.15720325,-0.10834928,0.11743137
+FLAN,mixed200,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,erupting volcano,Miss,0.07976087,-0.00426101,0.19345426,0.01704708,0.03569443
+FLAN,mixed200,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,0.09316703,-0.07776911,0.24170229,-0.00449756,0.07744355
+FLAN,mixed200,test,337,A scarlet core visible through a fractured shell.,erupting volcano,erupting volcano,Hit,0.10593463,0.07402077,0.26441222,-0.13896187,0.17375459
+FLAN,mixed200,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.0324633,-0.06524347,0.34836838,-0.10424054,0.29135988
+FLAN,mixed200,test,339,Charcoal plates with crimson seams between them.,erupting volcano,erupting volcano,Hit,0.12831497,-0.03121761,0.18005319,0.01692212,-0.04737804
+FLAN,mixed200,test,340,Embers bursting above a rugged incline.,erupting volcano,desert dunes,Miss,0.15451237,0.08249853,0.13357305,-0.16839686,0.10844851
+FLAN,mixed200,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,0.13281808,0.00073518,0.1546861,-0.19319028,0.10329165
+FLAN,mixed200,test,342,A fan of flaming debris above a notch.,erupting volcano,forest waterfall,Miss,-0.02522922,0.03332065,0.27995128,-0.1999766,0.3031046
+FLAN,mixed200,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,desert dunes,Miss,0.21546398,0.01853693,0.11024769,-0.06145153,0.02534111
+FLAN,mixed200,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.15437004,-0.09096909,0.02379591,0.41240017,-0.08610589
+FLAN,mixed200,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,-0.12323893,0.09675604,-0.1282876,0.31108667,-0.01174336
+FLAN,mixed200,test,346,"Across the inlet, a grid of luminous panes.",city at night,glacier valley,Miss,0.08051693,0.11592365,0.05045614,0.06253051,-0.00956661
+FLAN,mixed200,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,0.08512511,-0.03676383,-0.15295416,0.3552247,-0.07052585
+FLAN,mixed200,test,348,An ivory circle above unlit tenements.,city at night,desert dunes,Miss,0.12527854,0.09114112,0.1006,0.07414468,0.03965721
+FLAN,mixed200,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,0.07271057,-0.0319071,-0.00849202,0.14875769,0.03084869
+FLAN,mixed200,test,350,Silvery flecks beneath warehouses along the quay.,city at night,erupting volcano,Miss,0.11855816,0.15404133,0.15645406,-0.03701375,-0.00524963
+FLAN,mixed200,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,-0.09014043,0.02567783,0.10533508,0.26134284,0.08379954
+FLAN,mixed200,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,desert dunes,Miss,0.47490953,-0.10663161,0.01435647,-0.19788341,0.06410918
+FLAN,mixed200,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,forest waterfall,Hit,-0.00549856,0.07208316,0.30086443,-0.17897146,0.30607106
+FLAN,mixed200,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,0.08049067,-0.05919738,0.26585634,-0.09925285,0.4009585
+FLAN,mixed200,test,355,A churning eddy directly beneath the brink.,forest waterfall,erupting volcano,Miss,0.04913249,0.00315079,0.39467719,-0.28175156,0.33407196
+FLAN,mixed200,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,erupting volcano,Miss,-0.04903852,-0.0539039,0.25937278,-0.07274893,0.25266159
+FLAN,mixed200,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,erupting volcano,Miss,0.08658444,0.02420167,0.25453301,-0.27882434,0.21151231
+FLAN,mixed200,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,erupting volcano,Miss,0.17844031,0.05274649,0.26277341,-0.19983718,0.23928757
+FLAN,mixed200,test,359,A continuous jet over slick slabs.,forest waterfall,erupting volcano,Miss,0.08410446,0.14119885,0.22186969,-0.06502118,0.1933365
+Smol,old100,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,glacier valley,Miss,-0.1987345,0.32467554,-0.03482315,0.0167529,-0.03041854
+Smol,old100,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,glacier valley,Miss,-0.06481617,0.2624098,-0.21631175,0.17596314,-0.02014966
+Smol,old100,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,glacier valley,Miss,-0.18748248,0.26522805,0.0233844,-0.05059059,0.01269262
+Smol,old100,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,glacier valley,Miss,-0.02915824,0.12157854,0.03160718,-0.16369937,0.06531998
+Smol,old100,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.02192365,0.28832411,-0.1798583,0.01617181,0.02365882
+Smol,old100,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,glacier valley,Hit,-0.17238106,0.29889926,-0.13137428,0.12840829,0.01793795
+Smol,old100,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,city at night,Miss,-0.11301121,0.14457263,-0.29543373,0.30258763,0.11626201
+Smol,old100,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.08601422,0.33360868,-0.23218882,0.15913481,-0.00508956
+Smol,old100,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,forest waterfall,Miss,-0.1254171,0.12505593,-0.1215881,-0.03354992,0.21501446
+Smol,old100,dev,309,A red channel divides around a block of black rock.,erupting volcano,desert dunes,Miss,0.19770826,-0.04318196,-0.14892402,-0.07677311,0.10214791
+Smol,old100,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,glacier valley,Miss,-0.04580326,0.18515582,-0.19086227,0.12032401,0.02644392
+Smol,old100,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,0.11817934,0.05231701,-0.2601762,0.21527366,0.0020308
+Smol,old100,dev,312,An unbroken line of buildings borders the dark water.,city at night,glacier valley,Miss,-0.15166016,0.31168901,-0.30721115,0.27862894,0.03682076
+Smol,old100,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,0.15160151,0.06285455,-0.34410307,0.22799955,0.01653637
+Smol,old100,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,0.13360509,-0.02097578,-0.32591606,0.19902701,0.15549274
+Smol,old100,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.06140545,0.15461366,-0.35977436,0.44687778,0.01003401
+Smol,old100,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,glacier valley,Miss,-0.14585544,0.31245109,-0.23076661,0.14858913,0.05404462
+Smol,old100,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,glacier valley,Miss,-0.07919145,0.22411599,-0.20035134,0.04992764,0.12492277
+Smol,old100,dev,318,I see froth caught on stones under the trees.,forest waterfall,glacier valley,Miss,-0.18601961,0.27037888,-0.0846755,0.11768335,-0.00043207
+Smol,old100,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,glacier valley,Miss,-0.20874872,0.30023648,-0.01668486,-0.01289765,-0.01664433
+Smol,old100,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,erupting volcano,Miss,-0.08067312,0.04310462,0.13962209,0.06005452,-0.07764541
+Smol,old100,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,glacier valley,Miss,-0.10881036,0.18610586,-0.05391382,0.00160779,0.02667705
+Smol,old100,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,forest waterfall,Miss,-0.07854805,0.05122469,0.00371432,0.05468287,0.08420913
+Smol,old100,test,323,A solitary yucca on a uniform buff incline.,desert dunes,glacier valley,Miss,-0.2454998,0.16597328,0.15325282,-0.0675872,-0.03832064
+Smol,old100,test,324,Paired tracks in a drift of beige powder.,desert dunes,desert dunes,Hit,0.24290653,-0.10742403,-0.06395058,-0.1944491,0.14453828
+Smol,old100,test,325,Alternating folds of tan and sienna.,desert dunes,desert dunes,Hit,0.15481662,-0.08761394,-0.12411414,-0.03426274,0.12470273
+Smol,old100,test,326,A magenta bloom on a spiny pad.,desert dunes,erupting volcano,Miss,-0.24810049,0.09582615,0.21137689,-0.11389184,-0.01871007
+Smol,old100,test,327,Reddish swells with soft hollows between them.,desert dunes,forest waterfall,Miss,-0.10386725,0.02986525,0.00131263,0.00342797,0.12701305
+Smol,old100,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,-0.14854965,0.11065264,0.13235486,-0.05310132,-0.02367186
+Smol,old100,test,329,A turquoise meander across an ivory basin.,glacier valley,glacier valley,Hit,-0.19144937,0.2719829,-0.0091223,0.01629069,-0.0437118
+Smol,old100,test,330,Larches beneath crags dusted in powder.,glacier valley,glacier valley,Hit,-0.23522958,0.2823829,0.02551484,0.06446941,-0.06846882
+Smol,old100,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,glacier valley,Hit,0.05986359,0.20464641,-0.03350897,-0.16733336,-0.04336932
+Smol,old100,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,glacier valley,Hit,-0.29097118,0.17502476,-0.03879932,0.09650381,0.04590656
+Smol,old100,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,glacier valley,Hit,0.038876,0.12372486,-0.0581232,-0.01700281,-0.00855783
+Smol,old100,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,forest waterfall,Miss,0.07246446,-0.00490641,-0.13278486,-0.0027191,0.12157256
+Smol,old100,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,forest waterfall,Miss,-0.04923523,0.09729978,0.01875896,-0.14335367,0.12190387
+Smol,old100,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,desert dunes,Miss,0.06785556,0.01527966,-0.12249182,-0.00997189,0.05038952
+Smol,old100,test,337,A scarlet core visible through a fractured shell.,erupting volcano,forest waterfall,Miss,0.04223691,0.05289853,-0.19393357,0.01926232,0.18191529
+Smol,old100,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,glacier valley,Miss,-0.16647887,0.19114103,-0.09233916,0.09297191,0.05656149
+Smol,old100,test,339,Charcoal plates with crimson seams between them.,erupting volcano,city at night,Miss,-0.00084542,0.00088799,-0.10618005,0.1260636,0.06156301
+Smol,old100,test,340,Embers bursting above a rugged incline.,erupting volcano,glacier valley,Miss,-0.07976523,0.31637366,-0.15304448,0.13295408,-0.06785486
+Smol,old100,test,341,Purple vapor with a luminous underside.,erupting volcano,forest waterfall,Miss,0.06060846,-0.06622195,-0.15838729,0.01470878,0.22294858
+Smol,old100,test,342,A fan of flaming debris above a notch.,erupting volcano,glacier valley,Miss,-0.20206627,0.18765474,-0.15534394,0.16363276,0.10129234
+Smol,old100,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,erupting volcano,Hit,-0.21021654,0.13432694,0.18580071,0.03577814,-0.13090867
+Smol,old100,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,0.04003956,0.04231955,-0.38457203,0.50018017,0.0287009
+Smol,old100,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,-0.10848859,0.00039608,-0.2077825,0.41600364,0.06183787
+Smol,old100,test,346,"Across the inlet, a grid of luminous panes.",city at night,desert dunes,Miss,0.1731938,-0.12575435,-0.17006412,-0.03936313,0.17224311
+Smol,old100,test,347,Slim aerials on neighboring concrete terraces.,city at night,forest waterfall,Miss,0.09834472,-0.10668859,-0.21969016,0.15919038,0.17476067
+Smol,old100,test,348,An ivory circle above unlit tenements.,city at night,erupting volcano,Miss,-0.42372019,0.17971568,0.18158033,0.07001427,-0.06122078
+Smol,old100,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,0.10793632,-0.03630347,-0.29275153,0.20812187,0.17192861
+Smol,old100,test,350,Silvery flecks beneath warehouses along the quay.,city at night,glacier valley,Miss,-0.25164105,0.20828031,0.13393627,0.12276683,-0.1560958
+Smol,old100,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,-0.10907572,0.06873907,-0.12185568,0.23843435,0.05915081
+Smol,old100,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,city at night,Miss,0.04345603,-0.04690324,-0.28524627,0.24767093,0.23939693
+Smol,old100,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,glacier valley,Miss,-0.27718516,0.18934723,0.15739345,-0.06184687,-0.04287954
+Smol,old100,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,-0.07698573,0.06126443,-0.0849956,0.0458782,0.13338247
+Smol,old100,test,355,A churning eddy directly beneath the brink.,forest waterfall,glacier valley,Miss,-0.158496,0.2294382,-0.22780462,0.21591587,0.08498364
+Smol,old100,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,glacier valley,Miss,-0.05888832,0.10879354,-0.07553322,0.10655274,0.07595992
+Smol,old100,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,forest waterfall,Hit,-0.17411954,0.07915996,-0.12022932,0.0623529,0.22178963
+Smol,old100,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,0.07867636,-0.07329201,-0.20275754,0.06900481,0.25226862
+Smol,old100,test,359,A continuous jet over slick slabs.,forest waterfall,glacier valley,Miss,0.04432468,0.10052654,0.0951699,-0.15222874,-0.09417718
+Smol,new100,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,glacier valley,Miss,-0.03695073,0.36084246,0.09577376,-0.53699921,0.24856373
+Smol,new100,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,glacier valley,Miss,-0.15335694,0.20349625,0.11090002,-0.17348661,-0.0294624
+Smol,new100,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.22489332,0.01741557,-0.01540376,-0.27300021,0.22107783
+Smol,new100,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.54844027,-0.28543482,-0.09838611,-0.16146217,0.07807695
+Smol,new100,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.32573567,0.42688116,-0.05900628,-0.12424548,0.0818314
+Smol,new100,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,glacier valley,Hit,-0.34237847,0.44159573,0.01884312,-0.31773058,0.19289069
+Smol,new100,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,city at night,Miss,0.00517708,-0.12551747,-0.16603092,0.32337791,-0.03928614
+Smol,new100,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.40492846,0.60638882,-0.07211181,-0.37487525,0.28935774
+Smol,new100,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,-0.14945827,-0.00246669,0.32698657,-0.23418342,0.13932113
+Smol,new100,dev,309,A red channel divides around a block of black rock.,erupting volcano,city at night,Miss,0.22847001,-0.47630742,0.19135425,0.33212082,-0.28874789
+Smol,new100,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,0.09253697,-0.27265826,0.24841804,-0.09358591,0.11729112
+Smol,new100,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.04909837,-0.21488389,0.27427588,0.29913311,-0.36803395
+Smol,new100,dev,312,An unbroken line of buildings borders the dark water.,city at night,glacier valley,Miss,-0.49504059,0.60629076,-0.04330522,-0.17409898,0.01593293
+Smol,new100,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,-0.19376068,-0.14276889,0.12557375,0.37037576,-0.3193973
+Smol,new100,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,0.29277721,-0.4477488,-0.24872122,0.59726411,-0.27526554
+Smol,new100,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.19662056,-0.09064626,-0.35964572,0.59117887,-0.14626463
+Smol,new100,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,-0.23098399,0.3007814,-0.13611505,-0.20537247,0.30468948
+Smol,new100,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,glacier valley,Miss,-0.11922058,0.35336169,-0.01730147,-0.31420249,0.20111513
+Smol,new100,dev,318,I see froth caught on stones under the trees.,forest waterfall,forest waterfall,Hit,0.03456739,-0.06152431,-0.07032258,-0.01561683,0.19289776
+Smol,new100,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,desert dunes,Miss,0.25659756,-0.15566764,0.05473824,-0.25340221,0.25463191
+Smol,new100,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,desert dunes,Hit,0.13664592,-0.33607528,0.04147327,0.12131791,0.07412398
+Smol,new100,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,desert dunes,Hit,0.32745192,-0.0461041,-0.0534075,-0.11664007,0.04958727
+Smol,new100,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,desert dunes,Hit,0.20071898,-0.06320497,0.04818414,-0.08584196,-0.01972904
+Smol,new100,test,323,A solitary yucca on a uniform buff incline.,desert dunes,desert dunes,Hit,0.16595208,-0.07968533,0.02567414,-0.19588291,0.11883531
+Smol,new100,test,324,Paired tracks in a drift of beige powder.,desert dunes,desert dunes,Hit,0.31938645,-0.42881366,0.12561207,0.14808194,-0.10153276
+Smol,new100,test,325,Alternating folds of tan and sienna.,desert dunes,desert dunes,Hit,0.57549663,-0.447575,-0.17080481,0.28939945,-0.27822414
+Smol,new100,test,326,A magenta bloom on a spiny pad.,desert dunes,desert dunes,Hit,0.37845753,-0.31416173,0.17475624,-0.21353962,0.08800877
+Smol,new100,test,327,Reddish swells with soft hollows between them.,desert dunes,desert dunes,Hit,0.34996404,-0.29663769,-0.03736579,0.03895546,-0.00757854
+Smol,new100,test,328,Serrated spires encrusted with chalky frost.,glacier valley,desert dunes,Miss,0.20521007,-0.1202364,0.07207485,-0.04916253,-0.09524227
+Smol,new100,test,329,A turquoise meander across an ivory basin.,glacier valley,glacier valley,Hit,-0.11549504,0.2707991,0.06722844,-0.39993224,0.1916952
+Smol,new100,test,330,Larches beneath crags dusted in powder.,glacier valley,glacier valley,Hit,-0.04306444,0.22300275,-0.00508817,-0.15507219,-0.02706062
+Smol,new100,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,erupting volcano,Miss,-0.10078442,-0.00870724,0.39388026,-0.30143013,0.03584437
+Smol,new100,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,city at night,Miss,-0.02405398,-0.03875479,0.04441296,0.08088191,-0.05755164
+Smol,new100,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,erupting volcano,Miss,0.15411087,-0.38341574,0.25065482,-0.00434116,0.06779653
+Smol,new100,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,desert dunes,Miss,0.37392343,-0.38158406,0.10302051,0.07574023,-0.1366441
+Smol,new100,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,erupting volcano,Miss,0.01221365,-0.15780331,0.14471414,0.05205704,-0.00887132
+Smol,new100,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,0.06683944,-0.57795153,0.33302784,0.2384643,-0.06749096
+Smol,new100,test,337,A scarlet core visible through a fractured shell.,erupting volcano,desert dunes,Miss,0.42448674,-0.38757777,-0.01355299,0.07738715,-0.02956246
+Smol,new100,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.22792294,-0.10230753,0.29389223,-0.07786857,0.21544171
+Smol,new100,test,339,Charcoal plates with crimson seams between them.,erupting volcano,desert dunes,Miss,0.29889977,-0.26998261,0.00189292,0.1752385,-0.21277469
+Smol,new100,test,340,Embers bursting above a rugged incline.,erupting volcano,forest waterfall,Miss,-0.28593619,0.23815035,0.03823921,-0.24883149,0.31293406
+Smol,new100,test,341,Purple vapor with a luminous underside.,erupting volcano,desert dunes,Miss,0.33301864,-0.5267511,0.23566698,0.12814177,-0.05305579
+Smol,new100,test,342,A fan of flaming debris above a notch.,erupting volcano,forest waterfall,Miss,-0.23568711,-0.09998385,0.09197916,0.10393578,0.17317067
+Smol,new100,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,erupting volcano,Hit,-0.15965157,0.07728797,0.09167408,-0.01402214,0.00257568
+Smol,new100,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,0.07591382,-0.23895772,-0.24459235,0.51926918,-0.20689598
+Smol,new100,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,-0.33078726,-0.00901794,-0.11244453,0.42668018,-0.12299883
+Smol,new100,test,346,"Across the inlet, a grid of luminous panes.",city at night,city at night,Hit,0.06096164,-0.38416228,0.02647935,0.37772688,-0.22106466
+Smol,new100,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,0.01246963,-0.31590588,-0.12367515,0.46101768,-0.18158021
+Smol,new100,test,348,An ivory circle above unlit tenements.,city at night,forest waterfall,Miss,-0.03265952,-0.05022286,-0.11448254,0.0867336,0.09000108
+Smol,new100,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,desert dunes,Miss,0.41947803,-0.32237628,-0.17087278,0.40577354,-0.38288191
+Smol,new100,test,350,Silvery flecks beneath warehouses along the quay.,city at night,city at night,Hit,-0.11892587,0.03506099,-0.08454784,0.07249859,0.06718931
+Smol,new100,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,-0.05257793,-0.24774125,0.04779777,0.27466902,-0.01715753
+Smol,new100,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,desert dunes,Miss,0.27122615,-0.23306535,-0.14084288,0.12198539,0.00330472
+Smol,new100,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,0.03601473,-0.20142122,0.42793561,-0.22045245,0.07251681
+Smol,new100,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,desert dunes,Miss,0.34005861,-0.38893543,-0.13587365,0.18151922,0.10853299
+Smol,new100,test,355,A churning eddy directly beneath the brink.,forest waterfall,forest waterfall,Hit,-0.24732151,-0.0326424,0.04778049,0.07267105,0.16498603
+Smol,new100,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,forest waterfall,Hit,-0.00350195,-0.18978571,-0.04731164,0.07654935,0.2266352
+Smol,new100,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,forest waterfall,Hit,0.12236505,-0.28608578,0.06769413,-0.00699588,0.19106945
+Smol,new100,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,desert dunes,Miss,0.24312846,-0.43261835,-0.03401076,0.21298501,0.07057484
+Smol,new100,test,359,A continuous jet over slick slabs.,forest waterfall,erupting volcano,Miss,0.02487462,-0.25974459,0.18975594,0.16770383,-0.08711794
+Smol,old200,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,glacier valley,Miss,-0.13377308,0.36957278,0.00714871,-0.0018663,-0.16170981
+Smol,old200,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,glacier valley,Miss,-0.13274642,0.31438177,-0.14622133,0.14700517,-0.09491928
+Smol,old200,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,glacier valley,Miss,-0.12474272,0.33466127,0.08884139,-0.10200868,-0.12333686
+Smol,old200,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,glacier valley,Miss,-0.01962211,0.13067007,0.09926602,-0.19348729,-0.00090154
+Smol,old200,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.10373405,0.31672669,-0.1093907,0.02904445,-0.07060913
+Smol,old200,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,glacier valley,Hit,-0.14390966,0.34252874,-0.08488146,0.14125379,-0.13506654
+Smol,old200,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,city at night,Miss,-0.23789138,0.20133628,-0.25363533,0.27396685,0.07513996
+Smol,old200,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.07696349,0.38985438,-0.18729337,0.14088548,-0.1201283
+Smol,old200,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,glacier valley,Miss,-0.23481273,0.1455052,-0.00812474,-0.07037493,0.13550804
+Smol,old200,dev,309,A red channel divides around a block of black rock.,erupting volcano,forest waterfall,Miss,-0.04063235,-0.04651545,-0.00464969,-0.1266376,0.14033436
+Smol,old200,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,glacier valley,Miss,-0.16816062,0.25608772,-0.11858647,0.04540966,0.00591104
+Smol,old200,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.01378976,0.11377888,-0.18995197,0.16664761,-0.01126849
+Smol,old200,dev,312,An unbroken line of buildings borders the dark water.,city at night,glacier valley,Miss,-0.21388264,0.372318,-0.2545947,0.26673694,-0.06301252
+Smol,old200,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,-0.08759511,0.09201596,-0.25834708,0.20386603,0.0598765
+Smol,old200,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,forest waterfall,Miss,-0.1157129,0.02640342,-0.22211312,0.13095421,0.19020738
+Smol,old200,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.22202318,0.21263379,-0.29905715,0.44344222,-0.04424294
+Smol,old200,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,glacier valley,Miss,-0.21581162,0.35115117,-0.16088117,0.1316154,-0.04706385
+Smol,old200,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,glacier valley,Miss,-0.13195745,0.26826484,-0.12260591,0.03038861,0.02956223
+Smol,old200,dev,318,I see froth caught on stones under the trees.,forest waterfall,glacier valley,Miss,-0.1522949,0.31058456,-0.06346461,0.1145366,-0.11182387
+Smol,old200,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,glacier valley,Miss,-0.1888198,0.31264012,0.05245772,-0.03113295,-0.11918104
+Smol,old200,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,erupting volcano,Miss,0.09215988,0.07432869,0.12025333,0.07544173,-0.22770195
+Smol,old200,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,glacier valley,Miss,-0.11635578,0.24228031,0.04580288,-0.05213519,-0.08424562
+Smol,old200,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,glacier valley,Miss,0.06224496,0.07745551,0.02982128,0.03403935,-0.07600229
+Smol,old200,test,323,A solitary yucca on a uniform buff incline.,desert dunes,glacier valley,Miss,-0.09491696,0.18303652,0.17199736,-0.06880231,-0.17337144
+Smol,old200,test,324,Paired tracks in a drift of beige powder.,desert dunes,forest waterfall,Miss,0.11414923,-0.13290957,0.05070284,-0.23942393,0.15646522
+Smol,old200,test,325,Alternating folds of tan and sienna.,desert dunes,forest waterfall,Miss,-0.01294012,-0.05398652,-0.01649845,-0.11921384,0.16480014
+Smol,old200,test,326,A magenta bloom on a spiny pad.,desert dunes,erupting volcano,Miss,-0.05957867,0.12178027,0.22124497,-0.15560534,-0.1337639
+Smol,old200,test,327,Reddish swells with soft hollows between them.,desert dunes,glacier valley,Miss,-0.02358473,0.06372156,0.03324497,-0.05764581,0.04266575
+Smol,old200,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,-0.0646298,0.12870713,0.20722303,-0.06188472,-0.18411508
+Smol,old200,test,329,A turquoise meander across an ivory basin.,glacier valley,glacier valley,Hit,-0.09022503,0.29144688,0.02013598,0.0266935,-0.17304729
+Smol,old200,test,330,Larches beneath crags dusted in powder.,glacier valley,glacier valley,Hit,-0.14310208,0.31794334,0.08307867,0.04692173,-0.23587276
+Smol,old200,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,glacier valley,Hit,-0.01432884,0.21175026,0.06978358,-0.16820766,-0.10055001
+Smol,old200,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,glacier valley,Hit,-0.29626329,0.18880313,0.00614717,0.07761085,-0.03791797
+Smol,old200,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,glacier valley,Hit,0.01701056,0.13430242,0.03723705,-0.04279175,-0.09069528
+Smol,old200,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,forest waterfall,Miss,-0.03744,0.00397971,-0.02514858,-0.05822308,0.09387619
+Smol,old200,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,erupting volcano,Miss,-0.05184808,0.07543655,0.11838648,-0.11707606,-0.01514307
+Smol,old200,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,forest waterfall,Miss,-0.1632752,0.00390648,0.01103947,-0.03157393,0.06472661
+Smol,old200,test,337,A scarlet core visible through a fractured shell.,erupting volcano,forest waterfall,Miss,-0.1488694,0.09429019,-0.07377855,-0.05027075,0.16306491
+Smol,old200,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,glacier valley,Miss,-0.19740696,0.22294038,-0.04510136,0.10105811,-0.05584178
+Smol,old200,test,339,Charcoal plates with crimson seams between them.,erupting volcano,city at night,Miss,-0.04131793,0.01827478,-0.01523267,0.09527501,-0.0149401
+Smol,old200,test,340,Embers bursting above a rugged incline.,erupting volcano,glacier valley,Miss,-0.05495295,0.37134975,-0.1281534,0.12708502,-0.18390263
+Smol,old200,test,341,Purple vapor with a luminous underside.,erupting volcano,forest waterfall,Miss,-0.09202336,-0.03601432,-0.04741073,-0.07784113,0.22752018
+Smol,old200,test,342,A fan of flaming debris above a notch.,erupting volcano,glacier valley,Miss,-0.24647886,0.20859894,-0.11177866,0.17883334,-0.00760186
+Smol,old200,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,erupting volcano,Hit,0.05866862,0.1439586,0.1582714,0.1048563,-0.34014992
+Smol,old200,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.06858365,0.11436169,-0.3540215,0.44738827,0.00941697
+Smol,old200,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,-0.07070318,0.03588617,-0.22757015,0.44113079,-0.0484985
+Smol,old200,test,346,"Across the inlet, a grid of luminous panes.",city at night,forest waterfall,Miss,-0.1038117,-0.15717031,-0.05691655,-0.02613712,0.21405133
+Smol,old200,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,-0.06865435,-0.11243289,-0.13612975,0.17972341,0.13782323
+Smol,old200,test,348,An ivory circle above unlit tenements.,city at night,erupting volcano,Miss,-0.21678721,0.15908815,0.17432146,0.12294543,-0.24280682
+Smol,old200,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,forest waterfall,Miss,-0.07842665,0.02513021,-0.18685087,0.14277247,0.1573807
+Smol,old200,test,350,Silvery flecks beneath warehouses along the quay.,city at night,glacier valley,Miss,-0.04189505,0.22159371,0.10972919,0.18879707,-0.34682438
+Smol,old200,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,-0.09663193,0.09790687,-0.08054584,0.24158665,-0.07051331
+Smol,old200,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,forest waterfall,Hit,-0.01283749,0.00983136,-0.23679476,0.17440477,0.17830518
+Smol,old200,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,glacier valley,Miss,-0.17132885,0.22061073,0.20700651,-0.07603318,-0.17955946
+Smol,old200,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,glacier valley,Miss,-0.11635283,0.11378646,-0.0153117,-0.020307,0.07489149
+Smol,old200,test,355,A churning eddy directly beneath the brink.,forest waterfall,glacier valley,Miss,-0.24107715,0.27639616,-0.17153966,0.224243,-0.01857135
+Smol,old200,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,glacier valley,Miss,-0.00285758,0.18097705,-0.04459461,0.06240848,-0.05636119
+Smol,old200,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,forest waterfall,Hit,-0.2691401,0.10166711,-0.03587259,0.01920139,0.14593917
+Smol,old200,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,-0.07982432,-0.04814989,-0.08706434,0.0193279,0.20143249
+Smol,old200,test,359,A continuous jet over slick slabs.,forest waterfall,erupting volcano,Miss,0.04944369,0.09584725,0.1591593,-0.13083901,-0.16675721
+Smol,mixed200,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,glacier valley,Miss,-0.46650624,0.25880317,0.07263946,-0.49773439,-0.12722936
+Smol,mixed200,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,glacier valley,Miss,-0.44108144,0.11893798,-0.12036682,-0.20374332,-0.22464306
+Smol,mixed200,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,glacier valley,Miss,-0.27279077,0.1404635,0.13762228,-0.44832695,-0.02832762
+Smol,mixed200,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.1403196,-0.13199877,0.08323118,-0.37900236,0.01199651
+Smol,mixed200,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.42391333,0.33250658,-0.11575869,-0.28319355,-0.09585972
+Smol,mixed200,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,glacier valley,Hit,-0.59430782,0.24260287,-0.06847656,-0.31528109,-0.10833984
+Smol,mixed200,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,city at night,Miss,-0.22604705,0.01970077,-0.24364132,0.2146236,0.03718601
+Smol,mixed200,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.55224139,0.38362516,-0.18824219,-0.32379263,-0.09936945
+Smol,mixed200,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,forest waterfall,Miss,-0.4684066,-0.0745474,0.09052918,-0.40782537,0.09770159
+Smol,mixed200,dev,309,A red channel divides around a block of black rock.,erupting volcano,desert dunes,Miss,0.11750656,-0.35958024,0.05932654,-0.01737785,-0.12219395
+Smol,mixed200,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.23175478,-0.12462692,-0.01293328,-0.18313379,-0.06361443
+Smol,mixed200,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.17646959,-0.17704263,-0.0479358,0.10327181,-0.28787349
+Smol,mixed200,dev,312,An unbroken line of buildings borders the dark water.,city at night,glacier valley,Miss,-0.62917489,0.32555752,-0.27728014,-0.12171545,-0.14614504
+Smol,mixed200,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,-0.19376445,-0.14003871,-0.19638184,0.16602425,-0.23984271
+Smol,mixed200,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,0.09098304,-0.31925329,-0.31800159,0.31241179,-0.05182125
+Smol,mixed200,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.36094746,-0.0069312,-0.40896879,0.42295148,-0.15843243
+Smol,mixed200,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,glacier valley,Miss,-0.50650478,0.25243523,-0.20890736,-0.23710782,-0.00569833
+Smol,mixed200,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,glacier valley,Miss,-0.41205322,0.20570907,-0.12901176,-0.3735863,0.03719949
+Smol,mixed200,dev,318,I see froth caught on stones under the trees.,forest waterfall,glacier valley,Miss,-0.31380619,0.14411646,0.00379375,-0.15268595,0.00343601
+Smol,mixed200,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,erupting volcano,Miss,-0.26656539,0.05146785,0.11226001,-0.38573897,-0.04465449
+Smol,mixed200,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,erupting volcano,Miss,-0.0359285,-0.12754706,0.27585245,-0.03928412,-0.02861703
+Smol,mixed200,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,glacier valley,Miss,-0.09784906,0.07355291,0.06434008,-0.30744133,-0.06386815
+Smol,mixed200,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,erupting volcano,Miss,-0.06048478,0.02317665,0.15759119,-0.21272807,0.00349243
+Smol,mixed200,test,323,A solitary yucca on a uniform buff incline.,desert dunes,erupting volcano,Miss,-0.25640018,0.01605627,0.25245007,-0.35447424,-0.08602413
+Smol,mixed200,test,324,Paired tracks in a drift of beige powder.,desert dunes,desert dunes,Hit,0.28884606,-0.3210128,0.13676499,-0.15028174,0.04029164
+Smol,mixed200,test,325,Alternating folds of tan and sienna.,desert dunes,desert dunes,Hit,0.35725319,-0.33906012,-0.07391644,0.02675355,-0.06606506
+Smol,mixed200,test,326,A magenta bloom on a spiny pad.,desert dunes,erupting volcano,Miss,-0.05226838,-0.14753794,0.37195855,-0.36545742,-0.03687881
+Smol,mixed200,test,327,Reddish swells with soft hollows between them.,desert dunes,erupting volcano,Miss,0.04509531,-0.14604,0.09632709,-0.13072676,0.07658603
+Smol,mixed200,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,-0.14384007,-0.03117824,0.26433841,-0.25255252,-0.16074256
+Smol,mixed200,test,329,A turquoise meander across an ivory basin.,glacier valley,glacier valley,Hit,-0.45229537,0.19151536,0.07751609,-0.41212465,-0.13064288
+Smol,mixed200,test,330,Larches beneath crags dusted in powder.,glacier valley,glacier valley,Hit,-0.41989409,0.25426026,0.11810866,-0.2596585,-0.2122001
+Smol,mixed200,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,erupting volcano,Miss,-0.20856198,0.02627549,0.2098036,-0.45703921,-0.16363681
+Smol,mixed200,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,glacier valley,Hit,-0.32780359,0.10084743,0.0967691,-0.04400142,-0.05191827
+Smol,mixed200,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,erupting volcano,Miss,-0.08902109,-0.1879644,0.19402891,-0.25273642,-0.09967185
+Smol,mixed200,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,desert dunes,Miss,0.14218111,-0.25925864,0.05989836,-0.14103562,-0.03267047
+Smol,mixed200,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,erupting volcano,Miss,-0.19496475,-0.02478564,0.26070475,-0.29704265,0.02848005
+Smol,mixed200,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,-0.0513441,-0.37736565,0.15835667,-0.03446407,-0.06419438
+Smol,mixed200,test,337,A scarlet core visible through a fractured shell.,erupting volcano,forest waterfall,Miss,0.05321034,-0.27276746,-0.09910317,-0.14433795,0.05555461
+Smol,mixed200,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.4485363,0.02153152,0.14784533,-0.20861754,0.04250459
+Smol,mixed200,test,339,Charcoal plates with crimson seams between them.,erupting volcano,desert dunes,Miss,0.03635479,-0.18859061,0.02762931,0.0224872,-0.11675258
+Smol,mixed200,test,340,Embers bursting above a rugged incline.,erupting volcano,glacier valley,Miss,-0.4239272,0.2767404,-0.0523185,-0.26344871,-0.06075539
+Smol,mixed200,test,341,Purple vapor with a luminous underside.,erupting volcano,desert dunes,Miss,0.16709656,-0.37137761,0.13589821,-0.07559938,0.16035883
+Smol,mixed200,test,342,A fan of flaming debris above a notch.,erupting volcano,forest waterfall,Miss,-0.48886537,0.00992717,-0.0048114,-0.04960035,0.05757862
+Smol,mixed200,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,erupting volcano,Hit,-0.36591457,0.15428723,0.3282937,-0.16274171,-0.18142078
+Smol,mixed200,test,344,Stacked stories with lamps in isolated rooms.,city at night,city at night,Hit,-0.01525721,-0.06203986,-0.34141819,0.51601253,-0.09454873
+Smol,mixed200,test,345,Hotel signs mirrored in the bay below.,city at night,city at night,Hit,-0.38746498,0.00822829,-0.1380292,0.36918762,-0.04984885
+Smol,mixed200,test,346,"Across the inlet, a grid of luminous panes.",city at night,city at night,Hit,0.00684343,-0.3876144,-0.06226596,0.0525731,-0.03743296
+Smol,mixed200,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,-0.0565121,-0.28370646,-0.13270862,0.21527222,0.01108746
+Smol,mixed200,test,348,An ivory circle above unlit tenements.,city at night,erupting volcano,Miss,-0.38526511,0.122445,0.21319649,-0.05562027,-0.04639255
+Smol,mixed200,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,0.1255449,-0.27121816,-0.24640891,0.17777639,-0.09992939
+Smol,mixed200,test,350,Silvery flecks beneath warehouses along the quay.,city at night,erupting volcano,Miss,-0.37820854,0.18309802,0.19221549,-0.06514007,-0.1655062
+Smol,mixed200,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,city at night,Hit,-0.32889363,-0.13496067,0.04202573,0.09837672,-0.05353516
+Smol,mixed200,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,forest waterfall,Hit,0.05924645,-0.1774132,-0.21322521,0.06208033,0.17676808
+Smol,mixed200,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.40666398,-0.0514936,0.46168124,-0.3981435,-0.13522562
+Smol,mixed200,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,0.10814161,-0.15618891,0.00276669,-0.00843634,0.18918163
+Smol,mixed200,test,355,A churning eddy directly beneath the brink.,forest waterfall,glacier valley,Miss,-0.47239208,0.08858875,-0.10916648,-0.03244292,0.04825478
+Smol,mixed200,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,forest waterfall,Hit,-0.19540825,-0.00724658,0.04416553,-0.09418033,0.14716323
+Smol,mixed200,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,forest waterfall,Hit,-0.24838726,-0.15829528,0.02650072,-0.17841873,0.21463764
+Smol,mixed200,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,0.00173217,-0.37619682,-0.08656491,-0.06129348,0.20652897
+Smol,mixed200,test,359,A continuous jet over slick slabs.,forest waterfall,erupting volcano,Miss,-0.03829099,-0.0412091,0.34432249,-0.1414804,-0.17035969
+TFIDF,old100,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,desert dunes,Hit,0.19852807,-0.0475339,-0.05027771,-0.0594488,-0.04386879
+TFIDF,old100,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,city at night,Miss,0.00061227,-0.01410133,-0.00923994,0.03216727,-0.01090064
+TFIDF,old100,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.29443617,-0.07077546,-0.07880978,-0.07421948,-0.07714814
+TFIDF,old100,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,erupting volcano,Miss,0.04021164,-0.05578764,0.09425255,-0.03342353,-0.04743424
+TFIDF,old100,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.0499397,0.07505032,-0.02068584,0.05003604,-0.05514763
+TFIDF,old100,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,forest waterfall,Miss,-0.08940618,-0.1113437,-0.10611685,-0.05317742,0.36414609
+TFIDF,old100,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,desert dunes,Miss,0.03410831,-0.02234139,0.00749684,0.00464588,-0.02518458
+TFIDF,old100,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.01189235,0.17967499,-0.08668218,-0.01119644,-0.06918772
+TFIDF,old100,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,-0.10233503,-0.00820763,0.32049518,-0.10562841,-0.10067009
+TFIDF,old100,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,-0.00731696,-0.0181756,0.11530522,-0.04700245,-0.04474075
+TFIDF,old100,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.03904568,-0.02984233,0.08448774,-0.04348122,0.02818426
+TFIDF,old100,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.08488226,0.01674285,-0.10032412,0.12144373,0.04889338
+TFIDF,old100,dev,312,An unbroken line of buildings borders the dark water.,city at night,forest waterfall,Miss,-0.08548329,-0.08678406,-0.00540581,-0.00807967,0.18665234
+TFIDF,old100,dev,313,The highest antennas almost reach the edge of the moon.,city at night,forest waterfall,Miss,-0.01228588,-0.03965461,0.00778626,-0.02360726,0.06795921
+TFIDF,old100,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,desert dunes,Miss,0.20234259,-0.03606923,-0.04425686,-0.06893191,-0.05795778
+TFIDF,old100,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.05007183,-0.08691653,-0.0749115,0.23811572,-0.02713488
+TFIDF,old100,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,glacier valley,Miss,-0.02515891,0.10177712,0.00472443,-0.05815784,-0.0224893
+TFIDF,old100,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,-0.08013579,-0.11141297,-0.11594504,-0.03403657,0.34520969
+TFIDF,old100,dev,318,I see froth caught on stones under the trees.,forest waterfall,city at night,Miss,-0.01985215,-0.01598664,-0.00950496,0.05276182,-0.00722028
+TFIDF,old100,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,glacier valley,Miss,-0.08931207,0.23173095,-0.05958331,-0.07225232,-0.00806247
+TFIDF,old100,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,desert dunes,Hit,0.03195958,0.01660454,-0.00913582,0.0099825,-0.05092779
+TFIDF,old100,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,city at night,Miss,0.00011348,0.00171947,-0.03736278,0.07465117,-0.03993175
+TFIDF,old100,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,forest waterfall,Miss,-0.02970637,-0.00348834,0.03903675,-0.04783567,0.04233581
+TFIDF,old100,test,323,A solitary yucca on a uniform buff incline.,desert dunes,city at night,Miss,0.0077349,-0.01257469,-0.0227247,0.04618719,-0.0200198
+TFIDF,old100,test,324,Paired tracks in a drift of beige powder.,desert dunes,glacier valley,Miss,-0.02880523,0.07284325,-0.00867357,0.00452628,-0.0409534
+TFIDF,old100,test,325,Alternating folds of tan and sienna.,desert dunes,forest waterfall,Miss,0.02331803,-0.05584837,0.00968772,-0.03454378,0.056694
+TFIDF,old100,test,326,A magenta bloom on a spiny pad.,desert dunes,glacier valley,Miss,-0.00124064,0.03315703,-0.0252303,-0.03226143,0.02482925
+TFIDF,old100,test,327,Reddish swells with soft hollows between them.,desert dunes,erupting volcano,Miss,-0.00356207,-0.03333606,0.02372037,0.01365833,-0.00180934
+TFIDF,old100,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,0.0028857,0.02328506,0.03263648,-0.03257366,-0.02652174
+TFIDF,old100,test,329,A turquoise meander across an ivory basin.,glacier valley,erupting volcano,Miss,0.00775187,-0.04310088,0.03694158,0.00518332,-0.00721694
+TFIDF,old100,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,-0.00629249,-0.00370366,0.0658879,-0.00481155,-0.05198195
+TFIDF,old100,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,forest waterfall,Miss,-0.04316544,-0.04307885,0.02473557,-0.03157939,0.09364299
+TFIDF,old100,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,forest waterfall,Miss,-0.00355529,-0.0529274,-0.00043404,0.011979,0.04438309
+TFIDF,old100,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,desert dunes,Miss,0.03057469,0.00242507,-0.01692259,0.02836132,-0.04648801
+TFIDF,old100,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,city at night,Miss,-0.02863768,-0.01483398,-0.03816941,0.07361379,0.00688039
+TFIDF,old100,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,forest waterfall,Miss,-0.03453349,-0.0291383,0.01025543,0.0046767,0.04854196
+TFIDF,old100,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,glacier valley,Miss,-0.00490007,0.0702397,0.01245824,-0.03136472,-0.04676097
+TFIDF,old100,test,337,A scarlet core visible through a fractured shell.,erupting volcano,glacier valley,Miss,-0.03883295,0.03731341,0.02618094,0.01378297,-0.0382826
+TFIDF,old100,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,forest waterfall,Miss,-0.02257905,-0.03285131,0.03432104,-0.07276716,0.09477173
+TFIDF,old100,test,339,Charcoal plates with crimson seams between them.,erupting volcano,desert dunes,Miss,0.03557533,-0.03008583,-0.02148142,-0.01137934,0.02621864
+TFIDF,old100,test,340,Embers bursting above a rugged incline.,erupting volcano,erupting volcano,Hit,-0.06526347,0.03353482,0.04494078,0.02236628,-0.03524337
+TFIDF,old100,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,-0.01338856,-0.01274325,0.07653393,-0.01561712,-0.03476216
+TFIDF,old100,test,342,A fan of flaming debris above a notch.,erupting volcano,forest waterfall,Miss,-0.05049202,-0.04507454,0.02609077,0.03210175,0.03813755
+TFIDF,old100,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,city at night,Miss,-0.00710271,-0.03478636,-0.00574275,0.0455221,0.00180833
+TFIDF,old100,test,344,Stacked stories with lamps in isolated rooms.,city at night,desert dunes,Miss,0.02364712,-0.02460618,0.00044292,-0.01428888,0.01337976
+TFIDF,old100,test,345,Hotel signs mirrored in the bay below.,city at night,desert dunes,Miss,0.01788607,-0.01565028,0.01438008,-0.02868214,0.01016645
+TFIDF,old100,test,346,"Across the inlet, a grid of luminous panes.",city at night,desert dunes,Miss,0.05662628,-0.00480878,-0.03717879,-0.02616926,0.00990548
+TFIDF,old100,test,347,Slim aerials on neighboring concrete terraces.,city at night,forest waterfall,Miss,-0.00040735,-0.02025948,0.0074764,-0.03830118,0.05095304
+TFIDF,old100,test,348,An ivory circle above unlit tenements.,city at night,city at night,Hit,-0.00873982,-0.00219012,0.0197427,0.02865514,-0.03864898
+TFIDF,old100,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,0.01809552,-0.01994065,-0.01657102,0.05117485,-0.03464285
+TFIDF,old100,test,350,Silvery flecks beneath warehouses along the quay.,city at night,glacier valley,Miss,0.01183988,0.01589776,0.01074982,-0.04175538,0.0023513
+TFIDF,old100,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,forest waterfall,Miss,0.00620742,-0.04135419,-0.00966206,-0.01194954,0.05607042
+TFIDF,old100,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,forest waterfall,Hit,-0.03919037,0.02334907,-0.03066272,-0.03498077,0.08245261
+TFIDF,old100,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.03304898,-0.04923462,0.05998064,0.0116434,0.01114184
+TFIDF,old100,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,-0.04919995,-0.0017497,0.01913904,-0.01699934,0.04911383
+TFIDF,old100,test,355,A churning eddy directly beneath the brink.,forest waterfall,erupting volcano,Miss,-0.03370126,-0.04358189,0.07330833,0.00939211,-0.00559733
+TFIDF,old100,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,erupting volcano,Miss,-0.04558214,-0.05546042,0.07318485,0.0163257,0.01145596
+TFIDF,old100,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,erupting volcano,Miss,-0.0038681,-0.01258955,0.03424501,-0.0374609,0.01956104
+TFIDF,old100,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,-0.02612016,-0.01126553,0.01496274,-0.02800899,0.04987234
+TFIDF,old100,test,359,A continuous jet over slick slabs.,forest waterfall,desert dunes,Miss,0.02539217,0.00656743,-0.00755737,-0.02287986,-0.00257619
+TFIDF,new100,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,desert dunes,Hit,0.1557701,-0.05762663,-0.00200758,-0.08257241,-0.01182273
+TFIDF,new100,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,desert dunes,Hit,0.08618038,-0.08174046,0.04934055,-0.04397425,-0.00719567
+TFIDF,new100,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.05637072,0.0146698,-0.00951188,-0.0101364,-0.05271993
+TFIDF,new100,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.07082258,-0.04819811,0.0515716,-0.02243613,-0.04928853
+TFIDF,new100,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.05631959,0.08817714,0.04797041,-0.01888887,-0.05618195
+TFIDF,new100,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,glacier valley,Hit,-0.02758038,0.19070086,-0.13640097,-0.13569201,0.10932452
+TFIDF,new100,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,glacier valley,Hit,-0.05578221,0.17049343,-0.05018154,-0.06149098,-0.00295528
+TFIDF,new100,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.01566279,0.10248221,-0.01661531,-0.02689289,-0.03954099
+TFIDF,new100,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,0.01862774,0.00166021,0.11141116,-0.05851726,-0.0654305
+TFIDF,new100,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,-0.00871047,-0.02039239,0.12510659,-0.06417432,-0.02311306
+TFIDF,new100,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,0.00974043,-0.06883058,0.17281008,-0.02991798,-0.07479714
+TFIDF,new100,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.06798268,-0.04157173,0.02556358,0.1050712,-0.02201432
+TFIDF,new100,dev,312,An unbroken line of buildings borders the dark water.,city at night,city at night,Hit,-0.10485403,-0.00533844,-0.06152445,0.15392292,0.00999067
+TFIDF,new100,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,-0.03628015,-0.00044015,-0.00486963,0.04831819,-0.0079747
+TFIDF,new100,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,city at night,Hit,0.05612967,-0.04929605,-0.04039228,0.10528438,-0.07826328
+TFIDF,new100,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.00770449,-0.0175331,-0.06840202,0.17378047,-0.08855071
+TFIDF,new100,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,-0.08361964,-0.03480817,-0.06921473,-0.08002895,0.26314309
+TFIDF,new100,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,-0.09438947,0.03027512,-0.05087854,-0.08981909,0.20159648
+TFIDF,new100,dev,318,I see froth caught on stones under the trees.,forest waterfall,city at night,Miss,-0.02838005,0.01606853,-0.02148432,0.01660278,0.01512013
+TFIDF,new100,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,forest waterfall,Hit,-0.01007946,-0.0077963,-0.0816887,-0.02811142,0.12074346
+TFIDF,new100,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,city at night,Miss,0.03546438,-0.05254367,-0.03631241,0.10945475,-0.06397464
+TFIDF,new100,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,glacier valley,Miss,0.00755588,0.03508623,-0.02999752,0.02045041,-0.03433096
+TFIDF,new100,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,erupting volcano,Miss,0.03110818,-0.04016057,0.0391001,-0.0173614,-0.01120668
+TFIDF,new100,test,323,A solitary yucca on a uniform buff incline.,desert dunes,city at night,Miss,0.01336494,-0.04144257,-0.04420603,0.11442049,-0.05046521
+TFIDF,new100,test,324,Paired tracks in a drift of beige powder.,desert dunes,glacier valley,Miss,-0.03415266,0.03510786,0.00608145,-0.01286296,0.00719896
+TFIDF,new100,test,325,Alternating folds of tan and sienna.,desert dunes,desert dunes,Hit,0.09406648,-0.04279235,-0.04800204,0.02493563,-0.03180504
+TFIDF,new100,test,326,A magenta bloom on a spiny pad.,desert dunes,city at night,Miss,0.02770672,-0.06751233,-0.04044869,0.12544472,-0.05389784
+TFIDF,new100,test,327,Reddish swells with soft hollows between them.,desert dunes,erupting volcano,Miss,0.02196596,-0.00836037,0.03684879,-0.04047302,-0.00695661
+TFIDF,new100,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,-0.00733527,-0.06118287,0.09803409,-0.01687605,-0.01032208
+TFIDF,new100,test,329,A turquoise meander across an ivory basin.,glacier valley,city at night,Miss,-0.00268596,-0.0500724,0.03497395,0.07682916,-0.06172988
+TFIDF,new100,test,330,Larches beneath crags dusted in powder.,glacier valley,desert dunes,Miss,0.03143853,-0.00697473,-0.01236421,-0.04109201,0.02943864
+TFIDF,new100,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,forest waterfall,Miss,-0.01768502,0.01657292,-0.02644474,-0.00092821,0.02519648
+TFIDF,new100,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,glacier valley,Hit,-0.01730749,0.03269601,-0.03364582,-0.0041321,0.02190812
+TFIDF,new100,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,glacier valley,Hit,-0.00787626,0.04896122,0.0217412,-0.02952051,-0.03109333
+TFIDF,new100,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,city at night,Miss,-0.02095265,-0.02670968,-0.05261913,0.09952163,-0.00588884
+TFIDF,new100,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,forest waterfall,Miss,0.00343304,-0.01954663,-0.01488429,0.00544158,0.0251576
+TFIDF,new100,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,0.0230594,-0.08863353,0.10289358,0.00494658,-0.04012078
+TFIDF,new100,test,337,A scarlet core visible through a fractured shell.,erupting volcano,glacier valley,Miss,-0.0349838,0.05948421,0.031318,0.01242023,-0.066846
+TFIDF,new100,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,0.00217403,-0.06087945,0.14722052,-0.01305709,-0.07009036
+TFIDF,new100,test,339,Charcoal plates with crimson seams between them.,erupting volcano,erupting volcano,Hit,-0.01384163,-0.00602329,0.02997613,-0.02196569,0.01294594
+TFIDF,new100,test,340,Embers bursting above a rugged incline.,erupting volcano,erupting volcano,Hit,0.00075073,-0.00150883,0.05385907,-0.00088368,-0.05057605
+TFIDF,new100,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,-0.00123892,-0.06308337,0.07775702,-0.02398344,0.01201355
+TFIDF,new100,test,342,A fan of flaming debris above a notch.,erupting volcano,erupting volcano,Hit,0.00044405,-0.00919915,0.04160035,-0.00065829,-0.03032184
+TFIDF,new100,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,city at night,Miss,-0.02693096,-0.04972997,0.03413693,0.04763514,-0.00683613
+TFIDF,new100,test,344,Stacked stories with lamps in isolated rooms.,city at night,erupting volcano,Miss,-0.02718302,-0.00340203,0.07060579,-0.01994795,-0.01780756
+TFIDF,new100,test,345,Hotel signs mirrored in the bay below.,city at night,glacier valley,Miss,-0.03756972,0.07095207,0.05447258,-0.04133579,-0.04010826
+TFIDF,new100,test,346,"Across the inlet, a grid of luminous panes.",city at night,city at night,Hit,-0.08130745,0.01630309,-0.00744062,0.10863351,-0.04046786
+TFIDF,new100,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,0.01382991,-0.02901427,-0.03737349,0.09763242,-0.05209098
+TFIDF,new100,test,348,An ivory circle above unlit tenements.,city at night,erupting volcano,Miss,0.04737529,-0.07292745,0.07502972,0.00662804,-0.05387327
+TFIDF,new100,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,erupting volcano,Miss,-0.02530512,-0.04508261,0.09995747,-0.0304939,0.00393285
+TFIDF,new100,test,350,Silvery flecks beneath warehouses along the quay.,city at night,forest waterfall,Miss,0.02689506,-0.00607763,-0.05613294,-0.03479969,0.06751562
+TFIDF,new100,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,desert dunes,Miss,0.04863045,-0.07192893,0.03797406,-0.03588019,0.02290265
+TFIDF,new100,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,city at night,Miss,0.0140104,-0.06184692,-0.0285054,0.10071182,-0.03083923
+TFIDF,new100,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.01566812,-0.05774962,0.04657994,0.01876037,0.0059197
+TFIDF,new100,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,erupting volcano,Miss,-0.0152262,-0.06884145,0.07910987,-0.02573463,0.03266517
+TFIDF,new100,test,355,A churning eddy directly beneath the brink.,forest waterfall,forest waterfall,Hit,0.02639776,-0.03596659,-0.01245464,-0.03114526,0.05338532
+TFIDF,new100,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,forest waterfall,Hit,0.00040284,-0.0380119,-0.01289316,-0.02527971,0.07346288
+TFIDF,new100,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,erupting volcano,Miss,0.00017088,-0.0194991,0.03414789,-0.02049174,0.00656293
+TFIDF,new100,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,-0.04055658,-0.04467282,0.03082091,-0.00247747,0.05690093
+TFIDF,new100,test,359,A continuous jet over slick slabs.,forest waterfall,desert dunes,Miss,0.03937319,-0.06065098,0.01136791,0.01036109,-0.00126411
+TFIDF,old200,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,desert dunes,Hit,0.15516848,-0.04287493,-0.03933544,-0.04671241,-0.0309051
+TFIDF,old200,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,city at night,Miss,0.00203712,-0.01446098,-0.01446846,0.03890595,-0.01202477
+TFIDF,old200,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.37617171,-0.0967556,-0.09989611,-0.09255174,-0.09860175
+TFIDF,old200,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,erupting volcano,Miss,0.02796457,-0.07226111,0.13603969,-0.03920013,-0.05222879
+TFIDF,old200,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.07160271,0.12714965,-0.0430383,0.04454907,-0.05759705
+TFIDF,old200,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,forest waterfall,Miss,-0.06479865,-0.08794814,-0.08009761,-0.02992198,0.26807526
+TFIDF,old200,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,desert dunes,Miss,0.03797798,-0.02989042,0.00717487,0.0080048,-0.02402103
+TFIDF,old200,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,0.00035741,0.15224886,-0.08501775,-0.00397214,-0.06720969
+TFIDF,old200,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,-0.09305963,-0.00577804,0.28521405,-0.09236041,-0.08993027
+TFIDF,old200,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,-0.02484459,-0.03718981,0.18709489,-0.06212067,-0.06134814
+TFIDF,old200,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.06576699,-0.06187126,0.20659002,-0.06602482,-0.00721204
+TFIDF,old200,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.06891467,0.02014121,-0.08188394,0.09859557,0.03382876
+TFIDF,old200,dev,312,An unbroken line of buildings borders the dark water.,city at night,forest waterfall,Miss,-0.09194908,-0.09547375,-0.00075122,-0.00384404,0.19805504
+TFIDF,old200,dev,313,The highest antennas almost reach the edge of the moon.,city at night,forest waterfall,Miss,-0.01217825,-0.03383279,0.01861499,-0.0176498,0.04624306
+TFIDF,old200,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,desert dunes,Miss,0.25763998,-0.05750557,-0.04936643,-0.08022771,-0.07848546
+TFIDF,old200,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.05747913,-0.09138685,-0.0729978,0.26672786,-0.04142709
+TFIDF,old200,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,-0.05612771,0.02765183,-0.03476226,-0.06854539,0.13336037
+TFIDF,old200,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,-0.06376797,-0.08474555,-0.09167781,-0.00651741,0.2517239
+TFIDF,old200,dev,318,I see froth caught on stones under the trees.,forest waterfall,city at night,Miss,-0.0225315,-0.02254007,-0.00616724,0.05261347,-0.00013508
+TFIDF,old200,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,glacier valley,Miss,-0.06566692,0.15358086,-0.0376816,-0.04710853,-0.00420234
+TFIDF,old200,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,desert dunes,Hit,0.02562348,0.00842105,0.01744724,0.00163425,-0.05450828
+TFIDF,old200,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,city at night,Miss,-0.0106548,-0.00718187,-0.03547175,0.08768726,-0.03425923
+TFIDF,old200,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,erupting volcano,Miss,-0.03875467,-0.00685465,0.0556038,-0.04147138,0.03372397
+TFIDF,old200,test,323,A solitary yucca on a uniform buff incline.,desert dunes,city at night,Miss,-0.0115405,-0.01797124,-0.01960116,0.07267207,-0.02334272
+TFIDF,old200,test,324,Paired tracks in a drift of beige powder.,desert dunes,glacier valley,Miss,-0.05100643,0.10292135,-0.0083113,0.01192505,-0.05587869
+TFIDF,old200,test,325,Alternating folds of tan and sienna.,desert dunes,forest waterfall,Miss,0.02030184,-0.05142204,0.02227535,-0.03874764,0.04834399
+TFIDF,old200,test,326,A magenta bloom on a spiny pad.,desert dunes,forest waterfall,Miss,-0.01097884,0.01761433,-0.02165707,-0.01633825,0.03123913
+TFIDF,old200,test,327,Reddish swells with soft hollows between them.,desert dunes,erupting volcano,Miss,-0.01160079,-0.04684149,0.03891056,0.01773062,0.0031557
+TFIDF,old200,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,-0.00073431,0.00598019,0.04509878,-0.02888414,-0.02128366
+TFIDF,old200,test,329,A turquoise meander across an ivory basin.,glacier valley,erupting volcano,Miss,0.00286249,-0.04202535,0.04736846,0.00278592,-0.01009342
+TFIDF,old200,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,-0.01493573,-0.00081138,0.07448244,0.00199506,-0.059958
+TFIDF,old200,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,forest waterfall,Miss,-0.05225944,-0.04540361,0.03500768,-0.03202289,0.09834469
+TFIDF,old200,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,forest waterfall,Miss,-0.00984747,-0.05718048,0.00676057,0.01360247,0.04845184
+TFIDF,old200,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,city at night,Miss,0.02262937,-0.00579016,-0.02138812,0.03623746,-0.03270878
+TFIDF,old200,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,city at night,Miss,-0.04061073,-0.01983494,-0.04609692,0.08525764,0.02255
+TFIDF,old200,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,forest waterfall,Miss,-0.03498831,-0.0384715,0.03519051,-0.01052707,0.05129987
+TFIDF,old200,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,glacier valley,Miss,-0.0039795,0.05759313,0.01524752,-0.02177016,-0.04814386
+TFIDF,old200,test,337,A scarlet core visible through a fractured shell.,erupting volcano,glacier valley,Miss,-0.03991012,0.02949448,0.02716935,-0.00395591,-0.01215864
+TFIDF,old200,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.02316449,-0.04853687,0.0913179,-0.0786421,0.06257348
+TFIDF,old200,test,339,Charcoal plates with crimson seams between them.,erupting volcano,forest waterfall,Miss,0.02230141,-0.03192268,-0.02008482,-0.00357672,0.03342526
+TFIDF,old200,test,340,Embers bursting above a rugged incline.,erupting volcano,erupting volcano,Hit,-0.06824006,0.01994894,0.06116879,0.02995536,-0.04077561
+TFIDF,old200,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,-0.01214073,-0.02330664,0.07583367,-0.01047133,-0.0287536
+TFIDF,old200,test,342,A fan of flaming debris above a notch.,erupting volcano,erupting volcano,Hit,-0.04447282,-0.04121934,0.03987797,0.01610729,0.03261443
+TFIDF,old200,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,city at night,Miss,-0.01570734,-0.04288736,-0.0004813,0.06628585,-0.00559243
+TFIDF,old200,test,344,Stacked stories with lamps in isolated rooms.,city at night,desert dunes,Miss,0.02435587,-0.03455018,0.02233406,-0.0142281,0.00204854
+TFIDF,old200,test,345,Hotel signs mirrored in the bay below.,city at night,desert dunes,Miss,0.03396627,-0.03584122,0.02998784,-0.03788041,0.00927078
+TFIDF,old200,test,346,"Across the inlet, a grid of luminous panes.",city at night,desert dunes,Miss,0.06788608,-0.01630661,-0.04058409,-0.02149038,0.00823522
+TFIDF,old200,test,347,Slim aerials on neighboring concrete terraces.,city at night,forest waterfall,Miss,-0.00665748,-0.0196276,0.01103154,-0.01937725,0.03576823
+TFIDF,old200,test,348,An ivory circle above unlit tenements.,city at night,city at night,Hit,-0.02089541,-0.01254967,0.03014913,0.04036988,-0.03644079
+TFIDF,old200,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,city at night,Hit,0.01277612,-0.03707565,-0.0082579,0.06418326,-0.03178553
+TFIDF,old200,test,350,Silvery flecks beneath warehouses along the quay.,city at night,erupting volcano,Miss,-0.0059723,0.02437381,0.02532271,-0.04050219,-0.00320743
+TFIDF,old200,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,forest waterfall,Miss,0.00285235,-0.04545372,0.00458497,-0.01177114,0.05110605
+TFIDF,old200,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,forest waterfall,Hit,-0.03949556,0.02922843,-0.00685965,-0.02246953,0.04067616
+TFIDF,old200,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.02972008,-0.04510617,0.06071769,0.00200216,0.01443182
+TFIDF,old200,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,forest waterfall,Hit,-0.05269015,-0.01473383,0.03517245,-0.01025084,0.04518285
+TFIDF,old200,test,355,A churning eddy directly beneath the brink.,forest waterfall,erupting volcano,Miss,-0.03679795,-0.05263046,0.1082427,-0.00239008,-0.01357152
+TFIDF,old200,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,erupting volcano,Miss,-0.06114289,-0.05850543,0.09225578,0.01579227,0.01529292
+TFIDF,old200,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,erupting volcano,Miss,-0.0051821,-0.01439331,0.04799502,-0.03506783,0.00774913
+TFIDF,old200,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,-0.0310403,-0.02579479,0.01724611,-0.00111649,0.04246783
+TFIDF,old200,test,359,A continuous jet over slick slabs.,forest waterfall,desert dunes,Miss,0.02508331,-0.00255751,-0.01190775,-0.02717098,0.01575083
+TFIDF,mixed200,dev,300,An amber ridge curls around a patch of scrub.,desert dunes,desert dunes,Hit,0.11623383,-0.0329644,-0.0130428,-0.05468524,-0.01666981
+TFIDF,mixed200,dev,301,The last sunlit crest is almost level with the cactus.,desert dunes,desert dunes,Hit,0.02867115,-0.03098766,0.02207867,-0.01531631,-0.00329719
+TFIDF,mixed200,dev,302,I see bare rippled slopes beyond a thorny stalk.,desert dunes,desert dunes,Hit,0.13535698,-0.01571898,-0.03559875,-0.0335198,-0.0523515
+TFIDF,mixed200,dev,303,Fine grains form scalloped edges along a red bank.,desert dunes,desert dunes,Hit,0.04882199,-0.03406163,0.04268861,-0.02126155,-0.0363301
+TFIDF,mixed200,dev,304,The snowline runs well above the last conifers.,glacier valley,glacier valley,Hit,-0.0447918,0.06294174,0.0205795,0.0003352,-0.03536054
+TFIDF,mixed200,dev,305,A white plain surrounds the long bend of a stream.,glacier valley,forest waterfall,Miss,-0.04141853,0.07052724,-0.08788233,-0.08119425,0.14146254
+TFIDF,mixed200,dev,306,I see pointed summits behind a curtain of flakes.,glacier valley,glacier valley,Hit,-0.02399734,0.08216573,-0.02190875,-0.03072882,-0.00420087
+TFIDF,mixed200,dev,307,Dark trees line both banks below a frozen slope.,glacier valley,glacier valley,Hit,-0.01078188,0.12157022,-0.04484369,-0.01447704,-0.0489786
+TFIDF,mixed200,dev,308,Smoke thickens above the shallow bowl in the peak.,erupting volcano,erupting volcano,Hit,-0.03647068,0.01439229,0.15826684,-0.067195,-0.06416492
+TFIDF,mixed200,dev,309,A red channel divides around a block of black rock.,erupting volcano,erupting volcano,Hit,-0.00827933,-0.00630235,0.08301483,-0.04517247,-0.02139837
+TFIDF,mixed200,dev,310,I see sparks suspended just above a glowing opening.,erupting volcano,erupting volcano,Hit,-0.01244369,-0.0420708,0.11043338,-0.03222464,-0.02271491
+TFIDF,mixed200,dev,311,The brightest streaks start high on a dark cone.,erupting volcano,city at night,Miss,-0.06075095,-0.00533447,-0.01959525,0.08754056,0.00139264
+TFIDF,mixed200,dev,312,An unbroken line of buildings borders the dark water.,city at night,city at night,Hit,-0.07961639,-0.0243258,-0.02076505,0.07220393,0.05456639
+TFIDF,mixed200,dev,313,The highest antennas almost reach the edge of the moon.,city at night,city at night,Hit,-0.02807147,0.0068344,-3.5e-05,0.01704912,0.00778235
+TFIDF,mixed200,dev,314,I see colored rectangles repeated across the foreground ripples.,city at night,desert dunes,Miss,0.09035168,-0.02858468,-0.03274569,0.02660025,-0.05613416
+TFIDF,mixed200,dev,315,Most windows on the highest floor remain dark.,city at night,city at night,Hit,-0.02703802,-0.03658003,-0.05751151,0.16956331,-0.04634192
+TFIDF,mixed200,dev,316,The cliff edge disappears behind wet hanging leaves.,forest waterfall,forest waterfall,Hit,-0.04933391,0.01542944,-0.02917809,-0.05054051,0.11397341
+TFIDF,mixed200,dev,317,A narrow stream widens into white strands as it drops.,forest waterfall,forest waterfall,Hit,-0.06411937,-0.01137434,-0.05213001,-0.05091951,0.1772956
+TFIDF,mixed200,dev,318,I see froth caught on stones under the trees.,forest waterfall,city at night,Miss,-0.02584602,0.0100309,-0.0058215,0.01870608,0.00497168
+TFIDF,mixed200,dev,319,A pale sheet pours past a layer of moss.,forest waterfall,glacier valley,Miss,-0.04306538,0.08144114,-0.05819595,-0.04133755,0.06119436
+TFIDF,mixed200,test,320,Blunt upturned arms on a ribbed succulent.,desert dunes,city at night,Miss,0.02238329,-0.01689281,-0.01730551,0.0600165,-0.04895447
+TFIDF,mixed200,test,321,Parallel furrows in drifts of tawny dust.,desert dunes,glacier valley,Miss,0.00291254,0.02366712,-0.02129971,0.02038917,-0.02407043
+TFIDF,mixed200,test,322,Prickly clumps amid undulating copper terrain.,desert dunes,erupting volcano,Miss,0.00745206,-0.01745389,0.02821535,-0.02227189,0.00371021
+TFIDF,mixed200,test,323,A solitary yucca on a uniform buff incline.,desert dunes,city at night,Miss,0.00814962,-0.01768977,-0.02449725,0.06248763,-0.02931211
+TFIDF,mixed200,test,324,Paired tracks in a drift of beige powder.,desert dunes,glacier valley,Miss,-0.02909783,0.05654376,-0.00527148,-0.0040789,-0.01635955
+TFIDF,mixed200,test,325,Alternating folds of tan and sienna.,desert dunes,desert dunes,Hit,0.04235304,-0.03078973,-0.01923558,0.00210009,0.00502686
+TFIDF,mixed200,test,326,A magenta bloom on a spiny pad.,desert dunes,city at night,Miss,0.01118496,-0.02039707,-0.02329206,0.05010021,-0.01850551
+TFIDF,mixed200,test,327,Reddish swells with soft hollows between them.,desert dunes,erupting volcano,Miss,0.00826845,-0.00348766,0.02221258,-0.01926535,-0.0068158
+TFIDF,mixed200,test,328,Serrated spires encrusted with chalky frost.,glacier valley,erupting volcano,Miss,-0.00613438,-0.01960379,0.05394191,-0.01628154,-0.01194504
+TFIDF,mixed200,test,329,A turquoise meander across an ivory basin.,glacier valley,city at night,Miss,-0.00257739,-0.02888224,0.02871692,0.03789773,-0.03470539
+TFIDF,mixed200,test,330,Larches beneath crags dusted in powder.,glacier valley,erupting volcano,Miss,0.00675446,0.00264581,0.01363584,-0.02217015,-0.00066593
+TFIDF,mixed200,test,331,Milky terraces along a serpentine meltwater course.,glacier valley,forest waterfall,Miss,-0.02187099,0.00263128,-0.00427632,-0.01189004,0.03469489
+TFIDF,mixed200,test,332,A flurry of sleet obscuring alpine pinnacles.,glacier valley,forest waterfall,Miss,-0.01060834,0.00290287,-0.0183748,-0.0011775,0.02869462
+TFIDF,mixed200,test,333,Violet crevasses in a slanted translucent shelf.,glacier valley,glacier valley,Hit,-0.00198197,0.02956987,0.00744511,-0.00957124,-0.02494518
+TFIDF,mixed200,test,334,Crystalline clumps on the boughs of miniature spruces.,glacier valley,city at night,Miss,-0.02431877,-0.00484568,-0.03289892,0.06244121,0.00189744
+TFIDF,mixed200,test,335,Braided meltwater amid heaps of fractured granite slabs.,glacier valley,forest waterfall,Miss,-0.01113483,-0.01017052,-0.00779768,0.00220477,0.02835744
+TFIDF,mixed200,test,336,Incandescent chunks ejected from a circular vent.,erupting volcano,erupting volcano,Hit,0.00593593,-0.02569698,0.05285888,-0.00381304,-0.02948592
+TFIDF,mixed200,test,337,A scarlet core visible through a fractured shell.,erupting volcano,glacier valley,Miss,-0.02806679,0.04032704,0.02086896,0.00904019,-0.04106372
+TFIDF,mixed200,test,338,Sooty fumes billowing from a gaping hole.,erupting volcano,erupting volcano,Hit,-0.00967096,-0.03993786,0.07735834,-0.03196247,0.00382505
+TFIDF,mixed200,test,339,Charcoal plates with crimson seams between them.,erupting volcano,erupting volcano,Hit,-0.00400845,-0.00023156,0.01038676,-0.01434507,0.00876111
+TFIDF,mixed200,test,340,Embers bursting above a rugged incline.,erupting volcano,erupting volcano,Hit,-0.02024254,0.0178663,0.03841306,0.00270272,-0.03818565
+TFIDF,mixed200,test,341,Purple vapor with a luminous underside.,erupting volcano,erupting volcano,Hit,-0.00714399,-0.02947292,0.06008965,-0.01871767,-0.00490616
+TFIDF,mixed200,test,342,A fan of flaming debris above a notch.,erupting volcano,erupting volcano,Hit,-0.0131686,-0.00742111,0.02118979,0.00665118,-0.00579641
+TFIDF,mixed200,test,343,Vermilion rivulets zigzagging down a triangular flank.,erupting volcano,city at night,Miss,-0.01714901,-0.02706003,0.01328519,0.03493468,-0.0040262
+TFIDF,mixed200,test,344,Stacked stories with lamps in isolated rooms.,city at night,erupting volcano,Miss,-0.00850573,-0.00291414,0.03574827,-0.01618305,-0.00799708
+TFIDF,mixed200,test,345,Hotel signs mirrored in the bay below.,city at night,glacier valley,Miss,-0.01711877,0.03797206,0.02694752,-0.02913246,-0.01556639
+TFIDF,mixed200,test,346,"Across the inlet, a grid of luminous panes.",city at night,city at night,Hit,-0.0245216,0.01361143,-0.01343897,0.04022427,-0.01276798
+TFIDF,mixed200,test,347,Slim aerials on neighboring concrete terraces.,city at night,city at night,Hit,0.00538936,-0.0168614,-0.01546832,0.03435704,-0.00833565
+TFIDF,mixed200,test,348,An ivory circle above unlit tenements.,city at night,erupting volcano,Miss,0.0186016,-0.03001368,0.04165444,0.00831596,-0.0385734
+TFIDF,mixed200,test,349,Boxy outlines dotted with evenly spaced bulbs.,city at night,erupting volcano,Miss,-0.01157086,-0.02015307,0.04461439,-0.00673598,-0.00622663
+TFIDF,mixed200,test,350,Silvery flecks beneath warehouses along the quay.,city at night,forest waterfall,Miss,0.00668382,0.00746675,-0.01805994,-0.0271922,0.03168701
+TFIDF,mixed200,test,351,Balconies beneath an enormous billboard with fluorescent lettering.,city at night,desert dunes,Miss,0.01919471,-0.0348184,0.0172099,-0.02104495,0.01888982
+TFIDF,mixed200,test,352,Beads of moisture on glossy fern fronds.,forest waterfall,city at night,Miss,-0.00939184,-0.01653885,-0.02701633,0.0344584,0.01831737
+TFIDF,mixed200,test,353,A milky fan arcing into a turbulent basin.,forest waterfall,erupting volcano,Miss,-0.01804651,-0.03419152,0.03609807,0.01151168,0.00402001
+TFIDF,mixed200,test,354,Runoff spilling over a shelf fringed with vines.,forest waterfall,erupting volcano,Miss,-0.02041279,-0.02761505,0.04074415,-0.01788064,0.02524665
+TFIDF,mixed200,test,355,A churning eddy directly beneath the brink.,forest waterfall,forest waterfall,Hit,-0.00736215,-0.02242634,0.02171281,-0.01463317,0.02424159
+TFIDF,mixed200,test,356,Dangling creepers beside a silvery plunge.,forest waterfall,forest waterfall,Hit,-0.00977525,-0.0258408,0.01276935,-0.00995342,0.03196207
+TFIDF,mixed200,test,357,Soft haze clinging to the dripping ivy.,forest waterfall,erupting volcano,Miss,-0.00864872,-0.00444324,0.02842012,-0.02496769,0.0108201
+TFIDF,mixed200,test,358,"Near the bottom, spume among tangled roots.",forest waterfall,forest waterfall,Hit,-0.02962455,-0.01266693,0.01665504,-0.00543434,0.03265701
+TFIDF,mixed200,test,359,A continuous jet over slick slabs.,forest waterfall,desert dunes,Miss,0.02351391,-0.02305485,0.00326681,1.033e-05,-0.00369418
