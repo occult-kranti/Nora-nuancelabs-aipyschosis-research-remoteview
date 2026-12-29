@@ -20,3 +20,12 @@ intake*.csv
 photos/
 *.zip
 .DS_Store
+PRIVATE*
+*SEED*
+*ATTRIBUTES*
+operator-private.html
+judge-private.html
+results-private.html
+study-vault.json
+source/
+live/
