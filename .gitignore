@@ -1,0 +1,22 @@
+# Only derived, redacted reports may be committed.
+*.key
+*.pem
+*.env
+*.wav
+*.webm
+*.mp4
+*.log
+__pycache__/
+answers*.json
+judging*.json
+responses*.json
+*.private
+judge/
+raw/
+private/
+work/
+intake*.csv
+*evidence*/
+photos/
+*.zip
+.DS_Store
