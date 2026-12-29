@@ -1,0 +1,62 @@
+{
+  "plain_clean": {
+    "hits": 38,
+    "misses": 2,
+    "decoy": 1,
+    "recovered": 0,
+    "lost": 0
+  },
+  "plain_exclusion": {
+    "hits": 32,
+    "misses": 8,
+    "decoy": 8,
+    "recovered": 0,
+    "lost": 0
+  },
+  "augmented_clean": {
+    "hits": 36,
+    "misses": 4,
+    "decoy": 1,
+    "recovered": 0,
+    "lost": 2
+  },
+  "augmented_exclusion": {
+    "hits": 32,
+    "misses": 8,
+    "decoy": 6,
+    "recovered": 0,
+    "lost": 0
+  },
+  "structured": {
+    "hits": 39,
+    "misses": 1,
+    "decoy": 0,
+    "recovered": 7,
+    "lost": 0
+  },
+  "bad_metadata": {
+    "hits": 0,
+    "misses": 40,
+    "decoy": 8,
+    "recovered": 0,
+    "lost": 32
+  },
+  "word_overlap_count": 40,
+  "prefix_overlap_count": 40,
+  "target_counts": [
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "decoy_counts": [
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "fresh_digest": "fdbd0f2e6498d97b30d082bba67d7350661e89f082442ddd28aeec738303d54d",
+  "training_source": "80310f8da7fb1c67b85bd2fb7d52b851c3bba01d201dd362968fc42321c2b985"
+}

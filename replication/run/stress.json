@@ -1,0 +1,12 @@
+{
+  "n": 40,
+  "clean_hits": 29,
+  "exclusion_hits": 16,
+  "clean_named": 3,
+  "affirmed_named": 25,
+  "excluded_named": 20,
+  "exclusion_lost_clean_hit": 14,
+  "exclusion_changed_to_named": 17,
+  "polarity_changed_choice": 8,
+  "affirmed_and_excluded_named": 19
+}
