@@ -55,3 +55,11 @@ node_modules/
 *.npy
 local-weights/
 work-v2/
+
+# Source transcripts, workbook and raw archive files stay offline.
+field-private/
+fs.jsonl
+bial.xlsx
+greg.csv
+greg_session.csv
+gtransform.zip

@@ -1,0 +1,153 @@
+{
+  "plan_sha256": "f58fa330cae7dae35bfd20bb62ff80d6debdba753613592568b3d947f10523f9",
+  "sources": {
+    "greg.csv": "cd4d7a63796d1433de180876f2edb578b70c98c8574859c664a7c4578f7e501a",
+    "greg_session.csv": "d2d22911e27c02ebe2fb0c37425b0a82b6efda35dde65605c48756bbe8bb8dd8",
+    "gtransform.zip": "a3f7209b113d3b6f2f9c60db198aa38e3787daf6d504407ed67549556b54439c"
+  },
+  "attribution": "Contains information from Greg Kolodziejzyk's 13-year associative remote\nviewing experiment results and its session-level derivative. Both are made\navailable under the Open Data Commons Attribution License 1.0.\nhttps://opendatacommons.org/licenses/by/1-0/\nTrial archive by Greg Kolodziejzyk https://doi.org/10.5281/zenodo.14165916\nSession transformation by Adrian Ryan https://doi.org/10.5281/zenodo.14165838\nChanges include binary outcome recoding, session reconstruction, a temporal\nsplit and new statistical estimates. Retain this notice with derived files.\n",
+  "verified_sessions": 825,
+  "archive_n": 5677,
+  "archive_hits": 3000,
+  "train_n": 4603,
+  "train_hits": 2447,
+  "embargoed": 0,
+  "train_sessions": 701,
+  "model": {
+    "mean": 1.419932652617858,
+    "sd": 0.7047684762152485,
+    "intercept": 0.1270627742448473,
+    "slope": 0.11017514042799768,
+    "rate": 0.5316098196828155,
+    "log_odds_per_point": 0.15632813348812197,
+    "odds_ratio_per_point": 1.169209797040466
+  },
+  "test_year": 2011,
+  "test_n": 1074,
+  "test_hits": 553,
+  "test_misses": 521,
+  "test_rate": 0.5148975791433892,
+  "test_sessions": 124,
+  "valid_feedback_days": 32,
+  "invalid_feedback_dates": 1,
+  "components": 30,
+  "component_sizes": [
+    20,
+    30,
+    30,
+    30,
+    50,
+    30,
+    30,
+    40,
+    39,
+    10,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    10,
+    96,
+    95,
+    20,
+    15,
+    16,
+    32,
+    13,
+    11,
+    78,
+    62,
+    89,
+    39,
+    69
+  ],
+  "bootstrap_draws": 20000,
+  "performance": {
+    "confidence": {
+      "mean_probability": 0.5209944368414346,
+      "brier": 0.25078828986403157,
+      "log_loss": 0.6947320089384345
+    },
+    "training_rate": {
+      "mean_probability": 0.5316098196828155,
+      "brier": 0.25005736111951415,
+      "log_loss": 0.6932633914235282
+    },
+    "half": {
+      "mean_probability": 0.5,
+      "brier": 0.25,
+      "log_loss": 0.6931471805599453
+    }
+  },
+  "brier_model_minus_baseline": {
+    "training_rate": {
+      "difference": 0.0007309287445175059,
+      "cluster95": [
+        -0.0009193042427327724,
+        0.002041142197054489
+      ],
+      "block95": [
+        -0.0006589534032505564,
+        0.001975306077626697
+      ]
+    },
+    "half": {
+      "difference": 0.0007882898640316112,
+      "cluster95": [
+        -0.0011842520551355446,
+        0.0026116438047777395
+      ],
+      "block95": [
+        -0.0013926268539241476,
+        0.0027732635731065503
+      ]
+    }
+  },
+  "reliability": [
+    {
+      "band": "<1",
+      "n": 277,
+      "hits": 150,
+      "misses": 127,
+      "observed": 0.5415162454873647,
+      "predicted": 0.4921889989067677
+    },
+    {
+      "band": "[1,1.5)",
+      "n": 446,
+      "hits": 228,
+      "misses": 218,
+      "observed": 0.5112107623318386,
+      "predicted": 0.5156552332841117
+    },
+    {
+      "band": "[1.5,2)",
+      "n": 163,
+      "hits": 80,
+      "misses": 83,
+      "observed": 0.49079754601226994,
+      "predicted": 0.5382333840359952
+    },
+    {
+      "band": "[2,2.5)",
+      "n": 145,
+      "hits": 77,
+      "misses": 68,
+      "observed": 0.5310344827586206,
+      "predicted": 0.5553513416827237
+    },
+    {
+      "band": ">=2.5",
+      "n": 43,
+      "hits": 18,
+      "misses": 25,
+      "observed": 0.4186046511627907,
+      "predicted": 0.5807314484639584
+    }
+  ],
+  "threshold_correct": 531,
+  "threshold_predicted_hits": 802,
+  "caution": "Conditional estimates for the fitted model on one historical archive. The score may be influenced by reporting practices or feedback. No mechanism can be inferred from this association."
+}

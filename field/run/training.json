@@ -1,0 +1,166 @@
+{
+  "train_docs": 25,
+  "train_reports": 100,
+  "pairs": 300,
+  "trajectory": {
+    "BGE-fit": [
+      {
+        "step": 0,
+        "loss": 3.912203019936625,
+        "training_top1": 0.07666666666666666
+      },
+      {
+        "step": 10,
+        "loss": 2.0571765299363656,
+        "training_top1": 0.3333333333333333
+      },
+      {
+        "step": 20,
+        "loss": 1.0303889264251422,
+        "training_top1": 0.8333333333333334
+      },
+      {
+        "step": 30,
+        "loss": 0.5561983357768032,
+        "training_top1": 0.9866666666666667
+      },
+      {
+        "step": 40,
+        "loss": 0.36961413003098753,
+        "training_top1": 1.0
+      },
+      {
+        "step": 50,
+        "loss": 0.288078603954537,
+        "training_top1": 1.0
+      },
+      {
+        "step": 60,
+        "loss": 0.24483433861189363,
+        "training_top1": 1.0
+      }
+    ],
+    "BGE-shuffle": [
+      {
+        "step": 0,
+        "loss": 4.416927591934039,
+        "training_top1": 0.03333333333333333
+      },
+      {
+        "step": 10,
+        "loss": 2.5052714054637533,
+        "training_top1": 0.25333333333333335
+      },
+      {
+        "step": 20,
+        "loss": 1.3587685482833927,
+        "training_top1": 0.7033333333333334
+      },
+      {
+        "step": 30,
+        "loss": 0.75646691131497,
+        "training_top1": 0.9433333333333334
+      },
+      {
+        "step": 40,
+        "loss": 0.4893181908542541,
+        "training_top1": 1.0
+      },
+      {
+        "step": 50,
+        "loss": 0.37237674675828447,
+        "training_top1": 1.0
+      },
+      {
+        "step": 60,
+        "loss": 0.31530033292841675,
+        "training_top1": 1.0
+      }
+    ],
+    "Smol-fit": [
+      {
+        "step": 0,
+        "loss": 5.1559082469497675,
+        "training_top1": 0.07
+      },
+      {
+        "step": 10,
+        "loss": 3.340481617455587,
+        "training_top1": 0.18
+      },
+      {
+        "step": 20,
+        "loss": 2.3422148187544525,
+        "training_top1": 0.3433333333333333
+      },
+      {
+        "step": 30,
+        "loss": 1.5446446156396478,
+        "training_top1": 0.57
+      },
+      {
+        "step": 40,
+        "loss": 1.0472651329693823,
+        "training_top1": 0.75
+      },
+      {
+        "step": 50,
+        "loss": 0.767354079250164,
+        "training_top1": 0.8633333333333333
+      },
+      {
+        "step": 60,
+        "loss": 0.6078220685387165,
+        "training_top1": 0.93
+      }
+    ],
+    "Smol-shuffle": [
+      {
+        "step": 0,
+        "loss": 5.875372437087999,
+        "training_top1": 0.02666666666666667
+      },
+      {
+        "step": 10,
+        "loss": 3.756706537056407,
+        "training_top1": 0.08666666666666667
+      },
+      {
+        "step": 20,
+        "loss": 2.798116383773114,
+        "training_top1": 0.22
+      },
+      {
+        "step": 30,
+        "loss": 2.035438482916633,
+        "training_top1": 0.38333333333333336
+      },
+      {
+        "step": 40,
+        "loss": 1.513930458232362,
+        "training_top1": 0.5733333333333334
+      },
+      {
+        "step": 50,
+        "loss": 1.15645356365117,
+        "training_top1": 0.69
+      },
+      {
+        "step": 60,
+        "loss": 0.9203595572150164,
+        "training_top1": 0.8
+      }
+    ]
+  },
+  "checkpoint_hashes": {
+    "tfidf.json": "c56eaeb7655bdeb37a4b07610284f15fc7286ace7a76cec6bdedbd3f5fc401be",
+    "BGE-fit.npz": "bd5209f095b8da2f6f3be58534516b170556f0def2ecc3af3ad4a1af420ceced",
+    "BGE-shuffle.npz": "495d2b285537344e403b312100de2ef6a125aca202c18875827d36f3de513d93",
+    "Smol-fit.npz": "783ac9c6788f77d43915222b28485ac5a37a8d722bbff41690fd7445ec6dbced",
+    "Smol-shuffle.npz": "7497964cd94a895a53dc4de7c932d93338d9d92c7e82486b590c5a0eb1697f21"
+  },
+  "input_hashes": {
+    "BGE": "11356a219d993c95e893a5021bac7b7ff0f7dcd0a4f78ce5a1f14ed35ad0f442",
+    "Smol": "0cb34c10d8f2eae002b6d4b3759d52add456d1eca05bac1b3d1ccc6bbd453ced"
+  }
+}

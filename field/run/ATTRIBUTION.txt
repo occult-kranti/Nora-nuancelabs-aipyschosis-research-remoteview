@@ -1,0 +1,8 @@
+Contains information from Greg Kolodziejzyk's 13-year associative remote
+viewing experiment results and its session-level derivative. Both are made
+available under the Open Data Commons Attribution License 1.0.
+https://opendatacommons.org/licenses/by/1-0/
+Trial archive by Greg Kolodziejzyk https://doi.org/10.5281/zenodo.14165916
+Session transformation by Adrian Ryan https://doi.org/10.5281/zenodo.14165838
+Changes include binary outcome recoding, session reconstruction, a temporal
+split and new statistical estimates. Retain this notice with derived files.
