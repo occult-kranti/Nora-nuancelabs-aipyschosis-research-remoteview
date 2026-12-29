@@ -4,6 +4,12 @@ An offline simulator and research toolkit for the Emma and Nora remote-viewing c
 
 **Live study status · 29 December 2026** — 200 matched targets planned, 400 replies required, **0 delivered**. The guest session reached a microphone block before prompt delivery. No measured hit rate or comparison between the personas exists. The simulation scripts have no connection to either product.
 
+## Completed local experiment
+
+**200 concealed scene labels, two real open models, no Nuance observations.** After training a small classifier on each frozen model, FLAN-T5 got 48/200 blind choices right and SmolLM2 got 35/200. Neither reliably exceeded the 20% chance baseline. Accurate verbal clues raised scores to 154 and 173. Misleading clues reduced them to 10 and 3.
+
+[Read the analysis](models/README.md) · [Interactive offline viewer](https://github.com/occult-kranti/Nora-nuancelabs-aipyschosis-research-remoteview/raw/refs/heads/main/models/Five-Hidden-Scenes.html) · [Every hit and miss](models/run/outcomes.csv) · [Training data and reproduction](models/reproduction.md)
+
 ## New research and voice tools
 
 - [Who built Emma and Nora and what the public code contains](research/nuance-code.md) traces the developer repository, model descriptions, performer interviews and claims about unseen information. [Monroe, Gateway and Tesla](research/monroe-tesla.md) checks the reported probabilities and identifies possible information channels.
@@ -57,6 +63,7 @@ The HTML is self-contained. Rebuild or verify the software from this repository 
 ```sh
 python lab/build.py
 python lab/package_offline.py /path/to/distribution
+python voice/package_windows.py /path/to/distribution
 python research/archival/audit.py
 cd lab
 node smoke.js
