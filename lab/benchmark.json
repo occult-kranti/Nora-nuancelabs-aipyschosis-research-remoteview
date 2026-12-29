@@ -1,0 +1,67 @@
+{
+  "source": "SIMULATED ONLY",
+  "seed": 20261229,
+  "runs": {
+    "null": {
+      "hits": 84,
+      "misses": 316,
+      "A_Analyze": 28,
+      "A_Intuitive": 12,
+      "B_Analyze": 21,
+      "B_Intuitive": 23,
+      "paired_p_Holm": 0.7079807541347639,
+      "mode_p_Holm": 0.24544679342682146
+    },
+    "fixed": {
+      "hits": 78,
+      "misses": 322,
+      "A_Analyze": 19,
+      "A_Intuitive": 20,
+      "B_Analyze": 19,
+      "B_Intuitive": 20,
+      "paired_p_Holm": 1,
+      "mode_p_Holm": 1
+    },
+    "leak": {
+      "hits": 130,
+      "misses": 270,
+      "A_Analyze": 50,
+      "A_Intuitive": 27,
+      "B_Analyze": 24,
+      "B_Intuitive": 29,
+      "paired_p_Holm": 0.029733505891252468,
+      "mode_p_Holm": 0.068495817209551
+    },
+    "perfect": {
+      "hits": 400,
+      "misses": 0,
+      "A_Analyze": 100,
+      "A_Intuitive": 100,
+      "B_Analyze": 100,
+      "B_Intuitive": 100,
+      "paired_p_Holm": 1,
+      "mode_p_Holm": 1
+    }
+  },
+  "benchmark": {
+    "n": 1000,
+    "seed_range": "1..1000",
+    "null_rate": 0.2006375,
+    "fixed_rate": 0.201405,
+    "id_mod_five_rate": 0.1991,
+    "any_null_cell_flagged": 44,
+    "leak_A_Analyze": 0.44119,
+    "null_by_category": {
+      "color": 0.200325,
+      "word": 0.198725,
+      "number": 0.2017,
+      "symbol": 0.198025,
+      "food": 0.201225,
+      "trees": 0.2022,
+      "architecture": 0.200375,
+      "scene": 0.20015,
+      "motion": 0.201425,
+      "grid": 0.202225
+    }
+  }
+}

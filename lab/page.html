@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Blind Image Lab · 200 paired trials</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#122f32;font:16px/1.52 system-ui,sans-serif;--teal:#076a61;--gray:#526765;--thin:1px solid #d3dad1;--foam:#e3efe8;--red:#9e3f21}
+header{border-bottom:var(--thin);background:#fffef8}.shell{width:min(1180px,94%);margin:auto}header .shell,.flex{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}
+header .shell{justify-content:space-between;padding:1rem 0}.brand{display:flex;align-items:center;font:600 22px Georgia;letter-spacing:-.5px;gap:.65rem}.mark{background:#0a655e;color:white;width:37px;height:37px;border-radius:50%;display:grid;place-items:center}
+em.tag,.tag,small,legend{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:1.15px;text-transform:uppercase;color:var(--teal)}header small{font-size:11px}.tag{display:inline-block;background:var(--foam);padding:3px 10px;border-radius:4px;letter-spacing:.7px}
+main{min-height:70vh}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-1.2px}
+h1{font-size:clamp(35px,4.7vw,60px);line-height:1.1}h2{font-size:30px;line-height:1.2}h3{font-size:19px}p{max-width:75ch;color:var(--gray);overflow-wrap:anywhere}
+p+p{margin-top:.75rem}.lead{padding:2.3rem 0 1.6rem;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between}
+.lead p{margin-top:.7rem}.two{display:grid;grid-template-columns:330px minmax(0,1fr);gap:1.25rem;align-items:start}
+section,.panel,details{padding:1.5rem;background:#fffef9;border:var(--thin);border-radius:15px;min-width:0;margin-bottom:1.2rem}
+section>*+*,.panel>*+*{margin-top:1.1rem}p.help,.muted,td{font-size:14px}.muted{color:var(--gray)}.red,.bad{color:var(--red)}
+button,input,select,textarea,.button{appearance:auto;font:inherit;color:inherit;background:white;border:1px solid #bccbc0;padding:.6rem .85rem;min-height:43px;border-radius:8px;max-width:100%;vertical-align:middle}
+button,.button{font-size:14px;font-weight:600;cursor:pointer}button:disabled{opacity:.52;cursor:default}button:hover:not(:disabled),.button:hover{border-color:#05685d;background:var(--foam);color:#102d29}button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #d77826;outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:3px}nav button{border:none;color:var(--gray);background:transparent;border-radius:24px}
+nav .on,.soft{background:var(--foam);color:#07564e}.primary{color:white;background:#09685e;border-color:var(--teal);font-weight:650}
+.fill{width:100%;min-height:49px}label{display:block;font-size:14px;font-weight:600}label input,label select,label textarea{display:block;width:100%;font-weight:400;margin-top:.3rem;font-size:16px}textarea{resize:vertical}
+hr{border:0;border-top:var(--thin);margin:1.25rem 0}small{display:block}.between{justify-content:space-between}.picks{display:flex;gap:.45rem;flex-wrap:wrap}
+.picks button{border-radius:18px;font-size:13px;padding:5px 11px;min-height:35px;background:transparent}
+.picks button.active{background:#193f3f;color:white;border-color:#193f3f}.art{border-radius:12px;display:block;width:100%;aspect-ratio:1.5;object-fit:cover;background:#f3f1e8}
+.examples{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.examples figure:first-child{grid-area:1/1/3/3}
+.examples figure:first-child .art{aspect-ratio:auto;width:100%;height:100%;object-fit:cover}
+figure{margin:0;position:relative;overflow:hidden;border-radius:12px;min-width:0}.coord{position:absolute;left:10px;bottom:10px;background:#fffef0eb;padding:3px 7px;font:600 12px monospace;color:#123b38;letter-spacing:1px;border-radius:3px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem}.grid button{padding:5px;text-align:left;position:relative;display:grid;gap:.45rem}.grid button.chosen{outline:3px solid #086d64}.grid button b{font-size:13px}
+select,summary{cursor:pointer}summary{font-size:17px;font-weight:600}details p{margin-top:.8rem}.tile strong{display:block;font:normal 40px Georgia}.tiles{display:grid;gap:.8rem;grid-template-columns:repeat(4,1fr)}
+.tile{background:#ebf1eb;padding:1.3rem;border-radius:12px}.tile div{font-size:14px;color:var(--gray);margin:.3rem 0 .7rem}.bar{height:9px;background:#cfdfd8;position:relative;border-radius:5px;overflow:hidden}.bar i{display:block;background:#078078;height:100%}.bar:after{content:'';position:absolute;top:0;bottom:0;width:2px;background:#c2532c;left:20%}
+table{border-collapse:collapse;width:100%;text-align:left}td,th{border-bottom:var(--thin);padding:.75rem .6rem;vertical-align:top}td{overflow-wrap:anywhere}th{font-size:13px;white-space:nowrap;background:#edf0eb}tr:last-child td{border-bottom:0}
+.scroll{overflow:auto}table{min-width:610px}td button{min-height:30px;padding:.3rem .6rem}.good{color:#00645b;font-weight:600}.bad{font-weight:600}.right{margin-left:auto}
+.callout{background:#edf3ec;border-left:4px solid #00695f;padding:1rem 1.25rem;border-radius:5px;overflow-wrap:anywhere}
+.prompt{font:normal clamp(1.4rem,2.4vw,2.1rem)/1.38 Georgia;max-width:48ch;color:#152e2e;white-space:pre-line}
+footer{border-top:var(--thin);margin-top:1.5rem;padding:1.3rem 0 2.5rem;color:var(--gray);font-size:13px}#msg:not(:empty){margin-top:1rem;background:#fff0dd;padding:.9rem;border:1px solid #e0b390;border-radius:8px;overflow-wrap:anywhere}
+#msg:empty,[hidden]{display:none!important}.cols{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}.cols section{margin-bottom:0}progress{accent-color:#00695f;display:block;width:100%}
+code{font-size:13px;overflow-wrap:anywhere}dialog{max-width:min(95%,930px);border:none;border-radius:15px;padding:1.7rem;color:inherit;background:#fffef8}dialog::backdrop{background:#122e32b8}
+dialog>*+*{margin-top:1rem}figure figcaption{font-size:14px;padding:.35rem 0}figure.win{outline:3px solid #087765}figure.pick{background:var(--foam)}
+@media(max-width:920px){.two{grid-template-columns:290px minmax(0,1fr)}.tiles{grid-template-columns:1fr 1fr}.examples{grid-template-columns:1fr 1fr}.examples figure:first-child{grid-area:1/1/2/3}header small{display:none}.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:730px){.two,.cols{display:flex;flex-direction:column;gap:0}.two>*,.cols>*{width:100%}.cols section{margin-bottom:1.1rem}.lead{padding:1.5rem 0 1rem}section,.panel,details,dialog{padding:1rem}.examples{grid-template-columns:repeat(4,1fr);gap:5px}.examples figure:first-child{grid-area:1/1/3/3}.examples .coord{display:none}.examples figure:first-child .coord{display:block}nav{gap:0}nav button{padding:.45rem .65rem}header .shell{gap:.5rem;padding-bottom:.55rem}.tile{padding:.85rem}.grid{grid-template-columns:repeat(2,1fr)}.tile strong{font-size:31px}.right{margin-left:0}.flex input{max-width:100%}h2{font-size:26px}.tile small{font-size:10px}.tiles{gap:.5rem}}
+</style></head><body>
+<header><div class="shell"><div class="brand"><span class="mark"><svg width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="5"/><path d="M16 1v7m0 16v7M1 16h7m16 0h7"/></svg></span>Blind Image Lab</div><nav aria-label="Workspace"><button data-nav="lab">Simulator</button><button data-nav="vault">Custody</button><button data-nav="record">Record</button><button data-nav="judge">Judge</button><button data-nav="guide">Protocol</button></nav><small>● Offline · v1.0</small></div></header>
+<div class="shell"><div id="msg" role="alert"></div><main id="main"></main>
+<footer class="flex between"><span>Local files only · No model calls or API credits</span><span>Research prototype · December 2026</span></footer></div>
+<dialog id="inspect" aria-label="Trial details"></dialog>
+<script>
+/*BUNDLE*/
+</script></body></html>

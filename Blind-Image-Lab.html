@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Blind Image Lab · 200 paired trials</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#122f32;font:16px/1.52 system-ui,sans-serif;--teal:#076a61;--gray:#526765;--thin:1px solid #d3dad1;--foam:#e3efe8;--red:#9e3f21}
+header{border-bottom:var(--thin);background:#fffef8}.shell{width:min(1180px,94%);margin:auto}header .shell,.flex{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}
+header .shell{justify-content:space-between;padding:1rem 0}.brand{display:flex;align-items:center;font:600 22px Georgia;letter-spacing:-.5px;gap:.65rem}.mark{background:#0a655e;color:white;width:37px;height:37px;border-radius:50%;display:grid;place-items:center}
+em.tag,.tag,small,legend{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:1.15px;text-transform:uppercase;color:var(--teal)}header small{font-size:11px}.tag{display:inline-block;background:var(--foam);padding:3px 10px;border-radius:4px;letter-spacing:.7px}
+main{min-height:70vh}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-1.2px}
+h1{font-size:clamp(35px,4.7vw,60px);line-height:1.1}h2{font-size:30px;line-height:1.2}h3{font-size:19px}p{max-width:75ch;color:var(--gray);overflow-wrap:anywhere}
+p+p{margin-top:.75rem}.lead{padding:2.3rem 0 1.6rem;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between}
+.lead p{margin-top:.7rem}.two{display:grid;grid-template-columns:330px minmax(0,1fr);gap:1.25rem;align-items:start}
+section,.panel,details{padding:1.5rem;background:#fffef9;border:var(--thin);border-radius:15px;min-width:0;margin-bottom:1.2rem}
+section>*+*,.panel>*+*{margin-top:1.1rem}p.help,.muted,td{font-size:14px}.muted{color:var(--gray)}.red,.bad{color:var(--red)}
+button,input,select,textarea,.button{appearance:auto;font:inherit;color:inherit;background:white;border:1px solid #bccbc0;padding:.6rem .85rem;min-height:43px;border-radius:8px;max-width:100%;vertical-align:middle}
+button,.button{font-size:14px;font-weight:600;cursor:pointer}button:disabled{opacity:.52;cursor:default}button:hover:not(:disabled),.button:hover{border-color:#05685d;background:var(--foam);color:#102d29}button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #d77826;outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:3px}nav button{border:none;color:var(--gray);background:transparent;border-radius:24px}
+nav .on,.soft{background:var(--foam);color:#07564e}.primary{color:white;background:#09685e;border-color:var(--teal);font-weight:650}
+.fill{width:100%;min-height:49px}label{display:block;font-size:14px;font-weight:600}label input,label select,label textarea{display:block;width:100%;font-weight:400;margin-top:.3rem;font-size:16px}textarea{resize:vertical}
+hr{border:0;border-top:var(--thin);margin:1.25rem 0}small{display:block}.between{justify-content:space-between}.picks{display:flex;gap:.45rem;flex-wrap:wrap}
+.picks button{border-radius:18px;font-size:13px;padding:5px 11px;min-height:35px;background:transparent}
+.picks button.active{background:#193f3f;color:white;border-color:#193f3f}.art{border-radius:12px;display:block;width:100%;aspect-ratio:1.5;object-fit:cover;background:#f3f1e8}
+.examples{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.examples figure:first-child{grid-area:1/1/3/3}
+.examples figure:first-child .art{aspect-ratio:auto;width:100%;height:100%;object-fit:cover}
+figure{margin:0;position:relative;overflow:hidden;border-radius:12px;min-width:0}.coord{position:absolute;left:10px;bottom:10px;background:#fffef0eb;padding:3px 7px;font:600 12px monospace;color:#123b38;letter-spacing:1px;border-radius:3px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem}.grid button{padding:5px;text-align:left;position:relative;display:grid;gap:.45rem}.grid button.chosen{outline:3px solid #086d64}.grid button b{font-size:13px}
+select,summary{cursor:pointer}summary{font-size:17px;font-weight:600}details p{margin-top:.8rem}.tile strong{display:block;font:normal 40px Georgia}.tiles{display:grid;gap:.8rem;grid-template-columns:repeat(4,1fr)}
+.tile{background:#ebf1eb;padding:1.3rem;border-radius:12px}.tile div{font-size:14px;color:var(--gray);margin:.3rem 0 .7rem}.bar{height:9px;background:#cfdfd8;position:relative;border-radius:5px;overflow:hidden}.bar i{display:block;background:#078078;height:100%}.bar:after{content:'';position:absolute;top:0;bottom:0;width:2px;background:#c2532c;left:20%}
+table{border-collapse:collapse;width:100%;text-align:left}td,th{border-bottom:var(--thin);padding:.75rem .6rem;vertical-align:top}td{overflow-wrap:anywhere}th{font-size:13px;white-space:nowrap;background:#edf0eb}tr:last-child td{border-bottom:0}
+.scroll{overflow:auto}table{min-width:610px}td button{min-height:30px;padding:.3rem .6rem}.good{color:#00645b;font-weight:600}.bad{font-weight:600}.right{margin-left:auto}
+.callout{background:#edf3ec;border-left:4px solid #00695f;padding:1rem 1.25rem;border-radius:5px;overflow-wrap:anywhere}
+.prompt{font:normal clamp(1.4rem,2.4vw,2.1rem)/1.38 Georgia;max-width:48ch;color:#152e2e;white-space:pre-line}
+footer{border-top:var(--thin);margin-top:1.5rem;padding:1.3rem 0 2.5rem;color:var(--gray);font-size:13px}#msg:not(:empty){margin-top:1rem;background:#fff0dd;padding:.9rem;border:1px solid #e0b390;border-radius:8px;overflow-wrap:anywhere}
+#msg:empty,[hidden]{display:none!important}.cols{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}.cols section{margin-bottom:0}progress{accent-color:#00695f;display:block;width:100%}
+code{font-size:13px;overflow-wrap:anywhere}dialog{max-width:min(95%,930px);border:none;border-radius:15px;padding:1.7rem;color:inherit;background:#fffef8}dialog::backdrop{background:#122e32b8}
+dialog>*+*{margin-top:1rem}figure figcaption{font-size:14px;padding:.35rem 0}figure.win{outline:3px solid #087765}figure.pick{background:var(--foam)}
+@media(max-width:920px){.two{grid-template-columns:290px minmax(0,1fr)}.tiles{grid-template-columns:1fr 1fr}.examples{grid-template-columns:1fr 1fr}.examples figure:first-child{grid-area:1/1/2/3}header small{display:none}.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:730px){.two,.cols{display:flex;flex-direction:column;gap:0}.two>*,.cols>*{width:100%}.cols section{margin-bottom:1.1rem}.lead{padding:1.5rem 0 1rem}section,.panel,details,dialog{padding:1rem}.examples{grid-template-columns:repeat(4,1fr);gap:5px}.examples figure:first-child{grid-area:1/1/3/3}.examples .coord{display:none}.examples figure:first-child .coord{display:block}nav{gap:0}nav button{padding:.45rem .65rem}header .shell{gap:.5rem;padding-bottom:.55rem}.tile{padding:.85rem}.grid{grid-template-columns:repeat(2,1fr)}.tile strong{font-size:31px}.right{margin-left:0}.flex input{max-width:100%}h2{font-size:26px}.tile small{font-size:10px}.tiles{gap:.5rem}}
+</style></head><body>
+<header><div class="shell"><div class="brand"><span class="mark"><svg width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="5"/><path d="M16 1v7m0 16v7M1 16h7m16 0h7"/></svg></span>Blind Image Lab</div><nav aria-label="Workspace"><button data-nav="lab">Simulator</button><button data-nav="vault">Custody</button><button data-nav="record">Record</button><button data-nav="judge">Judge</button><button data-nav="guide">Protocol</button></nav><small>● Offline · v1.0</small></div></header>
+<div class="shell"><div id="msg" role="alert"></div><main id="main"></main>
+<footer class="flex between"><span>Local files only · No model calls or API credits</span><span>Research prototype · December 2026</span></footer></div>
+<dialog id="inspect" aria-label="Trial details"></dialog>
+<script>
+// Each ID is shared by the two personas and has a single assigned mode.
+// Null or missing rows are unscored. A delivered prompt followed by a
+// refusal or silence is scored false by the caller. Tests wait for all 400.
+function trialStats(rows) {
+  'use strict';
+  const names = ['Emma', 'Nora'], styles = ['Analyze','Intuitive'];
+  const pairs = new Map(), cellCounts = new Map();
+  for (const row of rows) {
+    const { id, persona, mode, hit } = row;
+    if (typeof id !== 'string' || !id || !names.includes(persona) ||
+        !styles.includes(mode) || (hit !== null && typeof hit !== 'boolean'))
+      throw new TypeError('Expected a trial ID, valid persona, mode and true, false or null.');
+    const pair = pairs.get(id) || { mode };
+    if (pair.mode !== mode || Object.hasOwn(pair, persona))
+      throw new Error('An ID requires one shared mode and at most one row per persona.');
+    pair[persona] = hit;
+    pairs.set(id, pair);
+    const key = persona + mode;
+    cellCounts.set(key, (cellCounts.get(key) || 0) + 1);
+    if (cellCounts.get(key) > 100) throw new Error('More than 100 trials in one cell.');
+  }
+  const units = Array.from(pairs.values());
+  if (styles.some(m => units.filter(z => z.mode === m).length > 100))
+    throw new Error('More than 100 target IDs per mode.');
+  const n = rows.filter(r => r.hit !== null).length;
+  const complete = n === 400;
+  const hits = rows.filter(r => r.hit === true).length;
+  // All binomial coefficients here have n <= 200.
+  function choose(n,k){
+    if (k<0 || k>n) return 0;
+    let c = 1;
+    for (let j=1, m=Math.min(k,n-k); j<=m; j++) c *= (n-j+1)/j;
+    return c;
+  }
+  function tail(n,k,p){
+    if (k<=0) return 1;
+    let sum = 0;
+    for (let j=k;j<=n;j++) sum += choose(n,j)*p**j*(1-p)**(n-j);
+    return Math.min(1,sum);
+  }
+  function holm(items) {
+    let prev = 0;
+    items.slice().sort((a,b)=>a.p-b.p).forEach((r,i)=>{
+      prev = r.pHolm = Math.min(1,Math.max(prev,r.p*(items.length-i)));
+    });
+  }
+  function summarize(persona,mode) {
+    const picked = rows.filter(r=>r.hit !== null &&
+      (!persona || r.persona===persona) && (!mode || r.mode===mode));
+    const n = picked.length, hits = picked.filter(r=>r.hit).length;
+    const result = { n, pending: (persona && mode ? 100 : 200)-n, hits,
+                     misses: n-hits, rate: n ? hits/n : null };
+    if (persona) {
+      result.persona = persona;
+      result.p = complete ? tail(n,hits,0.2) : null;
+    }
+    if (mode) result.mode = mode;
+    if (persona && mode) result.pHolm = null;
+    return result;
+  }
+  const cells = names.flatMap(name=>styles.map(m=>summarize(name,m)));
+  const personas = names.map(name=>summarize(name,null));
+  const modes = styles.map(m=>summarize(null,m));
+  let personaTest = null, modeTest = null;
+  if (complete) {
+    holm(cells);
+    // Two-sided exact McNemar, conditioning on number of discordant pairs.
+    const emmaOnly = units.filter(z=>z.Emma && !z.Nora).length;
+    const noraOnly = units.filter(z=>z.Nora && !z.Emma).length;
+    personaTest = {
+      emmaOnly, noraOnly, difference: (emmaOnly-noraOnly)/200,
+      p: Math.min(1, 2*tail(emmaOnly+noraOnly,Math.max(emmaOnly,noraOnly),0.5))
+    };
+    // Exact randomization: 100 of 200 matched IDs assigned to Analyze
+    // by simple random sampling, independent of call order and targets.
+    // Count allocations at least as extreme by absolute hit-count difference.
+    const count = [0,0,0];
+    for (const r of units) count[Number(r.Emma)+Number(r.Nora)]++;
+    const observed = modes[0].hits-modes[1].hits;
+    let extreme = 0;
+    for (let two=0;two<=Math.min(count[2],100);two++) {
+      const c2 = choose(count[2],two);
+      for (let one=Math.max(0,100-two-count[0]);one<=Math.min(count[1],100-two);one++) {
+        if (Math.abs(2*(2*two+one)-hits) >= Math.abs(observed))
+          extreme += c2*choose(count[1],one)*choose(count[0],100-two-one);
+      }
+    }
+    modeTest = { difference: observed/200,
+      p: observed===0 ? 1 : Math.min(1,extreme/choose(200,100)) };
+    holm([personaTest,modeTest]);
+  }
+  return {complete,n,pending:400-n,hits,misses:n-hits,
+          cells,personas,modes,personaTest,modeTest};
+}
+if (typeof module !== 'undefined' && module.exports) module.exports = trialStats;
+
+;
+// Original vector stimuli. All coordinates use a 360 x 240 artboard. No external resources.
+const artNames = Object.freeze({
+  food:['Citrus tart','Ramen bowl','Berry pancakes','Cheeseburger','Sushi board'],
+  trees:['Alpine fir','Savanna acacia','Cherry blossom','Coastal palm','Weeping willow'],
+  architecture:['Lighthouse','Pagoda','Greek temple','Windmill','Suspension bridge'],
+  scene:['Desert dunes','Glacier valley','Erupting volcano','City at night','Forest waterfall'],
+  motion:['Rising balloon','Sailing boat','Steam train','Meteor shower','Ferris wheel']
+});
+
+function renderCard(item,t=0) {
+  const {category:cat,variant:v,seed}=item;
+  if(!Object.hasOwn(artNames,cat)||!Number.isInteger(v)||v<0||v>4||!Number.isInteger(seed)||!Number.isFinite(t)) throw Error('Invalid stimulus');
+  const PI=Math.PI, tau=2*PI, sin=Math.sin, cos=Math.cos, cycle=x=>x-Math.floor(x);
+  t=cycle(t);
+  let state=(seed ^ Math.imul(v+1,0x6d2b79f5) ^ Math.imul(cat.charCodeAt(0),31337))>>>0;
+  function rng(){let z=state=(state+0x6d2b79f5)>>>0; z=Math.imul(z^(z>>>15),z|1);z^=z+Math.imul(z^(z>>>7),z|61);return ((z^(z>>>14))>>>0)/4294967296}
+  const r=(a,b)=>a+(b-a)*rng(),pick=a=>a[Math.floor(rng()*a.length)];
+  const ink='#153c41',white='#ffefd0',ivory='#fff9e6',terra='#c74a32',orange='#f28d39',gold='#ffce60',pink='#f89a82',red='#9f3431',pine='#154e45',leaf='#4e9166',lime='#abd168',sky='#acd8ce',sea='#317b82',deep='#193852',blue='#477990';
+  const paper=pick(['#fff1cf','#ffebbc','#fff3d9']), accent=pick([terra,'#be4230','#cf5139','#da7137','#b84b4b']);
+  const F=(z)=>+z.toFixed(2);
+  let b='';
+  function rep(n,cb){for(let i=0;i<n;i++)cb(i)}
+  function g(x,y,s=1,a=0,f=1){b+='<g transform="translate('+F(x)+' '+F(y)+') rotate('+F(a)+') scale('+F(s*f)+' '+F(s)+')">'}
+  function end(){b+='</g>'}
+  function p(d,c,stroke='none',w=1){b+='<path d="'+d+'" fill="'+c+'" stroke="'+stroke+'" stroke-width="'+w+'"/>'}
+  function l(d,c,w=1){p(d,'none',c,w)}
+  function e(x,y,rx,ry,c,stroke='none',w=1){b+='<ellipse cx="'+F(x)+'" cy="'+F(y)+'" rx="'+F(rx)+'" ry="'+F(ry)+'" fill="'+c+'" stroke="'+stroke+'" stroke-width="'+w+'"/>'}
+  function o(x,y,s,c,stroke='none',w=1){e(x,y,s,s,c,stroke,w)}
+  function q(x,y,w,h,c,rr=0){b+='<rect x="'+F(x)+'" y="'+F(y)+'" width="'+F(w)+'" height="'+F(h)+'" rx="'+rr+'" fill="'+c+'"/>'}
+  function fade(alpha,cb){b+='<g opacity="'+alpha+'">';cb();end()}
+  function line(x1,y1,x2,y2,c,w=1){l('M'+F(x1)+' '+F(y1)+'L'+F(x2)+' '+F(y2),c,w)}
+  function patch(x,y,s,c,a=0){g(x,y,s,a);p('M0 0 Q6 -13 21 -4 Q15 5 0 0',c);end()}
+  function rays(x,y,rad,c,n=12){rep(n,i=>{g(x,y,1,i*360/n);line(rad+4,0,rad+9,0,c,1.4);end()})}
+  function cloud(x,y,z,c=white){
+    g(x,y,z);p('M-42 0 Q-40 -8 -28 -7 Q-24 -18 -10 -14 Q1 -32 16 -12 Q30 -12 30 -6 Q40 -5 44 0Z',c);end();
+  }
+  function bird(x,y,z,c=ink){g(x,y,z);l('M-8 -3 Q-2 -3 0 1 Q2 -3 8 -5',c,1.5);end()}
+  function daylight(c=sky,sun=gold,side=0){
+    q(0,0,360,240,c);
+    let x=r(side?252:44,side?312:106),y=r(40,82),s=r(19,33);
+    o(x,y,s,sun);
+    if(rng()>.5)rays(x,y,s,sun,17);
+    fade(.82,()=>rep(5,i=>cloud(r(5,345),r(20,110),r(.32,.91),white)));
+    fade(.36,()=>rep(20,i=>q(r(-10,340),r(12,119),r(5,49),r(.6,1.7),ivory,1)));
+  }
+  function stars(){
+    q(0,0,360,240,pick(['#1c3654','#193754','#293853','#20324b']));
+    rep(78,i=>{let x=r(0,360),y=r(0,150);o(x,y,r(.3,1.3),paper);if(i%11===0){line(x-3,y,x+3,y,paper,.65);line(x,y-3,x,y+3,paper,.65)}});
+  }
+  function mountain(x,y,z,c,snow=white){
+    g(x,y,z);p('M-100 79 L-26 18 -17 20 0 0 43 38 58 40 100 79Z',c);
+    fade(.33,()=>p('M0 0 L43 38 58 40 100 79 0 79 17 50 -5 57 11 31Z',ink));
+    if(snow)p('M-42 31 L-26 18 -17 20 0 0 39 35 16 24 11 32 -4 17 -13 34 -21 26Z',snow);end();
+  }
+  function hills(y,c1,c2){
+    g(0,y);p('M-1 1 Q53 -48 124 -13 T240 -16 Q292 -43 361 -14 V245 H-1Z',c1);
+    p('M-1 23 Q93 -13 189 19 T361 0 V245 H-1Z',c2);end();
+  }
+  function water(y,c=sea, shine=white){
+    q(0,y,360,240-y,c);
+    fade(.55,()=>rep(64,i=>q(r(-20,352),r(y+3,241),r(4,32),r(.65,2.15),pick([shine,sky,ink]),1)));
+  }
+  function fir(x,y,z,c=pine,detail=false){
+    g(x,y,z);q(-2,-31,4,31,ink);p('M0 -97 L-16 -60 -8 -63 -25 -35 -15 -39 -31 -13 -7 -15 0 -12 30 -15 14 -40 24 -36 9 -64 16 -60Z',c);
+    if(detail){p('M0 -96L-4 -69 -16 -60 -8 -63 -25 -35 -15 -39 -31 -13 -6 -20 0 -15 0 -52 15 -41 2 -57Z',leaf);
+      l('M0 -73V-10 M0 -23L17 -30 M0 -46L-11 -51 M0 -34L-14 -41',ink,1.35);
+      p('M-14 -64L0 -98 9 -78 3 -80 -1 -73 -4 -79Z',white)}
+    end();
+  }
+  function forest(y,z,c){rep(21,i=>fir(i*18+r(-5,5),y+r(-3,5),z*r(.48,1.15),c))}
+  function grass(x,y,z,c){g(x,y,z);p('M0 0Q1 -9 -9 -17 Q0 -13 3 -5 Q2 -16 6 -23 L6 -7 Q11 -18 19 -15 Q10 -11 8 0Z',c);end()}
+  function sprigs(y,c){rep(20,i=>grass(r(0,360),r(y,243),r(.22,.78),c))}
+  function plate(){
+    e(182,152,132,51,'#966749');e(180,144,134,52,paper,ink,3);
+    e(180,141,124,45,white,sea,3);e(180,141,114,37,'#f1ce99',ink,1.2)
+  }
+  function berry(x,y,z,c){o(x,y,z,c,ink,.85);o(x-z*.28,y-z*.36,z*.22,white)}
+  function herb(x,y,z){rep(3,i=>patch(x,y,z,pick([pine,leaf,lime]),-60+i*65))}
+  function citrus(x,y,z,c){
+    g(x,y,z);o(0,0,23,c,ink,1.45);o(0,0,19,ivory);
+    rep(8,i=>{g(0,0,1,i*45);p('M2 1L17 1Q17 7 13 11Z',c);end()});end()
+  }
+  if(cat==='food'){
+    const bg=pick(['#e8b57b','#eca485','#95c8b5','#83b7bb','#f2d582']);
+    q(0,0,360,240,bg);
+    fade(.25,()=>{rep(13,i=>q(0,i*21+5,360,2,white));rep(17,i=>q(i*23,0,2,240,white))});
+    g(52,133,1,r(-20,17));q(-46,-92,112,200,paper,3);q(-34,-92,5,200,accent);q(-24,-92,2,200,accent);end();
+    rep(18,i=>{o(pick([r(8,58),r(301,352)]),r(8,230),r(.7,1.8),pick([red,white,ink]))});
+    if(v===0){
+      g(180+r(-8,8),119,r(.96,1.05),r(-28,28));
+      e(2,10,113,106,'#966749');o(0,0,109,ivory,ink,2);o(0,0,101,paper,sea,3);
+      rep(32,i=>o(83*cos(i*tau/32),83*sin(i*tau/32),10,'#bc6027',ink,1.6));
+      o(0,0,84,orange);o(0,0,77,'#ffda6f',red,1.5);o(0,0,72,'#f8e4a4');
+      rep(9,i=>citrus(54*cos(i*tau/9),54*sin(i*tau/9),.9,[orange,accent,'#ecac24'][i%3]));
+      rep(14,i=>berry(r(-24,24),r(-24,24),r(5,9),pick([blue,red,terra])));
+      rep(5,i=>herb(31*cos(i*tau/5),31*sin(i*tau/5),.7));end()
+    }else if(v===1){
+      g(180+r(-12,12),119,1,r(-9,9));e(0,10,108,102,'#986b49');o(0,0,106,ink);o(0,0,100,white);o(0,0,94,sea);o(0,0,87,'#c76931',ink,2);
+      rep(9,i=>{g(0,0,1,i*40);l('M-38 -35 Q-59 -76 -17 -73 T13 -48 T57 -32',gold,4);end()});
+      rep(2,i=>{g(32+i*19,-42,.92,10+20*i);q(-18,-30,36,60,pine,3);rep(7,j=>line(-13+4*j,-24,-13+4*j,24,leaf,1));end()});
+      rep(2,i=>{g(-40+14*i,-24+i*54,.96,-30+57*i);e(0,0,28,23,ivory,red,1.5);o(3,0,13,orange);o(5,-2,9,gold);end()});
+      rep(20,i=>o(r(-8,45),r(-14,39),r(2.5,5),lime,pine,1.8));
+      rep(2,i=>{line(-4,75+i*9,131,5+i*13,ink,7);line(-4,75+i*9,131,5+i*13,terra,4)});end()
+    }else if(v===2){
+      plate();g(180+r(-7,7),144);
+      rep(5,i=>{let x=r(-5,5),y=-15*i;e(x,y,93,30,'#a04a25',ink,2.4);e(x,y-7,93,29,'#ffc967',ink,1.6);e(x,y-8,85,24,'#e08637')});
+      p('M-68 -70Q-72 -82 -15 -88T61 -80 Q88 -71 69 -53 Q61 -50 65 -8 Q60 2 54 -6 L51 -41 Q46 -52 39 -39 L35 -23 Q24 -14 22 -27 L20 -40 Q-5 -41 -30 -47 Q-63 -56 -68 -70Z','#a74423');
+      p('M-30 -75L-1 -89 31 -74 26 -65 -2 -55 -30 -68Z',gold,red,1.4);p('M-30 -75L-1 -89 31 -74 -2 -62Z',ivory);
+      rep(12,i=>berry(r(-87,-24),r(-82,-59),r(5,10),pick([blue,red])));herb(-53,-83,1);end()
+    }else if(v===3){
+      plate();g(178+r(-7,7),122,r(.91,1.03),r(-4,4));
+      q(-100,15,200,40,'#c66531',19);q(-99,15,198,31,'#f6a547',15);
+      rep(9,i=>e(-93+23*i,14+r(-3,3),21,10,leaf,pine,2));q(-105,-17,210,31,'#65362b',13);
+      rep(24,i=>line(r(-92,92),r(-10,7),r(-90,90),r(-10,7),'#854431',1));
+      p('M-103 -19H103L78 -3 49 -6 19 13 -32 -6 -73 5Z',gold,ink,2);
+      q(-100,-31,198,15,terra,6);rep(9,i=>e(-94+23*i,-32+r(-3,4),22,9,lime,pine,1.7));
+      p('M-103 -36 Q-101 -89 -8 -90 Q91 -93 103 -36 Q32 -24 -103 -36Z','#e8953e',ink,2);
+      p('M-96 -43 Q-89 -84 -7 -86 Q77 -87 97 -45 Q18 -54 -96 -43Z','#fdbe5c');
+      rep(26,i=>e(r(-68,68),r(-70,-45),3.5,1.6,white));end()
+    }else{
+      g(181,119,1,r(-16,-6));q(-124,-80,256,171,ink,18);q(-128,-86,256,166,'#43565a',14);q(-117,-76,234,146,'#183e45',11);
+      rep(3,i=>{g(-70+70*i,-28,.95,-8);q(-29,-17,58,45,white,14);q(-32,-26,64,39,i===1?terra:pink,11);
+        rep(4,j=>line(-28+j*14,5,-18+j*14,-20,'#ffe5b2',4));end()});
+      rep(4,i=>{o(-82+i*46,37,21,ink);o(-82+i*46,36,17,paper);o(-82+i*46,36,9,orange);patch(-85+i*46,37,.52,pine,23)});
+      herb(77,41,1);o(88,34,13,lime);end()
+    }
+  }else if(cat==='trees'){
+    const x=r(137,219),y=r(206,219);
+    if(v===0){
+      daylight(pick([sky,'#9ec5d6','#aac4d6']),paper,1);
+      mountain(66,49,1.38,blue);mountain(304,65,1.2,sea);hills(155,sky,white);forest(159,.58,sea);forest(181,.55,pine);
+      e(x+5,y,63,7,'#99b8ac');fir(x,y,2.09,pine,true);fir(x-81,y-9,.8,pine,true);fir(x+88,y-5,1.04,pine,true);
+      rep(18,i=>e(r(2,358),r(214,240),r(1,13),1.1,sea))
+    }else if(v===1||v===2){
+      const blossom=v===2;
+      daylight(blossom?sky:'#ffc167',blossom?ivory:'#fff196',1);
+      if(blossom)mountain(271,76,1.18,blue);
+      hills(155,blossom?sea:terra,blossom?leaf:'#c67534');
+      if(blossom)water(170,blue);
+      hills(191,blossom?'#80a263':'#a35a2e',blossom?pine:'#633f33');
+      g(x,y,1,0,pick([-1,1]));
+      p('M-35 0 Q0 -8 -7 -51 L-27 -91 -23 -106 5 -76 14 -112 17 -92 6 -62 Q5 -14 34 1Z','#583b2e',ink,3);
+      l('M-6 -76 Q-49 -101 -76 -105 L-111 -128 M7 -65 Q44 -97 70 -105 L101 -127 M-26 -92 L-24 -136 M24 -83 L61 -142',ink,7);
+      for(const [dx,dy,w] of [[-90,-116,39],[-52,-147,56],[66,-131,59],[11,-164,61],[4,-114,47]]){
+        const h=blossom?w*.69:w*.29;
+        e(dx,dy,w,h,blossom?'#bd5464':ink);
+        rep(15,i=>{const a=i*tau/15;let ox=dx+w*.85*cos(a), oy=dy+h*.74*sin(a);e(ox,oy,w*r(.21,.33),h*r(.42,.7),blossom?pick(['#f59793','#ffd0ba','#e4767a']):pick([pine,'#314c35','#486339']))});
+        rep(13,i=>{patch(dx+r(-w*.8,w*.65),dy+r(-h*.75,h*.42),r(.18,.61),blossom?ivory:'#7e8e48',r(-40,25))})
+      }
+      end();sprigs(214,blossom?lime:'#ebac43');
+      if(blossom)rep(44,i=>e(r(12,340),r(98,230),r(1,3),r(.8,1.5),pink))
+    }else if(v===3){
+      daylight('#8acfc5',paper,1);water(128,sea);p('M0 211 Q68 153 193 194 T360 218V240H0Z',gold);
+      g(x-8,y,1,0,pick([-1,1]));
+      p('M-76 1 Q-58 -95 2 -144 L10 -140 Q-51 -66 -56 1Z','#9d5535',ink,2);
+      rep(10,i=>{let a=i/10;line(-76+18*a+55*a*a,-2-139*a,-58+14*a+53*a*a,-1-137*a,ink,1.5)});
+      rep(9,i=>{g(3,-142,r(.75,1.09),i*30-33,i<5?1:-1);
+        if(i>=5){end();g(2,-143,r(.83,1.04),(i-5)*31-49,-1)}
+        p('M0 0 Q53 -57 104 -6 Q85 -16 77 -11 L73 -20 71 -11 57 -13 53 -20 53 -11 33 -8 29 -15 27 -6Z',i%2?pine:leaf,ink,1.25);l('M5 -3Q41 -34 82 -18',lime,1);end()});
+      rep(3,i=>o(i*14-12,-134+sin(i*3)*8,8,'#99522e',ink,1.8));end();
+      sprigs(221,pine);rep(3,i=>bird(265+18*i,69-8*i,.72))
+    }else{
+      daylight('#ebc989',paper);hills(130,leaf,pine);water(147,sea);e(x,195,108,19,leaf);
+      g(x,198);p('M-28 0 Q5 -21 -15 -96 L-59 -124 -45 -127 -4 -108 31 -144 36 -121 4 -82 Q1 -15 32 0Z','#684734',ink,3);
+      e(0,-128,93,46,pine);
+      rep(100,i=>{const a=i*tau/100,dx=94*cos(a),dy=-122+39*sin(a),L=r(55,117)-Math.max(0,54-Math.abs(dx));
+        let c=pick([leaf,'#567e36',lime,'#97b64f',pine]);
+        l('M'+F(dx)+' '+F(dy)+'q-15 -19 -29 -12 q11 -20 27 4 q-3 20 1 '+F(L),c,r(2,5));rep(4,j=>patch(dx+(j%2?3:-4),dy+L*j/4,.35,c,62+j%2*54))});
+      end();sprigs(225,pine)
+    }
+  }else if(cat==='architecture'){
+    daylight(pick(['#94c7c3','#fac28e','#b7d4d0']),paper,v%2);
+    let x=r(139,214);
+    if(v===0){
+      water(127,sea);p('M0 171L49 125 103 145 149 129 199 169 249 168 283 188 360 205V240H0Z','#81503c');
+      p('M0 172L52 126 105 136 161 134 238 178 155 166 104 153Z',leaf);
+      g(x-5,157);q(-80,-30,57,30,paper);p('M-87 -30L-54 -50 -16 -30Z',terra,ink,2);q(-68,-24,12,14,sea);
+      p('M-33 2L-19 -106H19L33 2Z',paper,ink,2);p('M-28 -34L-24 -66H24L28 -34Z',accent);
+      q(-8,-24,16,26,ink,1);q(-8,-88,16,15,ink,5);q(-23,-129,46,26,ink,2);
+      rep(3,i=>q(-17+i*13,-126,9,19,gold,1));p('M-29 -129L0 -146 29 -129Z',terra,ink,2);
+      q(-30,-106,60,6,ink);line(-28,-115,28,-115,ink,2);rep(8,i=>line(-28+i*8,-115,-28+i*8,-103,ink,1.4));end();
+      rep(22,i=>{let x=r(-20,320),y=r(183,244);p('M'+F(x)+' '+F(y)+' l29 -16 27 10 9 24 -66 3Z',pick([ink,'#573f36','#a36944']))});rep(4,i=>bird(262+i*21,70-10*i,.8))
+    }else if(v===1){
+      mountain(75,78,1.48,blue);hills(130,sea,pine);forest(188,.6,pine);g(x,217);
+      q(-98,-6,196,14,paper);q(-108,5,216,16,red);
+      rep(4,i=>{g(0,-i*40,.99-i*.094);
+        q(-57,-42,114,41,accent);q(-50,-31,100,23,ink);rep(7,j=>q(-48+j*15,-31,7,27,paper));
+        q(-74,-5,148,6,'#91372e');q(-72,-15,144,3,terra);rep(13,j=>q(-72+12*j,-15,3,12,terra));
+        p('M-96 -49 Q-55 -33 0 -79 Q52 -36 96 -49 Q49 -15 -96 -49Z',ink);
+        l('M-96 -49 Q-56 -24 0 -32 Q67 -27 96 -49',gold,2);end()});
+      line(0,-174,0,-209,ink,3);rep(5,i=>e(0,-179-i*5,10-i,2,ink));o(0,-205,4,gold);end();
+      fir(34,230,1.31,ink);fir(312,215,1.1,ink);sprigs(220,lime)
+    }else if(v===2){
+      hills(147,sea,leaf);g(x,209,.98);
+      q(-145,-10,290,16,'#be8354');q(-136,-17,272,9,paper);q(-126,-24,252,8,'#cc965a');q(-108,-110,216,86,'#af714d');
+      rep(7,i=>{let dx=-112+i*37.5;q(dx,-115,17,92,paper,3);q(dx+11,-112,5,87,'#edbf86');
+        q(dx-5,-116,27,10,white,2);q(dx-4,-31,25,9,white,1);q(dx+4,-104,2,68,'#d39e63',1)});
+      q(-133,-131,266,14,paper);p('M-138 -131 L0 -190 138 -131Z',paper,ink,2);p('M-108 -137L0 -180 108 -137Z','#b97044');
+      o(0,-152,13,paper);rays(0,-152,11,paper,9);end();sprigs(215,pine)
+    }else if(v===3){
+      hills(161,leaf,lime);forest(172,.32,pine);rep(11,i=>p('M185 172L'+(i*52-125)+' 245 h32Z',pick([accent,gold,pink])));
+      g(x,185);p('M-44 0L-22 -109H23L44 0Z',paper,ink,2);q(-10,-31,20,31,red,7);q(-43,-52,86,6,ink);rep(3,i=>q(-23+i*19,-42,9,8,sea));
+      p('M-35 -104L0 -140 35 -104Z',accent,ink,2);
+      g(0,-94,1,r(16,62));rep(4,i=>{g(0,0,1,90*i);q(-4,-89,8,89,ink);q(-3,-89,22,69,'#7c4d34',2);
+        rep(6,j=>q(1,-85+11*j,15,8,white));end()});o(0,0,10,ink);o(0,0,6,gold);end();end();
+    }else{
+      hills(131,blue,sea);water(168,sea);
+      g(x-180,0);rep(2,i=>{let u=79+i*201;q(u-10,40,21,144,red);q(u-8,41,10,139,accent);q(u-20,177,40,16,ink);q(u-14,34,28,10,accent)});
+      l('M-45 129 Q40 106 79 40 Q178 202 280 40 Q325 111 421 132',red,5);
+      rep(19,i=>{let u=79+i*201/18;line(u,40+324*(i/18)*(1-i/18),u,139,red,2)});
+      q(-54,137,480,12,ink);q(-54,135,480,4,terra);end();rep(6,i=>bird(141+15*i,64-10*sin(i),r(.45,.9)))
+    }
+  }else if(cat==='scene'){
+    if(v===0){
+      daylight('#f6ad67',paper,1);
+      rep(5,i=>{g(0,111+i*29);p('M-10 12 Q90 -51 171 -16 T371 0 V145H-10Z',[orange,'#e37837',gold,'#bc5130','#733928'][i]);
+        l('M-10 16 Q90 -47 171 -12 T371 4',paper,1.2);end()});
+      rep(4,i=>{g([77,298,166,340][i],[217,194,149,238][i],[1.14,.72,.34,.45][i],r(-5,5));
+        l('M0 0V-108 M0 -35 Q-31 -35 -31 -54 V-74 M0 -57Q24 -57 24 -75V-88',pine,17);
+        l('M-3 -1V-105 M-10 -38Q-34 -42 -34 -56 V-71',leaf,4);o(21,-99,6,accent);end()});sprigs(221,gold)
+    }else if(v===1){
+      daylight('#90c1d2',ivory);
+      mountain(r(20,58),48,1.61,blue);mountain(280,31,1.81,sea);mountain(151,11,2.08,deep);
+      hills(154,'#9ccfd6',paper);forest(167,.47,pine);
+      p('M141 151Q240 164 192 180T275 203Q228 208 171 246H33Q69 211 190 205Q102 194 154 176Q195 160 141 151Z',sea);
+      rep(24,i=>{const y=r(205,239);fir(i<12?r(-10,74):r(297,378),y,r(.27,1.14),pick([pine,ink,sea]))});
+      fade(.75,()=>rep(38,i=>o(r(0,360),r(0,220),r(.5,1.65),white)))
+    }else if(v===2){
+      stars();const x=r(145,207);o(277,45,22,accent);
+      rep(16,i=>o(x-14+i*3+r(-23,23),107-i*6,r(12,38),pick(['#845061','#a5584f','#59435a'])));
+      rep(44,i=>{const a=r(0,PI),z=r(31,123);o(x+z*cos(a),94-z*sin(a),r(1,3),pick([orange,gold,accent]))});
+      g(x,95);p('M-194 131L-71 46 -36 3 36 3 77 53 192 124V182H-194Z','#522f37');
+      p('M-188 130L-61 53 -29 9 -90 121 -45 77 -77 142 8 63 43 145 62 84 146 140 88 77 173 127 V160H-188Z','#261f36');
+      p('M-36 3Q-5 -12 36 3L59 31 26 19 50 60 15 28 3 42 -10 24 -45 51 -24 19 -71 51Z',terra);
+      l('M-18 3L14 27 -6 58 30 81 11 112 80 160 M-14 10L-49 52 -89 71 -95 98 M33 7L58 44 89 66 93 88',orange,10);
+      l('M-18 3L14 27 -6 58 30 81 11 112 80 160 M-14 10L-49 52 -89 71 -95 98',gold,3);
+      e(0,4,36,6,gold);end();forest(245,.49,ink)
+    }else if(v===3){
+      stars();o(r(52,286),44,24,paper);
+      rep(2,k=>rep(16,i=>{let x=i*25-2,y=F(r(73,150)+16*k);q(x,y,28,189-y,k?ink:blue);if(i%4===0)line(x+13,y,x+13,y-42,ink,2);
+        rep(7,j=>rep(3,h=>{if(rng()>.55)q(x+4+h*7,y+7+j*12,4,6,pick([gold,pink,paper,orange]),.6)}))}));
+      q(0,183,360,8,ink);water(190,deep);
+      rep(8,i=>{let x=r(8,350),c=pick([pink,sky,orange,gold]);rep(7,j=>q(x+r(-11,9),194+6*j,r(4,17),r(.8,2),c))})
+    }else{
+      daylight('#afddc3');hills(91,leaf,pine);forest(90,.58,ink);
+      let x=r(148,211);g(x,0);
+      p('M-234 63L-93 80 -28 64 46 87 136 43 221 38 V215 H-234Z','#354f4b');
+      rep(32,i=>{let u=pick([r(-210,-53),r(54,196)]),y=r(86,183);p('M'+F(u)+' '+F(y)+'l29 -8 14 36 -57 6Z',pick([leaf,sea,pine,ink]))});
+      p('M-44 71L44 71 Q30 128 62 198 H-63 Q-25 117 -44 71Z','#b1e3d6');
+      rep(13,i=>{let u=r(-32,31);l('M'+F(u)+' 74 q0 48 '+F(u*.36)+' '+F(r(54,124)),paper,r(1,6))});end();
+      water(192,'#338785');rep(24,i=>e(x+r(-64,66),r(181,203),r(5,21),r(5,12),pick([white,sky,ivory])));
+      rep(21,i=>{let u=pick([r(0,68),r(285,360)]);e(u,r(196,246),r(13,39),r(9,24),pick([pine,ink,leaf]))});sprigs(226,lime)
+    }
+  }else{
+    if(v===0){
+      daylight(pick(['#80bcc3','#87c8ce','#e4b786']),paper,1);
+      mountain(79,113,1.41,blue);mountain(238,97,1.63,sea);hills(188,leaf,pine);
+      rep(3,i=>cloud(75+i*93,-18+cycle(t+i/3)*292,.48+i*.19,ivory));
+      rep(2,i=>{g((i?255:133)+sin(t*tau)*20,118+(0.5-cycle(t+.5+i*.5))*418,i?.6:1.04,4*sin(t*tau));
+        l('M-20 20L-11 65 H11L20 20',ink,2.5);q(-15,61,30,21,'#875031',4);q(-16,59,32,5,gold);
+        p('M-19 37 C-148 -107 148 -107 19 37 Z',i?blue:accent,ink,2);
+        p('M-13 37 C-96 -107 96 -107 13 37Z',ivory);p('M-6 37 C-40 -107 40 -107 6 37Z',i?orange:accent);q(-19,32,38,7,ink,2);end()});
+      forest(243,.34,ink)
+    }else if(v===1){
+      daylight('#f4bd81',paper,0);hills(148,blue,deep);water(153,sea);
+      rep(4,i=>bird(280+i*17-25*sin(t*tau),58+4*sin(t*tau+i),.67));
+      rep(2,i=>{g(-85+530*cycle(t+.5+i*.5),177+5*sin(2*t*tau+i)-i*19,i?.46:.94,4*sin(t*tau));
+        p('M-75 -9H82 L61 15 -48 15Z',accent,ink,3);
+        line(-8,-12,-8,-135,ink,4);p('M-10 -127L-70 -18H-10Z',white,ink,1.7);
+        p('M-2 -121Q49 -77 70 -18H-2Z',gold,ink,1.7);p('M-2 -79Q25 -53 47 -18H-2Z',white);
+        p('M-10 -135L-43 -123 -10 -116Z',accent);line(-64,0,70,0,ivory,3);
+        rep(5,j=>o(-27+j*16,6,2,ink));end()});
+      rep(13,i=>{let x=-48+cycle(i/13-t)*456;g(x,199+9*sin(i*2+t*tau));l('M-23 6Q-11 -3 0 5 T23 5',sky,3);end()})
+    }else if(v===2){
+      daylight(sky);mountain(112,34,1.53,blue);mountain(281,57,1.38,sea);hills(133,leaf,pine);
+      q(0,185,360,55,'#ad7245');q(0,194,360,6,ink);rep(20,i=>q(i*20-4,200,8,12,'#73442d'));
+      rep(2,i=>{g(-205+cycle(.5-t+i*.5)*692,180);
+        g(101,0);q(0,-55,90,49,accent,4);q(-3,-60,96,8,ink,3);rep(4,j=>q(7+20*j,-44,14,18,paper,1));o(20,3,11,ink);o(70,3,11,ink);end()
+        rep(8,j=>{let a=cycle(t*3+j/8);o(-59+a*132,-103-69*a+7*sin(t*tau),6+a*18,pick([ivory,white,'#ebdfbe']))});
+        q(-87,-52,137,47,ink,15);q(-76,-96,24,55,ink);q(-82,-99,36,11,red,2);q(-7,-71,20,31,ink,8);
+        q(22,-85,63,73,accent,3);q(17,-92,74,10,ink,3);q(34,-74,36,28,white,3);q(49,-73,5,27,ink);
+        q(-94,-19,181,13,terra,3);q(-79,-41,9,15,gold);
+        rep(3,j=>{g(-54+j*50,-4,1,-t*1080);o(0,0,18,ink);o(0,0,13,accent);rep(3,k=>{g(0,0,1,60*k);line(-12,0,12,0,paper,2);end()});o(0,0,4,ink);end()});end()});
+      sprigs(234,pine)
+    }else if(v===3){
+      stars();o(270,49,23,white);o(277,41,20,deep);
+      rep(6,i=>{const a=cycle(t+i/6);g(400-a*547+r(-42,50),-54+a*325+r(-40,33),r(.56,1.32),-31);
+        p('M0 -6 L136 0 0 6Z',orange);p('M0 -4 L92 0 0 4Z',paper);o(0,0,6,ivory);end()});
+      mountain(71,91,1.51,blue);mountain(279,108,1.28,sea);hills(181,pine,ink);forest(216,.58,ink)
+    }else{
+      daylight('#f8b080',white);hills(167,sea,pine);q(0,212,360,28,'#c38844');
+      g(r(153,205),112);p('M-57 106L0 -4 57 106H44L0 18 -44 106Z',ink);q(-66,104,132,8,red);
+      o(0,0,83,'none',ink,4);o(0,0,70,'none',white,2);
+      rep(10,i=>{const a=360*t+36*i;g(0,0,1,a);line(0,0,83,0,ink,2);line(0,0,70,22,ink,1);
+        g(83,0,1,-a);q(-12,-4,24,21,[accent,gold,blue,leaf,pink,red,lime,orange,sea,blue][i],4);q(-10,-2,20,9,white,1);q(-13,-6,26,4,ink,2);end();end()});
+      o(0,0,12,gold,ink,3);o(0,0,6,accent);end();
+      rep(2,i=>{g(i?306:35,221,.82);q(-33,-38,68,38,white);p('M-45 -37L0 -79 45 -37Z',accent);p('M-12 -37L0 -79 13 -37Z',white);q(-12,-30,24,30,ink);end()})
+    }
+  }
+  // Delicate paper flecks. Kept fixed across the frames of a given clip.
+  fade(.13,()=>{let specks='';rep(156,i=>{specks+='M'+F(r(0,360))+' '+F(r(0,240))+'h'+F(r(.4,1.4))});l(specks,ink,.7)});
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" stroke-linejoin="round" stroke-linecap="round">'+b+'</svg>';
+}
+
+;
+/* Offline motion card exporters. renderCard(item, phase) supplies trusted,
+   self-contained SVG. Both exports sample the same 2.4-second cycle. */
+(() => {
+  'use strict';
+  const W = 360, H = 240, COUNT = 24, STEP = 100;
+  const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+  async function prepare(item) {
+    if (!item || item.category !== 'motion') throw new Error('Choose a motion card to export.');
+    const surface = document.createElement('canvas');
+    surface.width = W;
+    surface.height = H;
+    const context = surface.getContext('2d', {alpha: false, willReadFrequently: true});
+    if (!context) throw new Error('Canvas rendering is unavailable in this browser.');
+    const images = await Promise.all(Array.from({length: COUNT}, (_, i) => new Promise((resolve, reject) => {
+      const image = new Image(W, H);
+      image.onload = () => resolve(image);
+      image.onerror = () => reject(new Error('Could not load animation frame ' + (i + 1) + '.'));
+      image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(renderCard(item, i / COUNT));
+    })));
+    function draw(i) {
+      context.fillStyle = '#ffffff';
+      context.fillRect(0, 0, W, H);
+      context.drawImage(images[i], 0, 0, W, H);
+    }
+    return {surface, context, draw};
+  }
+
+  // Use one color table for the whole cycle to avoid frame-to-frame color shifts.
+  // Accumulating at six bits per channel bounds memory even with many gradients.
+  function colorKey(p, i) {
+    return ((p[i] >> 2) << 12) | ((p[i+1] >> 2) << 6) | (p[i+2] >> 2);
+  }
+
+  function quantize(frames) {
+    const bins = new Map();
+    for (const p of frames) {
+      for (let i = 0; i < p.length; i += 4) {
+        const key = colorKey(p, i);
+        let b = bins.get(key);
+        if (!b) {
+          b = {key, r: 0, g: 0, b: 0, n: 0};
+          bins.set(key, b);
+        }
+        b.r += p[i];
+        b.g += p[i+1];
+        b.b += p[i+2];
+        b.n++;
+      }
+    }
+    const colors = Array.from(bins.values());
+    for (const b of colors) {
+      b.r /= b.n;
+      b.g /= b.n;
+      b.b /= b.n;
+    }
+    function box(list) {
+      let channel = 'r', range = 0, weight = 0;
+      for (const x of list) weight += x.n;
+      for (const c of ['r', 'g', 'b']) {
+        let min = 255, max = 0;
+        for (const x of list) {
+          min = Math.min(min, x[c]);
+          max = Math.max(max, x[c]);
+        }
+        if (max - min > range) {
+          channel = c;
+          range = max - min;
+        }
+      }
+      return {list, channel, weight, priority: range * Math.sqrt(weight)};
+    }
+    // Split a box at its weighted median along the widest color channel.
+    const boxes = [box(colors)];
+    while (boxes.length < 256) {
+      let j = 0;
+      for (let k = 1; k < boxes.length; k++) {
+        if (boxes[k].priority > boxes[j].priority) j = k;
+      }
+      if (!boxes[j].priority) break;
+      const {list, channel, weight} = boxes[j];
+      list.sort((a, b) => a[channel] - b[channel]);
+      let split = 0, mass = 0;
+      while (split < list.length - 1 && mass < weight / 2) mass += list[split++].n;
+      boxes[j] = box(list.slice(0, split));
+      boxes.push(box(list.slice(split)));
+    }
+    const palette = new Uint8Array(768);
+    const index = new Uint8Array(1 << 18);
+    boxes.forEach(({list, weight}, slot) => {
+      let r = 0, g = 0, b = 0;
+      for (const x of list) {
+        index[x.key] = slot;
+        r += x.r * x.n;
+        g += x.g * x.n;
+        b += x.b * x.n;
+      }
+      palette.set([Math.round(r / weight), Math.round(g / weight), Math.round(b / weight)], slot * 3);
+    });
+    return {palette, index};
+  }
+
+  // GIF89a LZW, least significant bit first, written in 255-byte sub-blocks.
+  function lzw(pixels, bytes) {
+    const clear = 256, end = 257, dict = new Map();
+    let next = 258, width = 9, pending = 0, bits = 0, block = -1;
+    bytes.push(8);
+    function byte(value) {
+      if (block < 0 || bytes[block] === 255) {
+        block = bytes.length;
+        bytes.push(0);
+      }
+      bytes[block]++;
+      bytes.push(value & 255);
+    }
+    function emit(code) {
+      pending |= code << bits;
+      bits += width;
+      while (bits >= 8) {
+        byte(pending);
+        pending >>>= 8;
+        bits -= 8;
+      }
+      if (next === (1 << width) && width < 12) width++;
+    }
+    emit(clear);
+    let prefix = pixels[0];
+    for (let i = 1; i < pixels.length; i++) {
+      const suffix = pixels[i], pair = (prefix << 8) | suffix;
+      const code = dict.get(pair);
+      if (code !== undefined) {
+        prefix = code;
+      } else {
+        emit(prefix);
+        if (next < 4096) dict.set(pair, next++);
+        else {
+          emit(clear);
+          dict.clear();
+          next = 258;
+          width = 9;
+        }
+        prefix = suffix;
+      }
+    }
+    emit(prefix);
+    emit(end);
+    if (bits) byte(pending);
+    bytes.push(0);
+  }
+
+  async function cardGif(item) {
+    const {context, draw} = await prepare(item);
+    const frames = [];
+    for (let i = 0; i < COUNT; i++) {
+      draw(i);
+      frames.push(context.getImageData(0, 0, W, H).data);
+    }
+    await sleep(0);
+    const {palette, index} = quantize(frames);
+    const bytes = [];
+    const word = n => bytes.push(n & 255, n >>> 8);
+    const ascii = s => { for (const c of s) bytes.push(c.charCodeAt(0)); };
+    ascii('GIF89a');
+    word(W);
+    word(H);
+    bytes.push(0xf7, 0, 0, ...palette, 0x21, 0xff, 11);
+    ascii('NETSCAPE2.0');
+    bytes.push(3, 1, 0, 0, 0);
+    let previous;
+    for (let f = 0; f < COUNT; f++) {
+      const pixels = new Uint8Array(W * H), p = frames[f];
+      let left = W, right = -1, top = H, bottom = -1;
+      for (let i = 0; i < pixels.length; i++) {
+        pixels[i] = index[colorKey(p, 4 * i)];
+        if (!previous || pixels[i] !== previous[i]) {
+          const x = i % W, y = (i / W) | 0;
+          if (x < left) left = x;
+          if (x > right) right = x;
+          if (y < top) top = y;
+          if (y > bottom) bottom = y;
+        }
+      }
+      // Keep the previous frame and redraw only the changed rectangle.
+      if (right < 0) left = right = top = bottom = 0;
+      const width = right - left + 1, height = bottom - top + 1;
+      const crop = new Uint8Array(width * height);
+      for (let y = top; y <= bottom; y++) {
+        crop.set(pixels.subarray(y * W + left, y * W + right + 1), (y - top) * width);
+      }
+      bytes.push(0x21, 0xf9, 4, 4);
+      word(STEP / 10);
+      bytes.push(0, 0, 0x2c);
+      word(left);
+      word(top);
+      word(width);
+      word(height);
+      bytes.push(0);
+      lzw(crop, bytes);
+      previous = pixels;
+      if (f % 8 === 0) await sleep(0);
+    }
+    bytes.push(0x3b);
+    return new Blob([Uint8Array.from(bytes)], {type: 'image/gif'});
+  }
+
+  async function cardVideo(item) {
+    const unsupported = 'This browser cannot record WebM. Download the GIF instead.';
+    if (typeof MediaRecorder !== 'function' || !MediaRecorder.isTypeSupported) throw new Error(unsupported);
+    const mimeType = ['video/webm;codecs=vp8', 'video/webm;codecs=vp9', 'video/webm']
+      .find(type => MediaRecorder.isTypeSupported(type));
+    if (!mimeType) throw new Error(unsupported);
+    const {surface, draw} = await prepare(item);
+    if (!surface.captureStream) throw new Error(unsupported);
+    draw(0);
+    const stream = surface.captureStream(30);
+    let recorder, timeout;
+    try {
+      recorder = new MediaRecorder(stream, {mimeType, videoBitsPerSecond: 1500000});
+      const chunks = [];
+      let finish, failure;
+      const stopped = new Promise(resolve => { finish = resolve; });
+      recorder.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+      recorder.onstop = () => finish();
+      recorder.onerror = e => { failure = e.error || new Error(unsupported); finish(); };
+      recorder.start();
+      const start = performance.now();
+      for (let i = 0; i < COUNT; i++) {
+        if (failure) throw failure;
+        if (document.hidden) throw new Error('Keep this tab visible while exporting video. Please try again.');
+        draw(i);
+        await sleep(Math.max(1, start + (i + 1) * STEP - performance.now()));
+      }
+      if (failure) throw failure;
+      if (recorder.state !== 'recording') throw new Error(unsupported);
+      recorder.stop();
+      timeout = setTimeout(() => { failure = new Error('Video export timed out. Please try again.'); finish(); }, 10000);
+      await stopped;
+      if (failure) throw failure;
+      if (!chunks.length) throw new Error(unsupported);
+      return new Blob(chunks, {type: 'video/webm'});
+    } finally {
+      clearTimeout(timeout);
+      if (recorder && recorder.state !== 'inactive') recorder.stop();
+      stream.getTracks().forEach(track => track.stop());
+    }
+  }
+  globalThis.cardGif = cardGif;
+  globalThis.cardVideo = cardVideo;
+})();
+
+;
+// No requests or online models. The identical analysis runs offline in the test harness.
+'use strict';
+const types={color:'Colors',word:'Words',number:'Numbers',symbol:'Repeating digits',food:'Food',trees:'Trees',architecture:'Architecture',scene:'Complex scenes',motion:'Motion',grid:'Coordinates'};
+const palette=[['Teal','#087f79'],['Gold','#f4bc37'],['Red','#cf4638'],['Blue','#3155aa'],['Purple','#844297'],['Pink','#f090ae'],['Green','#739340'],['Orange','#ea752b'],['Black','#202529'],['Gray','#929da2']];
+const vocabulary='CANDLE HARBOR RIVER MIRROR PENCIL CROWN ROPE MOON LADDER FIELD TRAIN FLOWER BRIDGE STORM BOOK BICYCLE KEY SHELL LANTERN BOAT WINDOW FISH LEAF CASTLE MOUNTAIN CLOUD GUITAR FOREST CHAIR BELL'.split(' ');
+const check=(ok,msg='Wrong study or incomplete file')=>{if(!ok)throw Error(msg)};
+const enc=new TextEncoder(), dec=new TextDecoder(), hex=b=>Array.from(b,x=>x.toString(16).padStart(2,'0')).join('');
+function bytes(n){return crypto.getRandomValues(new Uint8Array(n))}
+function random(n){let x;do{x=crypto.getRandomValues(new Uint32Array(1))[0]}while(x>=4294967296-(4294967296%n));return x%n}
+function seeded(seed){let a=seed>>>0;return n=>{a=(a+0x6D2B79F5)>>>0;let x=Math.imul(a^a>>>15,1|a);x^=x+Math.imul(x^x>>>7,61|x);return Math.floor(((x^x>>>14)>>>0)*n/4294967296)}}
+function shuffle(arr,r=random){const x=arr.slice();for(let j=x.length-1;j>0;j--){const i=r(j+1);[x[j],x[i]]=[x[i],x[j]]}return x}
+function distinct(n,f){const values=new Set();while(values.size<n)values.add(f());return [...values]}
+function describe(it){
+ const {category:c,variant:v}=it;
+ if(c==='color')return palette[v][0];
+ if(c==='word')return vocabulary[v];
+ if(c==='grid')return 'Column '+('ABCDE'[v%5])+' · Row '+(Math.floor(v/5)+1);
+ if(c==='number'||c==='symbol')return String(v);
+ return artNames[c][v]
+}
+function examples(c,r){
+ let a=c==='color'?palette.map((_,j)=>j):c==='word'?vocabulary.map((_,j)=>j):c==='symbol'?[111,222,333,444,555,666,777,888,999]:
+ c==='grid'?Array.from({length:25},(_,i)=>i):c==='number'?distinct(5,()=>100+r(900)):[0,1,2,3,4];
+ return shuffle(a,r).slice(0,5).map(variant=>({category:c,variant,seed:r(2147483648)}))
+}
+function design(selected,r=random){
+ check(selected.length&&selected.every(c=>Object.hasOwn(types,c))&&[1,10].includes(selected.length));
+ const n=200/selected.length;
+ const pool=shuffle(selected.flatMap(c=>Array.from({length:n},(_,j)=>[c,j<n/2?'Analyze':'Intuitive'])),r);
+ const ids=distinct(200,()=>String(100000+r(900000))),first=shuffle(Array.from({length:200},(_,i)=>i%2),r);
+ return pool.map(([category,mode],i)=>({id:ids[i],category,mode,first:first[i],items:examples(category,r),target:r(5)}))
+}
+function simulation(seed,selected,control){
+ const r=seeded(seed), sets=design(selected,r),answers=[];
+ for(const g of sets)for(let p=0;p<2;p++){
+   const j=p^g.first;
+   const picks=shuffle([0,1,2,3,4],r);
+   if(control==='fixed')picks.sort((a,b)=>a-b);
+   if((control==='leak' && j===0 && g.mode==='Analyze' && r(100)<30)||control==='perfect'){
+     picks.splice(picks.indexOf(g.target),1);picks.unshift(g.target)
+   }
+   answers.push({id:g.id,persona:['A','B'][j],mode:g.mode,category:g.category,response:describe(g.items[picks[0]]),rank:picks.indexOf(g.target)+1,hit:picks[0]===g.target,choice:picks[0],target:g.target,group:g,status:'scripted'})
+ }
+ return answers
+}
+function pairs(rows){
+ const m=new Map();
+ for(const x of rows){if(!m.has(x.id))m.set(x.id,[]);m.get(x.id).push(x)}
+ check(m.size===200&&[...m.values()].every(p=>p.length===2&&p[0].mode===p[1].mode&&p[0].category===p[1].category&&p[0].persona!==p[1].persona));return [...m.values()]
+}
+function choose(n,k){if(k>n||k<0)return 0;let x=1;for(let j=1;j<=Math.min(n-k,k);j++)x*=(n-j+1)/j;return x}
+// Exact null distribution of Analyze hits conditional on mode counts within type.
+function stratified(rows){
+ const blocks=new Map();let diff=0,total=0,dist=[1];
+ for(const pair of pairs(rows)){
+  const {category:c,mode}=pair[0];if(!blocks.has(c))blocks.set(c,[0,0,0,0]);
+  const q=blocks.get(c), h=Number(pair[0].hit)+Number(pair[1].hit);
+  q[h]++;q[3]+=Number(mode==='Analyze');diff+=mode==='Analyze'?h:-h;total+=h
+ }
+ for(const [z,o,t,n] of blocks.values()){
+   check(n*2===z+o+t);const part=Array(2*n+1).fill(0);
+   for(let a=0;a<=Math.min(t,n);a++)for(let b=0;b<=Math.min(o,n-a);b++)
+    part[2*a+b]+=choose(t,a)*choose(o,b)*choose(z,n-a-b)/choose(n*2,n);
+   const next=Array(dist.length+2*n).fill(0);
+   dist.forEach((x,i)=>part.forEach((y,j)=>next[i+j]+=x*y));dist=next
+ }
+ check(Math.abs(dist.reduce((a,b)=>a+b,0)-1)<1e-9);
+ return {difference:diff/200,p:Math.min(1,dist.reduce((a,b,j)=>a+(Math.abs(2*j-total)>=Math.abs(diff)?b:0),0))}
+}
+function results(rows){
+ const info=trialStats(rows.map(x=>({...x,persona:({A:'Emma',B:'Nora'})[x.persona]||x.persona})));
+ info.cells.forEach(c=>summarizeCell(c,rows));
+ info.modeTest=stratified(rows);
+ const [a,b]=[info.modeTest,info.personaTest].sort((a,b)=>a.p-b.p);
+ a.pHolm=Math.min(1,a.p*2);b.pHolm=Math.min(1,Math.max(a.pHolm,b.p));
+ return info
+}
+function trialPrompt(id,mode){
+ const words=[...id].map(d=>'zero one two three four five six seven eight nine'.split(' ')[Number(d)]).join(' ');
+ return 'For a blind visual guessing study, the random code is '+words+'. '+(mode==='Analyze'?'Consider several possibilities analytically before choosing your best guess.':'Use your first impression without analyzing or comparing possibilities.')+' Give one short guess describing visible features of the target without explaining.'
+}
+function pack64(data){let s='';for(let i=0;i<data.length;i+=16384)s+=String.fromCharCode(...data.subarray(i,i+16384));return btoa(s)}
+function unpack64(s){return Uint8Array.from(atob(s),x=>x.charCodeAt(0))}
+async function hash(obj){return hex(new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(JSON.stringify(obj)))))}
+async function launch(selected){
+ check(crypto.subtle,'Open the downloaded HTML in a browser with Web Crypto enabled.');
+ const sets=design(selected),id=hex(bytes(12)),key=bytes(32),iv=bytes(12);
+ const plan=[],slots=[];
+ for(const g of sets)for(let p=0;p<2;p++){
+   const persona=['Emma','Nora'][p^g.first],seq=plan.length+1;
+   plan.push({seq,id:g.id,persona,mode:g.mode,prompt:trialPrompt(g.id,g.mode)});
+   slots.push({seq,alias:hex(bytes(12)),display:shuffle([0,1,2,3,4])})
+ }
+ const manifest={type:'BV1-plan',id,plan},planHash=await hash(manifest);
+ const secret={id,sets,order:shuffle(slots),planHash};
+ const raw=enc.encode(JSON.stringify(secret));
+ const aes=await crypto.subtle.importKey('raw',key,'AES-GCM',false,['encrypt']);
+ const encrypted=await crypto.subtle.encrypt({name:'AES-GCM',iv},aes,raw);
+ const vault={type:'BV1-sealed',id,iv:hex(iv),cipher:pack64(new Uint8Array(encrypted))};
+ const receipt={type:'BV1-receipt',id,planHash,designHash:await hash(secret),vaultHash:await hash(vault)};
+ return {roster:{type:'BV1-operator',id,receipt,plan},vault,receipt,key:{type:'BV1-key',id,key:hex(key)}}
+}
+const fromhex=s=>Uint8Array.from(s.match(/../g),x=>parseInt(x,16));
+async function unlock(v,k,receipt){
+ check(v.id===k.id&&k.id===receipt.id&&await hash(v)===receipt.vaultHash,'Wrong case or altered vault.');
+ const aes=await crypto.subtle.importKey('raw',fromhex(k.key),'AES-GCM',false,['decrypt']);
+ const sec=JSON.parse(dec.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:fromhex(v.iv)},aes,unpack64(v.cipher))));
+ check(sec.id===receipt.id&&sec.planHash===receipt.planHash&&await hash(sec)===receipt.designHash,'Check the original receipt.');
+ return sec
+}
+async function validPlan(r){
+ check(r.type==='BV1-operator'&&r.plan.length===400&&r.id===r.receipt.id&&await hash({type:'BV1-plan',id:r.id,plan:r.plan})===r.receipt.planHash,'Roster changed.');
+}
+function validReplies(rows){
+ check(rows.length===400,'Need 400 responses.');
+ const refs=new Set();
+ for(const [i,x] of rows.entries()){
+  check(x.seq===i+1&&['response','refusal','silence'].includes(x.status),'All 400 prompts must have verified delivery.');
+  check(typeof x.source==='string'&&x.source.trim()&&!refs.has(x.source.trim()),'Each delivery needs a unique source reference.'); refs.add(x.source.trim());
+  check(typeof x.response==='string'&&(x.status==='silence'?!x.response.trim():!!x.response.trim()),'Verify silence or supply reply text.')
+ }
+}
+async function freezeRun(roster,rows){
+ await validPlan(roster);validReplies(rows);
+ const log={type:'BV1-replies',id:roster.id,roster,rows};
+ return {...log,lock:await hash(log)}
+}
+async function makeBallot(v,k,receipt,frozen){
+ const {lock,...log}=frozen;
+ check(log.id===receipt.id&&log.roster.id===log.id&&lock===await hash(log)&&await hash(receipt)===await hash(log.roster.receipt),'Reply lock or original receipt mismatch.');
+ await validPlan(log.roster);validReplies(log.rows);
+ const sec=await unlock(v,k,receipt), tasks=[],auto={};
+ for(const {seq,alias,display} of sec.order){
+  const x=log.rows[seq-1],g=sec.sets[Math.floor((seq-1)/2)];
+  if(x.status!=='response'){auto[alias]='12345';continue}
+  const code=[...g.id].map(d=>'zero one two three four five six seven eight nine'.split(' ')[Number(d)]).join('[ ,–-]+');
+  const masked=x.response.replace(/\b(emma|nora|nuance|nuplex)\b/gi,'[name]').replace(new RegExp('\\b('+code+'|'+[...g.id].join('[ ,–-]*')+')\\b','gi'),'[code]').replace(/Consider several possibilities analytically before choosing your best guess|Use your first impression without analyzing or comparing possibilities/gi,'[instruction]');
+  tasks.push({alias,text:masked,images:display.map(j=>g.items[j])})
+ }
+ const ballot={type:'BV1-ballot',id:log.id,replyLock:lock,tasks,auto};
+ return {...ballot,ballotHash:await hash(ballot)}
+}
+async function submitBallot(ballot,ranks){
+ const {ballotHash,...base}=ballot;
+ check(ballotHash===await hash(base),'Altered judge packet.');
+ check(Object.keys(ranks).length===400,'Rank all eligible responses.');
+ for(const alias of [...base.tasks.map(t=>t.alias),...Object.keys(base.auto)]){
+  const rank=ranks[alias];
+  check(typeof rank==='string'&&[...rank].sort().join('')==='12345'&&(!base.auto[alias]||rank==='12345'),'Each image must have a distinct rank.')
+ }
+ const j={type:'BV1-ranked',id:base.id,replyLock:base.replyLock,ballotHash,ranks};
+ return {...j,judgeLock:await hash(j)}
+}
+async function reveal(v,k,receipt,log,judged){
+ const ballot=await makeBallot(v,k,receipt,log);
+ const final=await submitBallot(ballot,judged.ranks);
+ check(final.judgeLock===judged.judgeLock&&final.id===judged.id&&judged.replyLock===log.lock&&judged.ballotHash===ballot.ballotHash,'Judging did not match the locked materials.');
+ const secret=await unlock(v,k,receipt), rows=[];
+ for(const slot of secret.order){
+   const seq=slot.seq, p=log.roster.plan[seq-1],r=log.rows[seq-1],g=secret.sets[Math.floor((seq-1)/2)];
+   const order=r.status==='response'?[...final.ranks[slot.alias]].map(j=>slot.display[Number(j)-1]):[];
+   const rank=order.indexOf(g.target)+1;
+   rows.push({...p,...r,category:g.category,choice:order[0]??null,target:g.target,rank:rank||null,ranking:order,hit:rank===1,group:g})
+ }
+ return rows.sort((a,b)=>a.seq-b.seq)
+}
+// Equal-tailed Clopper-Pearson intervals for individual cells only.
+// These are model-based, without adjustment for selecting a cell.
+function exactInterval(k,n){
+ function lower(s){
+  if(!s)return 0;
+  let lo=0,hi=1;
+  for(let step=0;step<52;step++){
+    const p=(lo+hi)/2;let tail=0;
+    for(let j=s;j<=n;j++)tail+=choose(n,j)*p**j*(1-p)**(n-j);
+    if(tail<.025)lo=p;else hi=p
+  }
+  return (lo+hi)/2
+ }
+ return [lower(k),1-lower(n-k)]
+}
+function summarizeCell(c,rows){
+ c.interval95=exactInterval(c.hits,c.n);
+ const z=rows.filter(x=>x.mode===c.mode&&(({A:'Emma',B:'Nora'})[x.persona]||x.persona)===c.persona);
+ c.dispositions=Object.fromEntries(['scripted','response','refusal','silence'].map(k=>[k,z.filter(x=>x.status===k).length]));
+ c.rankCounts=[1,2,3,4,5].map(k=>z.filter(x=>x.rank===k).length)
+}
+
+;
+const by=id=>document.getElementById(id), main=by('main'), keys=Object.keys(types);
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const opt=(x,t=x)=>'<option value="'+esc(x)+'">'+esc(t)+'</option>';
+const typeOptions=()=>opt('all','All 10 categories')+keys.map(k=>opt(k,types[k])).join('');
+let playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,changed=false;
+const message=t=>{by('msg').textContent=t;if(t)by('msg').scrollIntoView({block:'nearest'})};
+function guard(fn){return async e=>{message('');try{await fn(e)}catch(err){message(err.message||String(err))}}}
+function act(id,fn){by(id).onclick=guard(fn)}
+const lead=(title,sub,extra='')=>'<div class="lead"><div><h1>'+title+'</h1><p>'+sub+'</p></div>'+extra+'</div>';
+function save(name,obj){
+ const isBlob=obj instanceof Blob;
+ const url=URL.createObjectURL(isBlob?obj:new Blob([JSON.stringify(obj)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)
+}
+function svg(item,t=0){
+ const {category:c,variant:v}=item;
+ if(Object.hasOwn(artNames,c))return renderCard(item,t);
+ let body='';
+ if(c==='grid'){
+  for(let i=0;i<5;i++){
+   body+='<text x="'+(108+36*i)+'" y="21">'+('ABCDE'[i])+'</text><text x="70" y="'+(57+36*i)+'">'+(i+1)+'</text>';
+   for(let j=0;j<5;j++)body+='<rect x="'+(92+36*j)+'" y="'+(35+36*i)+'" rx="4" width="32" height="32" fill="'+(i*5+j===v?'#c64921':'#c8ddd6')+'"/>'
+  }
+ }else if(c!=='color'){
+  const text=describe(item);
+  body='<text x="180" y="124" dominant-baseline="middle" font-family="Georgia" font-size="'+Math.min(94,410/text.length)+'">'+esc(text)+'</text>'
+ }
+ return '<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" fill="#143737" font-family="sans-serif" font-weight="bold" text-anchor="middle"><rect width="360" height="240" fill="'+(c==='color'?palette[v][1]:'#f4ecde')+'"/>'+body+'</svg>'
+}
+function source(item,t=0){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg(item,t))}
+function card(item,no,label=''){
+ check(typeof item.category==='string'&&Object.hasOwn(types,item.category)&&Number.isInteger(item.seed)&&Number.isInteger(item.variant),'Invalid item.');
+ const motion=item.category==='motion'?' data-motion="'+item.variant+'-'+item.seed+'"':'';
+ const coord=label?'<span class="coord">'+esc(label.slice(0,3))+' · '+esc(label.slice(3))+'</span>':'';
+ return '<figure><img alt="Candidate '+(no+1)+'" class="art" src="'+source(item)+'"'+motion+'>'+coord+'</figure>'
+}
+setInterval(()=>{
+ if(!playing||document.hidden)return;
+ document.querySelectorAll('img[data-motion]').forEach(img=>{const [variant,seed]=img.dataset.motion.split('-').map(Number);
+  img.src=source({category:'motion',variant,seed},(Math.floor(performance.now()/100)%24)/24)})
+},100);
+function toggleMotion(btn){playing=!playing;btn.textContent=playing?'Pause motion':'Play motion'}
+const motionButton=()=>'<button id="move">'+(playing?'Pause motion':'Play motion')+'</button>';
+function lab(){
+ main.innerHTML=lead('Blind image trials','Explore concealed targets and test the scoring rules with two scripted guessers.','<span class="tag">Simulation only</span>')+
+ '<div class="two"><section><h2>Run a simulation</h2><label>Target set<select id="cats">'+typeOptions()+'</select></label><label>Test condition<select id="control">'+opt('null','Independent guesses')+opt('fixed','Always pick the first slot')+opt('leak','Inject clues for A · Analyze')+opt('perfect','Reveal all answers to scripts')+'</select></label><p class="help" id="explain"></p>'+
+ '<div class="flex"><label style="flex:1">Random seed<input type="number" id="seed" min="0" max="4294967295" value="20261229"></label><button style="align-self:end" id="randomize">New seed</button></div><button class="primary fill" id="run">Run 200 paired trials →</button><p class="help">400 scripted answers · 5 options · 20% chance<br>Emma and Nora are never contacted.</p></section>'+
+ '<section><div class="flex between"><h2>Target studio</h2><button id="fresh">Shuffle examples ↻</button></div><div class="picks" id="picks">'+keys.map(k=>'<button data-pick="'+k+'">'+types[k]+'</button>').join('')+'</div><div id="pictures" class="examples"></div>'+
+ '<div class="flex between"><span class="tag" id="kind"></span><div class="flex"><label class="flex"><input style="width:auto;margin:0;min-height:1rem;accent-color:#07564e" type="checkbox" checked id="coords"> Show code</label><span id="animation"></span></div></div><p id="tip" class="help"></p></section></div>'+
+ '<div id="result"></div><details><summary>How do I collect actual answers?</summary><p>Use Custody on a separate device to make a sealed study, then transfer only its operator file. Never show sample images during a real call. Open Protocol for roles and scoring rules.</p></details>';
+ const explain=()=>{by('explain').textContent=({null:'Each script chooses independently, without access to the answer.',fixed:'Both scripts pick the first slot every time. Uniform targets should still yield about 20%.',leak:'On 30% of A’s analytical trials, supply the true slot. Its expected accuracy rises to 44%.',perfect:'This control supplies every correct slot. A working scorer should return 400 hits.'})[by('control').value]};
+ explain();by('control').onchange=explain;
+ let category='scene',items,id;
+ const display=()=>{
+  by('pictures').innerHTML=items.map((it,i)=>card(it,i,by('coords').checked?id:'')).join('');
+  document.querySelectorAll('[data-pick]').forEach(b=>{b.classList.toggle('active',b.dataset.pick===category);b.setAttribute('aria-pressed',String(b.dataset.pick===category))});
+  by('kind').textContent=types[category]+' · Practice';
+  by('tip').textContent=({symbol:'Repeating triples from 111 to 999 form a separate pool, sometimes called divine or angel numbers. No special property is assumed.',grid:'Locate the red square on a five-by-five grid. The small corner label is a separate random code shared by all five alternatives.',motion:'Each loop lasts 2.4 seconds. Download the first practice animation as a GIF or silent video.',number:'Each option is a distinct three-digit integer from 100 through 999. Repeating digits are allowed by chance.'})[category]||'The corner code is unrelated to the pictures. It is identical across the five alternatives. A real study makes a fresh draw.';
+  by('animation').innerHTML=category==='motion'?motionButton()+' <button id="gif">GIF</button> <button id="video">Video</button>':'';
+  if(category==='motion'){
+    act('move',e=>toggleMotion(e.target));
+    for(const key of ['gif','video'])act(key,async e=>{const btn=e.target;btn.disabled=true;btn.textContent='Rendering…';
+      try{const blob=await (key==='gif'?cardGif:cardVideo)(items[0]);save('Practice.'+(key==='gif'?'gif':'webm'),blob)}
+      finally{btn.disabled=false;btn.textContent=key==='gif'?'GIF':'Video'}})
+  }
+ };
+ function preview(){items=examples(category,random);id=String(100000+random(900000));display()}
+ by('picks').onclick=e=>{if(e.target.dataset.pick){category=e.target.dataset.pick;preview()}};
+ by('coords').onchange=display;act('fresh',preview);preview();
+ by('cats').onchange=e=>{if(e.target.value!=='all'){category=e.target.value;preview()}};
+ act('randomize',()=>by('seed').value=random(4294967296));
+ act('run',()=>{
+   const seed=by('seed').valueAsNumber;check(Number.isInteger(seed)&&seed>=0&&seed<4294967296,'Choose a whole seed between 0 and 4294967295.');
+   const selected=by('cats').value==='all'?keys:[by('cats').value],control=by('control').value;
+   report(simulation(seed,selected,control),{sim:true,seed,control,categories:selected});
+   by('result').scrollIntoView()
+ })
+}
+function pct(x){return (100*x).toFixed(1)+'%'}
+function prob(p){return p<.0001?'<0.0001':p.toFixed(4)}
+function signed(v){return(v>0?'+':'')+(v*100).toFixed(1)+' pp'}
+function csvCell(x){
+ let s=String(x??'');if(/^\s*[+=@-]/.test(s))s="'"+s;
+ return '"'+s.replaceAll('"','""')+'"'
+}
+function report(rows,settings){
+ const {sim}=settings, names=sim?['A','B']:['Emma','Nora'],a=results(rows);
+ const title=sim?'Simulation · '+settings.control+' · seed '+settings.seed:'Recorded run · '+esc(settings.id);
+ const out=by('result');
+ out.innerHTML='<section><div class="flex between"><div><small>'+title+'</small><h2>'+a.hits+' hits · '+a.misses+' misses</h2></div><div class="flex"><button id="csv">All trials · CSV</button><button id="json">Full JSON</button></div></div><div class="tiles">'+a.cells.map((c,i)=>'<div class="tile"><small>'+names[Math.floor(i/2)]+' / '+c.mode+'</small><strong>'+c.hits+'%</strong><div>'+c.hits+' of 100 · '+c.misses+' misses</div><div class="bar"><i style="width:'+c.hits+'%"></i></div><p class="help">95% CI '+c.interval95.map(v=>Math.round(v*100)+'%').join('–')+'<br>Adjusted p '+esc(prob(c.pHolm))+'</p></div>').join('')+'</div>'+
+ '<p class="help">Orange marks 20% chance. Each cell has 100 assignments. The exact 95% intervals are unadjusted. '+(sim?'These are scripted checks only.':'Refusals and confirmed silence count as misses.')+'</p>'+
+ '<div class="cols"><div><h3>'+names[0]+' minus '+names[1]+'</h3><p>'+signed(a.personaTest.difference)+' · adjusted p '+esc(prob(a.personaTest.pHolm))+'</p></div><div><h3>Analytical minus first impression</h3><p>'+signed(a.modeTest.difference)+' · adjusted p '+esc(prob(a.modeTest.pHolm))+'</p></div></div>'+
+ '<details><summary>Breakdown by type and test assumptions</summary><div class="scroll"><table><thead><tr><th>Target</th><th>Hits / replies</th><th>'+names[0]+' analytical</th><th>'+names[0]+' first</th><th>'+names[1]+' analytical</th><th>'+names[1]+' first</th></tr></thead><tbody>'+
+ keys.filter(k=>rows.some(r=>r.category===k)).map(k=>{const subset=rows.filter(r=>r.category===k),t=x=>x.filter(r=>r.hit).length+' / '+x.length;
+ return '<tr><td>'+types[k]+'</td><td>'+t(subset)+'</td>'+a.cells.map((c,j)=>'<td>'+t(subset.filter(x=>x.persona===names[Math.floor(j/2)]&&x.mode===c.mode))+'</td>').join('')+'</tr>'}).join('')+'</tbody></table></div><p>Differences use percentage points. The paired persona comparison uses exact McNemar. Mode labels are permuted among pairs inside each category. Holm adjustments cover two comparisons and four separate one-sided cell screens in distinct families. Type rows are descriptive.</p></details></section>'+
+ '<section><div class="flex between"><h2>Trial ledger</h2><span class="tag" id="matches"></span></div><div class="flex"><select aria-label="Filter result" id="outcome">'+opt('','Hits and misses')+opt('Hit')+opt('Miss')+'</select><select id="who" aria-label="Filter persona">'+opt('','Both')+names.map(n=>opt(n)).join('')+'</select><select id="how" aria-label="Filter instruction">'+opt('','Both instructions')+opt('Analyze')+opt('Intuitive')+'</select><select id="which" aria-label="Filter category">'+typeOptions()+'</select><input aria-label="Search code or words" id="query" placeholder="Search code or words"></div>'+
+ '<div class="scroll"><table><thead><tr><th>Code</th><th>Source</th><th>Type</th><th>Answer</th><th>Target</th><th>Outcome</th><th>View</th></tr></thead><tbody id="ledger"></tbody></table></div><div class="flex between"><button id="prev">← Previous</button><span id="range"></span><button id="next">Next →</button></div></section>';
+ const info=sim?{...a,personas:a.personas.map((p,i)=>({...p,persona:names[i]})),cells:a.cells.map((c,i)=>({...c,persona:names[Math.floor(i/2)]}))}:a;
+ if(sim){const t=info.personaTest;info.personaTest={AOnly:t.emmaOnly,BOnly:t.noraOnly,difference:t.difference,p:t.p,pHolm:t.pHolm}}
+ const file=sim?'SIMULATION-'+settings.control+'-'+settings.seed:'Recorded-'+settings.id;
+ act('json',()=>save(file+'.json',{settings,summary:info,rows}));
+ act('csv',()=>{
+  const records=[['origin','control','seed','seq','id','persona','mode','category','status','response','target_label','target_slot','chosen_slot','rank','result','source'],
+   ...rows.map((r,i)=>[sim?'SIMULATION':'recorded',settings.control,settings.seed,i+1,r.id,r.persona,r.mode,r.category,r.status,r.response,describe(r.group.items[r.target]),r.target+1,r.choice==null?'':r.choice+1,r.rank,r.hit?'Hit':'Miss',r.source])];
+  save(file+'.csv',new Blob([records.map(x=>x.map(csvCell).join(',')).join('\r\n')],{type:'text/csv'}))
+ });
+ let page=0;
+ function fill(){
+  const chosen=rows.map((r,i)=>[r,i]).filter(([r])=>(!by('outcome').value||by('outcome').value===(r.hit?'Hit':'Miss'))&&(!by('who').value||r.persona===by('who').value)&&(!by('how').value||r.mode===by('how').value)&&(by('which').value==='all'||r.category===by('which').value)&&[r.id,r.response,describe(r.group.items[r.target])].join(' ').toLowerCase().includes(by('query').value.toLowerCase()));
+  by('matches').textContent=chosen.length+' records';by('prev').disabled=page===0;by('next').disabled=12*(page+1)>=chosen.length;
+  by('range').textContent=chosen.length?(page*12+1)+'–'+Math.min(12*(page+1),chosen.length)+' of '+chosen.length:'No matches';
+  by('ledger').innerHTML=chosen.slice(page*12,page*12+12).map(([r,i])=>'<tr><td>'+esc(r.id)+'</td><td>'+r.persona+' · '+r.mode+'</td><td>'+types[r.category]+'</td><td>'+esc((r.response||r.status).slice(0,90))+'</td><td>'+esc(describe(r.group.items[r.target]))+'</td><td class="'+(r.hit?'good':'bad')+'">'+(r.hit?'Hit':'Miss')+'</td><td><button data-row="'+i+'">View</button></td></tr>').join('')
+ }
+ for(const k of ['outcome','who','how','which','query'])by(k).oninput=()=>{page=0;fill()};
+ act('prev',()=>{page--;fill()});act('next',()=>{page++;fill()});fill();
+ by('ledger').onclick=e=>{
+  if(!e.target.hasAttribute('data-row'))return;
+  const r=rows[Number(e.target.dataset.row)],d=by('inspect');
+  d.innerHTML='<div class="flex between"><small>'+title+'</small><button id="close">Close ×</button></div><h2>'+r.persona+' · '+r.mode+' · '+(r.hit?'Hit':'Miss')+'</h2><p>'+esc(r.response||r.status)+'</p><div class="grid">'+r.group.items.map((it,j)=>'<div>'+card(it,j,r.id)+'<b>'+esc(describe(it))+'</b><p class="help">'+(j===r.target?'Target ':'')+(r.choice===j?'· Pick ':'')+(r.ranking?.length?'· Rank '+(1+r.ranking.indexOf(j)):'')+'</p></div>').join('')+'</div><p>Target rank '+(r.rank||'unranked')+' · '+esc(r.id)+' · '+types[r.category]+'</p>';
+  d.showModal();act('close',()=>d.close())
+ }
+}
+const upload=(id,label,multiple=false)=>'<label>'+label+'<input type="file" accept=".json,application/json" id="'+id+'" '+(multiple?'multiple':'')+'></label>';
+async function file(f){check(f&&f.size<12000000,'Select a valid local study file under 12 MB.');return JSON.parse(await f.text())}
+async function loadFiles(el){
+ const out={};
+ for(const f of by(el).files){const obj=await file(f);check(typeof obj.type==='string'&&obj.type.startsWith('BV1-')&&!Object.hasOwn(out,obj.type.slice(4)),'Use one file of each required kind.');out[obj.type.slice(4)]=obj}
+ return out
+}
+function download(id,data){save(data.type+'-'+id.slice(0,8)+'.json',data)}
+function vault(){
+ main.innerHTML=lead('Separate custody','Use an independent custodian’s offline device. Anyone holding the key and vault can access targets. Keep both away from the operator and judge.')+
+ '<div class="cols"><section><small>01 / Before recording</small><h2>Seal the targets</h2><p>Prepare 200 sets of five visual targets. Select one per set in advance. Both personas get the same code and instruction for each pair.</p><label>Design<select id="design">'+typeOptions()+'</select></label><button class="primary" id="make">Create a new study</button><div id="created"></div></section>'+
+ '<section><small>02 / After recording</small><h2>Prepare blind judging</h2><p>Verify the original receipt and the independent timestamp for the locked responses. Select the four files together. Only the resulting ballot goes to the judge.</p>'+upload('package','Vault, key, receipt and replies',true)+'<button id="prepare">Save masked ballot</button><div id="ready"></div></section></div>'+
+ '<section style="margin-top:1rem"><small>03 / After judging</small><h2>Open results</h2><p>Confirm the judge’s final timestamp independently. Add the ranked file to the previous four files. A successful check reveals the full ledger on this device.</p>'+upload('everything','Vault, key, receipt, replies and ranked file',true)+'<button id="unseal" class="primary">Verify and reveal</button></section><div id="result"></div>';
+ act('make',async()=>{
+  const c=by('design').value;
+  by('make').disabled=true;
+  const a=await launch(c==='all'?keys:[c]);
+  by('design').disabled=true;const list=['roster','receipt','vault','key'],saved=new Set();
+  by('created').innerHTML='<p class="help">Save all four files before leaving. Transfer only Operator. Keep the key separately on encrypted offline storage. Timestamp the receipt with an independent witness.</p><div class="picks" style="margin:1rem 0">'+list.map((k,i)=>'<button id="save'+k+'">'+['Operator','Receipt','Vault','Key'][i]+'</button>').join('')+'</div><small>Study '+a.receipt.id+'</small><p class="help">Design commitment</p><code>'+a.receipt.designHash+'</code>';
+  changed=true;
+  list.forEach(k=>act('save'+k,e=>{download(a.receipt.id,a[k]);saved.add(k);e.target.classList.add('soft');changed=saved.size<4}))
+ });
+ function verify(f){check(f.sealed&&f.key&&f.receipt&&f.replies,'Select the sealed, key, receipt and replies JSON files together.')}
+ act('prepare',async()=>{
+  const f=await loadFiles('package');verify(f);
+  const ballot=await makeBallot(f.sealed,f.key,f.receipt,f.replies);
+  download(ballot.id,ballot);by('ready').textContent='Ballot created. Verify masking before transfer. No answer key is included.'
+ });
+ act('unseal',async()=>{
+  const f=await loadFiles('everything');verify(f);check(f.ranked,'Add the final ranked file.');
+  const rows=await reveal(f.sealed,f.key,f.receipt,f.replies,f.ranked);
+  report(rows,{sim:false,id:f.receipt.id,designHash:f.receipt.designHash,replyLock:f.replies.lock,judgeLock:f.ranked.judgeLock});by('result').scrollIntoView()
+ })
+}
+function record(){
+ main.innerHTML=lead('Record first replies','Open the operator file or a saved checkpoint on a dedicated device. This form cannot make calls, activate a camera, or access hidden images.')+
+ '<section>'+upload('operator','Operator or progress file')+'<p id="loaded"></p></section><div id="recording"></div>';
+ by('operator').onchange=guard(async()=>{
+  const f=await file(by('operator').files[0]),resume=f.type==='BV1-progress',roster=resume?f.roster:f;
+  await validPlan(roster);check(!changed||confirm('Discard unsaved changes?'));
+  const rows=resume?f.rows:roster.plan.map(p=>({seq:p.seq,status:'unrun',response:'',source:''}));
+  const kinds={unrun:'Unrun',response:'First description',refusal:'Refusal or no guess',silence:'Verified silence',blocked:'Could not deliver',missing:'Missing evidence'};
+  check(rows.length===400&&rows.every((r,i)=>r.seq===i+1&&Object.hasOwn(kinds,r.status)&&typeof r.response==='string'&&typeof r.source==='string'));
+  const good=r=>['response','refusal','silence'].includes(r.status);
+  let index=Math.max(0,rows.findIndex(r=>!good(r)));changed=false;
+  by('loaded').textContent='Study '+roster.id;
+  by('recording').innerHTML='<div class="two"><section><small id="progress"></small><progress max="400" id="bar"></progress><label>Trial number<input id="seq" type="number" min="1" max="400"></label><div class="flex between"><button id="back">← Previous</button><button id="advance">Next →</button></div><button id="resume">First gap</button><hr><button class="fill" id="checkpoint">Save progress</button><button id="freeze" class="primary fill">Lock all replies</button><p id="frozen" class="help">Save progress before closing. All 400 deliveries and references are required to lock.</p></section>'+
+  '<section><small id="trial"></small><p class="prompt" id="words"></p><label>Delivery state<select id="state">'+Object.entries(kinds).map(([k,v])=>opt(k,v)).join('')+'</select></label><label>Evidence reference<input id="ref" placeholder="Unique local record and turn"></label><label>Verbatim first reply<textarea id="text" rows="4" placeholder="Keep uncertainty, errors and contradictions."></textarea></label><p class="help">For refusal, preserve the exact wording. Silence requires confirmed delivery and a working channel for the full window. Keep technical failures unscored.</p></section></div>';
+  function progress(){
+   const n=rows.filter(good).length;by('bar').value=n;by('progress').textContent=n+' / 400 delivered'+(changed?' · unsaved':'');
+   by('text').disabled=!['refusal','response'].includes(by('state').value);
+   by('freeze').disabled=n!==400;
+  }
+  function show(i){
+   index=i;const p=roster.plan[i],x=rows[i];
+   by('seq').value=i+1;by('trial').textContent=p.persona+' · '+p.mode+' · '+p.id;
+   by('words').textContent=p.prompt;by('state').value=x.status;by('ref').value=x.source;by('text').value=x.response;
+   by('back').disabled=i===0;by('advance').disabled=i===399;progress()
+  }
+  function sync(){
+   const x=rows[index];x.status=by('state').value;x.source=by('ref').value;x.response=by('text').value;
+   if(!['refusal','response'].includes(x.status))by('text').value=x.response='';
+   changed=true;progress()
+  }
+  for(const id of ['ref','state','text'])by(id).oninput=sync;
+  by('seq').onchange=()=>show(Math.max(0,Math.min(399,Math.round(Number(by('seq').value)||1)-1)));
+  act('back',()=>show(index-1));act('advance',()=>show(index+1));act('resume',()=>show(Math.max(0,rows.findIndex(x=>!good(x)))));
+  act('checkpoint',()=>{download(roster.id,{type:'BV1-progress',id:roster.id,roster,rows});changed=false;progress()});
+  act('freeze',async()=>{
+   const data=await freezeRun(roster,rows);download(roster.id,data);changed=false;progress();
+   by('frozen').textContent='Timestamp this reply digest before judging. '+data.lock;
+   for(const id of ['ref','state','text','freeze','advance','back','seq','resume','checkpoint','operator'])by(id).disabled=true
+  });show(index)
+ })
+}
+function judge(){
+ main.innerHTML=lead('Rank the candidates','Read the description first. Select the five images from closest to least similar. Give contradictions the same attention as apparent matches.')+
+ '<section>'+upload('ballot','Masked ballot or judge checkpoint')+'</section><div id="judging"></div>';
+ by('ballot').onchange=guard(async()=>{
+  const f=await file(by('ballot').files[0]),resume=f.type==='BV1-judging',ballot=resume?f.ballot:f;
+  const {ballotHash,...base}=ballot;
+  check(base.type==='BV1-ballot'&&ballotHash===await hash(base)&&!changed,'Verify the file or save current progress.');
+  const {tasks,auto}=ballot;check(tasks.length+Object.keys(auto).length===400);
+  const ranks=resume?f.ranks:{...auto};
+  let i=Math.max(0,tasks.findIndex(t=>!ranks[t.alias])),order=[];
+  by('judging').innerHTML='<section><div class="flex between"><small id="count"></small>'+motionButton()+'</div><progress max="400" id="bar"></progress><p class="prompt" id="reply"></p><div class="grid" id="images"></div><div class="flex"><button id="undo">Undo</button><button id="clear">Reset rank</button><button id="last" class="right">← Previous</button><button class="primary" id="forward">Confirm & next →</button></div><p id="done"></p><hr><div class="flex between"><button id="checkpoint">Save judging progress</button><button class="primary" id="submit">Lock final rankings</button></div></section>';
+  function draw(){
+   const task=tasks[i],n=Object.keys(ranks).length;by('count').textContent='Response '+(tasks.length?i+1:0)+' of '+tasks.length+' · '+n+' / 400 finalized';
+   by('bar').value=n;by('reply').textContent=task?task.text:'All cases are automatic misses.';
+   by('images').innerHTML=task?task.images.map((x,j)=>'<button class="'+(order.includes(j+1)?'chosen':'')+'" data-j="'+j+'">'+card(x,j)+'<b>'+(order.includes(j+1)?'Rank '+(order.indexOf(j+1)+1):'Image '+(j+1))+'</b></button>').join(''):'';
+   by('forward').disabled=order.length!==5;by('last').disabled=i===0;by('undo').disabled=by('clear').disabled=order.length===0;by('submit').disabled=n!==400;
+   by('move').hidden=!task?.images.some(t=>t.category==='motion');
+   by('done').textContent=n===400?'All rankings complete. Save the final lock.':'Select all five and confirm. Save your progress before leaving.'
+  }
+  function show(n){i=n;order=[...(ranks[tasks[i]?.alias]||'')].map(Number);draw()}
+  function edit(){delete ranks[tasks[i].alias];changed=true;draw()}
+  by('images').onclick=e=>{const button=e.target.closest('button');if(button){const n=Number(button.dataset.j)+1;if(!order.includes(n)){order.push(n);edit()}}};
+  act('undo',()=>{order.pop();edit()});act('clear',()=>{order=[];edit()});act('move',e=>toggleMotion(e.target));
+  act('last',()=>show(i-1));act('forward',()=>{
+   ranks[tasks[i].alias]=order.join('');changed=true;
+   const j=tasks.findIndex(x=>!ranks[x.alias]);show(j<0?i:j)
+  });
+  act('checkpoint',()=>{download(ballot.id,{type:'BV1-judging',id:ballot.id,ballot,ranks});changed=false;by('done').textContent='Confirmed rankings saved. Any unconfirmed order must be entered again.'});
+  act('submit',async()=>{
+   const result=await submitBallot(ballot,ranks);download(ballot.id,result);changed=false;
+   by('judging').innerHTML='<section><h2>Rankings locked</h2><p>Timestamp the judge digest and send the ranked file to the custodian.</p><code>'+result.judgeLock+'</code></section>';
+   by('ballot').disabled=true
+  });show(i)
+ })
+}
+function guide(){
+ main.innerHTML=lead('Run a blind study','This program creates and scores a study without connecting to any provider. Durable checkpoints require downloaded files.')+
+ '<section><h2>Separate the roles</h2><p><b>1. Custodian.</b> Use a separate offline computer. Choose the study design once, download all four files, and timestamp the receipt and protocol independently. Keep the secret key offline and apart from the encrypted vault. To open the app directly in the correct role, rename a copy to Operator.html or Judge.html before transferring it. A tab on the same computer cannot enforce blinding.</p>'+
+ '<p><b>2. Operator.</b> Open only the operator file in Record on another device. Never load any vault, key or ballot. Read each prompt once, with camera, screen-sharing, prior context and memory disabled. Use only authorized free sessions. No feedback or retries after delivery. Log source references and exact replies. Save progress between calls.</p>'+
+ '<p><b>3. Custodian.</b> Verify delivery records and the timestamped reply lock before generating a ballot. Inspect for identifying language. The ballot contains masked responses and unlabeled candidates. Provide only this file to a preselected independent judge.</p>'+
+ '<p><b>4. Judge.</b> Rank by visible fit, highest first. Consider omissions, contradictions and specificity. Play every moving candidate for at least two loops. Break exact ties by smaller displayed position. Confirm each ranking, save progress and timestamp the final digest.</p>'+
+ '<p><b>5. Custodian.</b> Verify all locks. Use Open results and export every row. The key holder can decrypt early. Without independent custody and witnessed timestamps this is a practice run.</p></section>'+
+ '<section><h2>What counts as a hit?</h2><p>Only a first-place rank for the preselected image. A refusal, a response with no guess, or confirmed silence after 30 seconds counts as a miss. Include guesses even if hedged. Uncertain delivery or lost evidence blocks scoring. Do not invent replacements.</p>'+
+ '<p>Both personas receive the same 200 codes. The mixed design has 20 per type, 10 per instruction. A single-type study has 100 per instruction. Order of personas is balanced across the study. Random grid codes do not encode a real place. The analytical and first-impression prompts change wording. Hidden reasoning settings are unknown.</p>'+
+ '<p>For a study, each target is a fixed rendering recipe selected before the call. Local code generates image pixels on demand. The encrypted vault retains the original ordering, variants, seeds and selected slots. Preserve this exact HTML file. Consecutive studies use fresh draws, though familiar subjects or words can recur.</p>'+
+ '<p>Results apply to this design and judge. A high match rate requires an ordinary information-leak audit and independent replication before any stronger interpretation. Never treat these scores as an assessment of a person.</p></section>'
+}
+const pages={lab,vault,record,judge,guide};
+function nav(name){
+ if(changed&&!confirm('Some work has not been saved. Leave this tab?'))return;
+ changed=false;message('');by('inspect').innerHTML='';
+ document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('on',name===b.dataset.nav);b.setAttribute('aria-pressed',String(name===b.dataset.nav))});
+ pages[name]();scrollTo(0,0)
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>nav(b.dataset.nav));
+window.onbeforeunload=e=>{if(changed){e.preventDefault();e.returnValue=''}};
+nav(/\/Operator\.html$/i.test(location.pathname)?'record':/\/Judge\.html$/i.test(location.pathname)?'judge':location.hash==='#record'?'record':location.hash==='#judge'?'judge':location.hash==='#custody'?'vault':'lab');
+
+</script></body></html>
