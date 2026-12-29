@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Blind photo review</title>
+<style>
+:root{color-scheme:light;--ink:#133036;--dark:#084b47;--accent:#08675c;--line:#cbd7d3;--muted:#52696a;--paper:#fbfaf6;--tint:#e5f2ed;--rust:#963f26;font:16px/1.46 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body,h1,h2,p,ol{margin:0}
+[hidden]{display:none!important}
+button,input{font:inherit}
+button{background:white;color:var(--ink);padding:.6rem 1rem;min-height:44px;border:1px solid var(--line);border-radius:8px;font-weight:600;cursor:pointer;touch-action:manipulation;line-height:1.25}
+button:hover:enabled{background:var(--tint);border-color:var(--accent)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,summary:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+button.main{background:var(--accent);border-color:var(--accent);color:white}
+button.main:enabled:hover{background:var(--dark)}
+button.minor{background:transparent;color:var(--accent);border-color:transparent}
+.wrap{width:min(1220px,94vw);margin:auto;padding:0 6px}
+.flex{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.between{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:16px 0;background:#fff}
+.brand{font:600 1.18rem Georgia,serif;display:flex;gap:10px;align-items:center}
+.brand svg{width:30px;height:30px;color:var(--accent)}
+.controls button{font-size:.875rem}
+main{padding-bottom:48px}
+.eyebrow{font:600 .76rem/1.5 ui-monospace,monospace;letter-spacing:.075em;text-transform:uppercase;color:var(--accent)}
+.small{font-size:.9rem;color:var(--muted)}
+.progress{padding:20px 0 6px}
+progress{display:block;width:100%;height:7px;border:0;border-radius:8px;overflow:hidden;margin-top:9px;background:#dce6e1;color:var(--accent);accent-color:var(--accent)}
+progress::-webkit-progress-bar{background:#dce6e1}
+progress::-webkit-progress-value{background:var(--accent)}
+progress::-moz-progress-bar{background:var(--accent)}
+h1,h2{font-family:Georgia,serif;font-size:clamp(1.55rem,2.45vw,2rem);letter-spacing:-.02em;font-weight:500;line-height:1.24}
+#text{white-space:pre-wrap;overflow-wrap:anywhere;font:1.28rem/1.45 Georgia,serif;max-height:12rem;overflow:auto;background:#fff;border-left:4px solid var(--accent);padding:15px 19px;margin:12px 0 18px}
+.intro{padding-top:.9rem}
+.hint{padding-top:6px;font-size:.95rem;color:var(--muted)}
+#grid{display:grid;gap:12px;grid-template-columns:repeat(5,minmax(0,1fr));margin:17px 0 10px}
+.option{border-radius:12px;position:relative;min-width:0;overflow:visible}
+.pick{width:100%;overflow:hidden;display:block;padding:0;background:#fff;border-radius:12px;font-weight:600;text-align:left;border:1px solid #b6c9c4}
+.pick.selected{box-shadow:inset 0 0 0 2px var(--accent);border-color:var(--accent);background:var(--tint)}
+.pick img{height:100%;width:100%;display:block;object-fit:contain}
+.frame{display:block;aspect-ratio:1.07;background:#eff1ef;margin:5px;border-radius:7px;overflow:hidden}
+.strip{display:flex;align-items:center;justify-content:space-between;padding:6px 10px 11px;gap:4px;font-size:.9rem}
+.number{font:700 .95rem ui-monospace,monospace;border:1px solid var(--line);background:white;display:grid;place-items:center;border-radius:5px;min-width:28px;height:28px}
+.rank{font-weight:600;font-size:.85rem;color:var(--muted)}
+.selected .rank{color:var(--dark);font-weight:750}
+.selected .number{color:white;background:var(--accent);border-color:var(--accent)}
+.zoom{position:absolute;width:44px;height:44px;padding:7px;border:1px solid #cad4d0;box-shadow:0 1px 5px #0001;top:9px;right:9px;border-radius:50%;background:#fffe;display:grid;place-items:center}
+.zoom svg{width:21px;height:21px;pointer-events:none}
+.sort{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap;padding:8px 0}
+#picks{display:flex;padding:0;gap:6px;list-style:none}
+#picks li{border:1px dashed #9bafab;border-radius:7px;color:var(--muted);width:36px;height:36px;display:grid;place-items:center;font:600 .98rem ui-monospace,monospace}
+#picks .set{background:var(--dark);color:#fff;border-color:var(--dark)}
+.sort .small{font-size:.83rem}
+.navigation{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);padding:15px 0}
+#message{margin:10px 0;font-weight:600;color:var(--dark);overflow-wrap:anywhere}
+#message:empty{margin:0}
+#message.error,#fatal{color:#8a2c1d}
+#finish{padding:20px;background:var(--tint);margin:12px 0;border-radius:10px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#finish h2{font-size:1.45rem}
+#finish p{padding-top:4px}
+details{border-top:1px solid var(--line);padding:15px 0;margin-top:10px}
+summary{cursor:pointer;color:var(--dark);font-weight:650}
+details p{max-width:840px;margin:.5rem 0}
+kbd{border-radius:4px;font:600 .85rem ui-monospace,monospace;background:white;border:1px solid var(--line);padding:1px 5px}
+dialog{max-width:min(94vw,780px);max-height:94dvh;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:18px;padding:18px}
+dialog::backdrop{background:#081a1ecc}
+#large{display:block;max-width:100%;width:680px;height:min(65vh,580px);object-fit:contain;background:#edf0ed;margin:14px 0;border-radius:8px}
+#confirm{max-width:min(440px,94vw)}
+#confirm p{margin:14px 0}
+@media(max-width:900px){
+ #grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .frame{aspect-ratio:1.42}
+ header{padding:11px 0}
+ .sort{gap:5px}
+ .progress{padding-top:13px}
+}
+@media(max-width:620px){
+ .wrap{width:100%;padding:0 14px}
+ header .wrap{gap:10px}
+ .controls{width:100%;display:grid;grid-template-columns:1fr 1fr}
+ .controls button{padding:6px 4px}
+ .brand{font-size:1.11rem}
+ .brand svg{height:23px;width:23px}
+ #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 8px;margin-top:13px}
+ .strip{padding:3px 8px 8px}
+ .rank{font-size:.79rem}
+ .zoom{top:5px;right:5px;background:radial-gradient(circle at center,white 0 48%,transparent 51%);box-shadow:none;border:0}
+ .zoom svg{width:17px;height:17px}
+ .hint{font-size:.87rem}
+ #text{font-size:1.13rem;padding:11px 13px;margin:10px 0}
+ .sort{padding:0 0 10px}
+ #picks{gap:4px}
+ #picks li{width:29px;height:31px}
+ .sort button,.navigation button{padding:.55rem .65rem;font-size:.88rem}
+ .navigation,.sort .flex{gap:5px}
+ .navigation{display:grid;grid-template-columns:repeat(2,1fr)}
+ .navigation .main{grid-column:1/-1}
+ .sort .flex:last-child{align-items:center}
+ .progress .small{font-size:.8rem}
+ .eyebrow{font-size:.72rem}
+ #finish button{width:100%}
+ #reset,#undo{margin-top:3px}
+}
+@media(max-width:365px){
+ .sort .small{font-size:.73rem}
+ .sort .flex{gap:3px}
+ #picks li{width:26px}
+ .controls button{font-size:.8rem}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap flex between">
+<div class="brand"><svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85"><rect x="2" y="2" width="24" height="24" rx="5"/><path d="M3 21l7-8 4 5 4-4 7 7"/><circle cx="18" cy="9" r="3"/></svg>Blind photo review</div>
+<div class="flex controls" id="controls" hidden><button id="load">Open checkpoint</button><button id="save">Save checkpoint</button><input type="file" id="file" accept="application/json,.json" hidden></div>
+</div></header>
+<main><div class="wrap">
+<noscript>This offline review requires JavaScript.</noscript>
+<div id="fatal" role="alert">This is a blank template. Open the review page prepared for your session.</div>
+<section id="review" hidden>
+<div class="progress">
+<div class="flex between"><span class="eyebrow" id="case"></span><span class="small" id="count"></span></div>
+<progress id="progress" value="0" max="400" aria-label="Reviews completed"></progress>
+</div>
+<div id="panel">
+<div class="intro"><span class="eyebrow">Description</span>
+<p id="text" tabindex="-1"></p>
+<h1>Rank the five photos</h1>
+<p class="hint" id="instructions">Choose the closest match first, then work toward the weakest. Select a ranked photo again to remove it.</p></div>
+<div id="grid" role="group" aria-label="Candidate photos" aria-describedby="instructions"></div>
+<div class="sort">
+<div class="flex"><span class="small">Closest</span><ol id="picks" aria-label="Photo numbers from closest to weakest"></ol><span class="small">Weakest</span></div>
+<div class="flex"><button class="minor" id="undo">Undo last</button><button id="reset">Clear ranking</button></div>
+</div>
+<div class="navigation"><button id="prev">Previous</button><button id="skip">Next unfinished</button><button class="main" id="next">Next review →</button></div>
+</div>
+<div id="finish" hidden>
+<div><h2>Review complete</h2><p class="small">Check your rankings before submitting. Send the saved judging.json file to the custodian.</p></div>
+<button class="main" id="final">Download judging.json</button>
+</div>
+<p id="message" role="status" aria-live="polite"></p>
+<p class="small" id="note">Runs offline. Save a checkpoint before closing this tab. The checkpoint includes partial rankings.</p>
+<details><summary>Review rules and keyboard controls</summary>
+<p>Use only the written description and what you can see in each photo. Apply the same criteria to every case. Give greater weight to specific matching shapes, objects, materials and spatial relationships than broad associations. Consider contradictions too. When two photos seem equally plausible, use the smaller photo number first.</p>
+<p>Press <kbd>1</kbd> through <kbd>5</kbd> to select or remove a photo. Press <kbd>Backspace</kbd> to undo the most recent selection. Use <kbd>←</kbd> and <kbd>→</kbd> to move between cases. The right arrow requires five choices. Use the magnifier to inspect a photo. Press <kbd>Esc</kbd> to close it.</p>
+<p>Use Next unfinished to set aside a difficult case. Opening a checkpoint replaces the current session with the selected file. Reload the same review page to resume from a saved checkpoint.</p>
+</details>
+</section>
+</div></main>
+<dialog id="viewer" aria-labelledby="zoomtitle">
+<div class="flex between"><h2 id="zoomtitle"></h2><button id="close">Close</button></div>
+<img id="large" alt="">
+<div class="flex between"><button id="zoomPrev">← Previous</button><button id="zoomNext">Next →</button></div>
+</dialog>
+<dialog id="confirm" aria-labelledby="replaceheading"><h2 id="replaceheading">Open checkpoint?</h2><p>Your current unsaved changes will be replaced.</p>
+<div class="flex between"><button id="cancel">Cancel</button><button id="replace" class="main">Open checkpoint</button></div></dialog>
+<script>
+'use strict';
+const packet = __PACKET__;
+const $ = id => document.getElementById(id);
+const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
+function ensure(ok){if(!ok)throw new Error('Invalid packet or ranking file');}
+const full = s => typeof s === 'string' && s.length === 5 && [...s].sort().join('') === '12345';
+const validID = s => typeof s==='string' && /^[A-Za-z0-9_-]{1,80}$/.test(s) && !['__proto__','constructor','prototype'].includes(s);
+function validate(){
+  ensure(isMap(packet) && typeof packet.responses_sha256==='string' && /^[a-f0-9]{64}$/.test(packet.responses_sha256));
+  ensure(Array.isArray(packet.tasks) && isMap(packet.automatic));
+  let known=new Set();
+  for(const [a,r] of Object.entries(packet.automatic)){
+    ensure(validID(a) && r==='12345');known.add(a);
+  }
+  for(const t of packet.tasks){
+    ensure(isMap(t) && validID(t.alias) && !known.has(t.alias) && typeof t.text==='string' && !!t.text.trim());
+    ensure(Array.isArray(t.images) && t.images.length===5 && t.images.every(src=>typeof src==='string' && /^data:image\/jpeg;base64,[A-Za-z0-9+/]+={0,2}$/.test(src)));
+    known.add(t.alias);
+  }
+  ensure(known.size===400);
+}
+function start(){
+  validate();
+  const tasks=packet.tasks, total=tasks.length, aliases=new Set(tasks.map(t=>t.alias));
+  let current=0, selections=Object.create(null), dirty=false, failed=false, zoomIndex=0, pending=null;
+  const cards=[];
+  const getRank=()=>selections[tasks[current].alias]||'';
+  const complete=()=>tasks.reduce((n,t)=>n+Number(full(selections[t.alias])),0);
+  const show=(s,error=false)=>{$('message').textContent=s;$('message').classList.toggle('error',error);};
+  function update(){
+    const done=complete(), ready=done===total && !failed, s=total?getRank():'';
+    $('case').textContent=total?'Review '+(current+1)+' of '+total:'No manual reviews';
+    $('count').textContent=done+' complete · '+(total-done)+' remaining';
+    $('progress').max=total||1;$('progress').value=total?done:1;
+    $('finish').hidden=!ready;$('final').disabled=!ready;
+    if(!total)return;
+    $('next').disabled=!full(s)||failed||ready&&current===total-1;
+    $('next').textContent=current<total-1?'Next review →':ready?'Last review':'Go to unfinished →';
+    $('skip').disabled=failed||!tasks.some((t,i)=>i!==current && !full(selections[t.alias]));
+    $('prev').disabled=!current;
+    $('undo').disabled=$('reset').disabled=!s||failed;
+    $('picks').replaceChildren();
+    for(let i=0;i<5;i++){
+      const li=document.createElement('li');li.textContent=s[i]||'·';
+      if(s[i])li.className='set';
+      li.setAttribute('aria-label','Rank '+(i+1)+(s[i]?', photo '+s[i]:', empty'));
+      $('picks').append(li);
+      const rank=s.indexOf(String(i+1))+1,card=cards[i];
+      card.pick.setAttribute('aria-pressed',String(!!rank));
+      card.pick.setAttribute('aria-label','Photo '+(i+1)+(rank?', rank '+rank+', remove':', choose as rank '+(s.length+1)));
+      card.pick.classList.toggle('selected',!!rank);
+      card.rank.textContent=rank?'Rank '+rank:'Select';
+    }
+  }
+  function render(focus){
+    if(total){
+      const t=tasks[current];
+      $('text').textContent=t.text;$('text').scrollTop=0;
+      t.images.forEach((src,i)=>cards[i].img.src=src);
+      if(focus){$('text').focus({preventScroll:true});window.scrollTo(0,0);}
+    }
+    if(!failed)show('');
+    update();
+  }
+  function change(s){
+    if(!total||failed)return;
+    const a=tasks[current].alias;
+    if(s) selections[a]=s;else delete selections[a];
+    dirty=true;update();
+    show(complete()===total?'All rankings are complete. You can download the final file.':s.length===5?'Ranking complete. Continue to the next review.':s.length?s.length+' of 5 photos ranked.':'Ranking cleared.');
+  }
+  function choose(i){
+    if(!total||failed)return;
+    const s=getRank(),n=String(i+1);change(s.includes(n)?s.replace(n,''):s+n);
+  }
+  function inspect(i){
+    zoomIndex=(i+5)%5;
+    $('large').src=tasks[current].images[zoomIndex];
+    $('large').alt='Photo '+(zoomIndex+1)+' enlarged';
+    $('zoomtitle').textContent='Photo '+(zoomIndex+1);
+    if(!$('viewer').open)$('viewer').showModal();
+  }
+  function move(n){if(n<0||n>=total||n===current||failed)return;current=n;render(true);}
+  function unfinished(){
+    for(let n=1;n<total;n++){
+      const j=(current+n)%total;
+      if(!full(selections[tasks[j].alias]))return move(j);
+    }
+  }
+  function forward(){
+    if(!total||!full(getRank()))return;
+    if(current+1<total)move(current+1);else unfinished();
+  }
+  for(let i=0;i<5;i++){
+    const item=document.createElement('div');item.className='option';
+    item.innerHTML='<button class="pick"><span class="frame"><img alt=""></span><span class="strip"><span class="number"></span><span class="rank"></span></span></button><button class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 6v8M6 10h8"/></svg></button>';
+    const pick=item.querySelector('.pick'),zoom=item.querySelector('.zoom'),img=item.querySelector('img');
+    item.querySelector('.number').textContent=i+1;
+    zoom.setAttribute('aria-label','Enlarge photo '+(i+1));
+    zoom.onclick=()=>inspect(i);pick.onclick=()=>choose(i);
+    img.onerror=()=>{failed=true;update();show('A photo could not load. Save your checkpoint and request an intact copy of this review page.',true);};
+    cards.push({pick,img,rank:item.querySelector('.rank')});$('grid').append(item);
+  }
+  $('prev').onclick=()=>move(current-1);
+  $('next').onclick=forward;$('skip').onclick=unfinished;
+  $('undo').onclick=()=>{if(total&&getRank())change(getRank().slice(0,-1));};
+  $('reset').onclick=()=>change('');
+  $('close').onclick=()=>$('viewer').close();
+  $('zoomPrev').onclick=()=>inspect(zoomIndex-1);$('zoomNext').onclick=()=>inspect(zoomIndex+1);
+  document.addEventListener('keydown',e=>{
+    if(e.ctrlKey||e.altKey||e.metaKey||e.shiftKey||e.isComposing||e.repeat||!total||$('confirm').open)return;
+    if($('viewer').open){
+      if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();inspect(zoomIndex+(e.key==='ArrowLeft'?-1:1));}
+      return;
+    }
+    if(/^[1-5]$/.test(e.key)){e.preventDefault();choose(Number(e.key)-1);}
+    if(e.key==='Backspace'){e.preventDefault();$('undo').click();}
+    if(e.key==='ArrowLeft'){e.preventDefault();$('prev').click();}
+    if(e.key==='ArrowRight'){e.preventDefault();$('next').click();}
+  });
+  function download(name,data){
+    const url=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));
+    const link=document.createElement('a');link.href=url;link.download=name;document.body.append(link);link.click();link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),30000);dirty=false;
+  }
+  $('save').onclick=()=>{
+    download('review-checkpoint.json',{format:'blind-review-v1',responses_sha256:packet.responses_sha256,cursor:current,choices:selections});
+    show('Checkpoint prepared. Confirm the file is saved before closing.');
+  };
+  $('final').onclick=()=>{
+    if(complete()!==total||failed)return;
+    const ranks={...packet.automatic,...selections};
+    ensure(Object.keys(ranks).length===400 && Object.values(ranks).every(full));
+    download('judging.json',{responses_sha256:packet.responses_sha256,ranks});
+    show('Final file prepared. Confirm judging.json is saved before closing.');
+  };
+  $('load').onclick=()=>$('file').click();
+  function restore(){
+    if(!pending)return;
+    current=pending.cursor;selections=Object.assign(Object.create(null),pending.choices);
+    pending=null;dirty=false;render(true);
+    if(!failed)show('Checkpoint opened. '+complete()+' reviews complete.');
+  }
+  $('replace').onclick=()=>{$('confirm').close();restore();};
+  $('cancel').onclick=()=>{pending=null;$('confirm').close();};
+  $('confirm').oncancel=()=>{pending=null;};
+  $('file').onchange=async event=>{
+    const input=event.target,file=input.files[0];if(!file)return;input.value='';
+    try{
+      ensure(file.size<500000);
+      const saved=JSON.parse(await file.text());
+      ensure(isMap(saved) && saved.format==='blind-review-v1' && saved.responses_sha256===packet.responses_sha256);
+      ensure(Number.isInteger(saved.cursor)&&saved.cursor>=0&&saved.cursor<Math.max(total,1)&&isMap(saved.choices));
+      for(const [a,s] of Object.entries(saved.choices)){
+        ensure(aliases.has(a)&&typeof s==='string'&&/^[1-5]{1,5}$/.test(s)&&new Set(s).size===s.length);
+      }
+      pending=saved;
+      if(dirty)$('confirm').showModal();else restore();
+    }catch(err){pending=null;show('Cannot open this checkpoint. Use an unmodified checkpoint saved from this review.',true);}
+  };
+  window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+  $('panel').hidden=!total;$('controls').hidden=!total;
+  $('fatal').hidden=true;$('review').hidden=false;
+  if(!total)$('note').textContent='This review contains no manual rankings. Download the final file for the custodian.';
+  render(false);
+}
+try{start();}catch(err){
+  $('fatal').hidden=false;$('fatal').textContent='This review packet is incomplete or damaged. Request a fresh offline copy.';
+}
+</script>
+</body>
+</html>

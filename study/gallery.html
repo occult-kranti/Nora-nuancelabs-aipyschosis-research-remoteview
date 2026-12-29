@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Private results · Blind image study</title><style>
+:root{font:16px/1.5 system-ui;color:#133631;background:#f4f6ef}body{margin:2rem auto;padding:0 1rem;max-width:1080px}
+h1{font:normal clamp(2.2rem,5vw,4rem) Georgia;margin:0}h2{font-size:1.05rem}small{font:bold .78rem monospace;letter-spacing:.1em}
+select,input{font:inherit;padding:.45rem;border:1px solid #93a69e;background:white;color:inherit;border-radius:.35rem;margin:.25rem 0}
+#summary{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin:1.4rem 0}
+#summary div{background:#123b38;color:white;padding:1rem;border-radius:.4rem}strong{display:block;font-size:1.6rem}
+article{background:white;border:1px solid #bbcfc5;border-radius:.6rem;padding:.75rem 1rem;margin:.8rem 0}
+figure{margin:0}figcaption{font-size:.84rem}img{width:100%;border-radius:6px;max-width:232px;object-fit:contain}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem}p{overflow-wrap:anywhere;white-space:pre-wrap}
+.target{color:#006447;font-weight:700}.target img{outline:3px solid #007450}.miss{color:#953311}
+@media(max-width:650px){.grid{grid-template-columns:repeat(2,1fr)}}
+</style><small>OFFLINE STUDY   /   RESTRICTED RECORD</small><h1>All hits and misses</h1>
+<p>The figures use every delivered trial. The five pictures appear in the judge’s ranking order. A refusal or verified silence receives an automatic miss and has no ranking.</p>
+<div id="summary"></div><label>Persona <select id="persona"><option value="">Both</option><option>Emma</option><option>Nora</option></select></label>
+<label>Mode <select id="mode"><option value="">All</option><option>Analyze</option><option>Intuitive</option></select></label>
+<label>Result <select id="outcome"><option value="">All</option><option>Hit</option><option>Miss</option></select></label>
+<label>Filter <input type="search" id="query" placeholder="Code, status or wording"></label>
+<p aria-live="polite" id="counter"></p><main></main>
+<script>
+const data=__DATA__;
+const $=s=>document.querySelector(s);
+function add(parent,tag,text,cls=''){
+ const el=document.createElement(tag);el.textContent=text;el.className=cls;parent.append(el);return el
+}
+for(const c of data.analysis.cells){
+ const box=add($('#summary'),'div',c.persona+' · '+c.mode);
+ add(box,'strong',c.hits+' / '+c.n+' hits');add(box,'span',c.misses+' misses · '+c.rate.toLocaleString('en',{style:'percent'}));
+}
+function show(){
+ const main=$('main');main.textContent='';
+ const matches=data.rows.filter(r=>['persona','mode','outcome'].every(k=>!$('#'+k).value||$('#'+k).value===r[k])&&
+ [r.id,r.status,r.response].join(' ').toLowerCase().includes($('#query').value.toLowerCase()));
+ $('#counter').textContent=matches.length+' of '+data.rows.length+' records';
+ for(const r of matches){
+  const art=add(main,'article','');
+  add(art,'small','TRIAL '+r.seq+'  /  '+r.id+'  /  '+r.status.toUpperCase());
+  add(art,'h2',r.persona+' · '+r.mode+' · '+r.outcome+(r.rank?' · Target rank '+r.rank:' · Unranked'),r.hit?'target':'miss');
+  add(art,'p',r.response||'[Confirmed silence]');
+  const grid=add(art,'div','','grid');
+  for(const [i,s] of [...(r.ranking||'ABCDE')].entries()){
+    const title=(r.ranking?(i+1)+' · ':'')+s+(s===r.target?' · Target':'')+(s===r.choice?' · Pick':'');
+    const f=add(grid,'figure','',s===r.target?'target':'');
+    const pic=add(f,'img','');pic.alt=title;pic.loading='lazy';pic.src=data.gallery[r.id][s];add(f,'figcaption',title);
+  }
+  add(art,'p','Evidence · '+r.source);
+ }
+}
+document.querySelectorAll('input,select').forEach(e=>e.oninput=show);show();
+</script></html>

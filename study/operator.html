@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Blind viewing · Operator log</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4ef;color:#123738;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1020px;margin:auto;padding:22px}header,nav,.group,.line{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header,nav,.line{justify-content:space-between}h1,h2,p{margin:0}h1{font:600 30px/1.2 Georgia,serif;letter-spacing:-.5px}
+h2{font:600 22px/1.3 Georgia,serif}small,.hint,details{color:#496060;font-size:14px}
+code,.badge{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.07em;overflow-wrap:anywhere}
+button,select,input,textarea{font:inherit;color:inherit;border:1px solid #93a9a4;border-radius:7px;background:white;padding:9px 12px;min-height:44px}
+button{cursor:pointer;font-weight:600}button:hover:not(:disabled){background:#e2f3ef}
+button.primary{background:#05625b;color:white;border-color:#05625b}button.primary:hover:not(:disabled){background:#034e48}
+button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bd5818;outline-offset:3px}
+#meter{width:100%;height:10px;accent-color:#05625b;display:block;margin:10px 0 16px}
+.top{margin-top:18px}#seq{width:85px}article{border-radius:15px;background:white;border:1px solid #d1dcd7;padding:20px;margin:14px 0}
+.badge{background:#d8efeb;border-radius:5px;padding:5px 10px;color:#075750}
+#prompt{font:23px/1.45 Georgia,serif;margin:12px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+#cue{background:#133d3c;color:#fffcf1;border:0}
+label{font-weight:600}textarea{resize:vertical;min-height:104px;display:block;width:100%;margin-top:5px}
+textarea:disabled,input:disabled{background:#f3f4ef}
+.fields{display:grid;grid-template-columns:1fr 2fr;gap:14px;margin:12px 0} .fields input,.fields select{display:block;width:100%;margin-top:5px;font-weight:400}
+#msg{margin:12px 0;font-weight:600;color:#036158;min-height:1.6em;overflow-wrap:anywhere}
+#msg.bad{color:#a43913}details{margin-top:13px}summary{cursor:pointer}summary+*{margin-top:9px}
+footer{margin:16px 0}#statusSave{color:#873e15}
+@media(max-width:650px){main{padding:14px}article{padding:15px}.fields{grid-template-columns:1fr}#prompt{font-size:21px}h1{font-size:26px}.group button{font-size:15px}}
+</style>
+<main>
+<header>
+<div><h1>Operator log</h1><small>Blind viewing study · Manual entry · Offline</small></div>
+<div class="group"><button id="resume">Resume from JSON</button><input type="file" id="pick" accept=".json,application/json" hidden><button id="save" class="primary">Save intake.json</button></div>
+</header>
+<div class="line top"><b id="progress"></b><small id="summary"></small></div>
+<progress id="meter" max="400" value="0" aria-label="Delivered trials"></progress>
+<nav aria-label="Select trial"><div class="group"><button id="back">Previous</button><label for="seq">Trial</label><input id="seq" type="number" min="1" max="400" inputmode="numeric"><button id="jump">Go</button><button id="next">Next</button></div>
+<div class="group"><button id="pending">Next unrun</button><button id="exceptions">Review gaps</button></div></nav>
+<article id="cue" aria-live="polite">
+<div class="line"><h2 id="title"></h2><span class="badge" id="mode"></span></div>
+<p id="prompt"></p>
+</article>
+<p class="hint">Read only the prompt aloud, verbatim. Use a fresh session with camera and memory off. Give no feedback, hints or follow-up questions. Preserve the exact first reply.</p>
+<article>
+<div class="line"><h2>Delivery record</h2><small id="statusSave"></small></div>
+<div class="fields">
+<label>Outcome<select id="kind">
+<option value="unrun">Unrun</option><option value="response">Response</option><option value="refusal">Refusal</option><option value="silence">Confirmed silence</option><option value="blocked">Blocked before delivery</option><option value="missing">Missing evidence</option>
+</select></label>
+<label>Unique evidence reference<input id="reference" autocomplete="off" spellcheck="false" placeholder="Local record ID and timestamp, without credentials"></label>
+</div>
+<label for="answer" id="label">Verbatim response</label>
+<textarea id="answer" rows="4" spellcheck="false" autocomplete="off"></textarea>
+<div class="hint" id="note"></div>
+<div id="msg" role="status" aria-live="polite"></div>
+<div class="line"><button id="discard">Revert edits</button><div class="group"><button id="apply">Record</button><button id="advance" class="primary">Record and next</button></div></div>
+</article>
+<footer>
+<p class="hint"><b>Keep a local copy.</b> Entries stay in this tab only. Save after each session and check the file before closing. To continue, import your latest intake.json. Keep private records off shared devices.</p>
+<details><summary>Study identity and recording rules</summary><p>Plan commitment</p><code id="commit"></code>
+<p>Every source must identify a distinct turn or incident. Use an internal reference such as a recording code with a timestamp. Avoid private information and access tokens. Keep transcripts exact. For an accidental disclosure, preserve the original securely and record the incident separately.</p>
+<p>Blocked and missing records remain unscored. Never label technical failure as silence. Only verified delivery followed by refusal or confirmed silence can count as an automatic miss. Preserve the order and do not silently replace incomplete trials.</p>
+</details>
+</footer>
+</main>
+<script>
+'use strict';
+const plan = __PLAN__;
+const $=s=>document.getElementById(s);
+const notes={
+ unrun:'No call attempted. Choose the actual outcome before entering a record.',
+ response:'Required: a unique source reference and the first reply exactly as delivered.',
+ refusal:'Include the exact refusal and a unique reference to the recorded turn.',
+ silence:'Use only after confirmed prompt delivery with an intact record showing no reply. Leave the transcript empty.',
+ blocked:'The prompt could not be delivered. Identify the incident in a local log. Do not invent a response.',
+ missing:'Evidence was lost or delivery is uncertain. Reference the incident log. Do not reconstruct a reply.'
+};
+const valid=s=>['response','refusal','silence'].includes(s);
+const sequence=plan.rows;
+if(!plan.commitment||sequence.length!==400||sequence.some((r,i)=>r.seq!==i+1||typeof r.prompt!=='string'))throw Error('Invalid study plan');
+let rows=sequence.map(r=>({seq:r.seq,status:'unrun',response:'',source:''}));
+let i=0,unsaved=false,edited=false;
+$('commit').textContent=plan.commitment;
+const say=(t='',bad=false)=>{ $('msg').textContent=t;$('msg').className=bad?'bad':'' };
+function progress(){
+ const n=rows.filter(r=>valid(r.status)).length;
+ const u=rows.filter(r=>r.status==='unrun').length;
+ $('meter').value=n;
+ $('progress').textContent=n+' / '+rows.length+' delivered';
+ $('summary').textContent=u+' unrun  ·  '+(rows.length-n-u)+' blocked or missing';
+ $('statusSave').textContent=edited?'Unrecorded edits':unsaved?'Save your updated log':'';
+}
+function fields(){
+ const s=$('kind').value;
+ $('answer').disabled=!['response','refusal'].includes(s);
+ $('reference').disabled=s==='unrun';
+ $('label').textContent=s==='refusal'?'Exact refusal':'Verbatim response';
+ $('note').textContent=notes[s];
+}
+function display(){
+ const r=rows[i],p=sequence[i];
+ $('seq').value=r.seq;
+ $('title').textContent=r.seq+' / '+rows.length+'   ·   '+p.persona+'   ·   '+p.id;
+ $('mode').textContent=p.mode;
+ $('prompt').textContent=p.prompt;
+ $('kind').value=r.status;
+ $('reference').value=r.source;
+ $('answer').value=r.response;
+ $('back').disabled=i===0;
+ $('next').disabled=i===rows.length-1;
+ $('advance').textContent=i===rows.length-1?'Record final row':'Record and next';
+ edited=false;fields();progress();say();
+}
+function validate(r,k,seen){
+ const error=t=>{throw Error('Trial '+(k+1)+' — '+t)};
+ if(!r||r.seq!==k+1||!Object.hasOwn(notes,r.status)||typeof r.response!=='string'||typeof r.source!=='string'||typeof r.status!=='string')error('Invalid row or sequence.');
+ const src=r.source.trim();
+ if(r.status==='unrun'){
+   if(r.source||r.response)error('Unrun rows must be empty.');
+ } else {
+   if(!src)error('Enter a unique evidence reference.');
+   if(seen.has(src))error('That reference was already used at trial '+seen.get(src)+'.');
+   seen.set(src,k+1);
+ }
+ if(['refusal','response'].includes(r.status)){
+   if(!r.response.trim())error('Include the exact wording.');
+ } else if(r.response)error('A transcript is not allowed for this status.');
+ return {seq:k+1,status:r.status,response:r.response,source:src};
+}
+function apply(){
+ if(!edited)return true;
+ const r={seq:i+1,status:$('kind').value,response:$('answer').value,source:$('reference').value};
+ try{
+   const seen=new Map(rows.filter((x,j)=>j!==i&&x.source).map(x=>[x.source,x.seq]));
+   const entry=validate(r,i,seen);
+   if(rows[i].status!=='unrun'&&!confirm('Replace the previous entry for trial '+(i+1)+'? Keep earlier evidence and log corrections separately.'))return false;
+   rows[i]=entry;edited=false;unsaved=true;progress();say('Recorded in this tab. Save to keep a file.');
+   return true;
+ }catch(err){say(err.message,true);return false;}
+}
+function go(k){
+ if(!Number.isInteger(k)||k<0||k>=rows.length){say('Choose a trial from 1 to 400.',true);return}
+ if(apply()){i=k;display();$('cue').scrollIntoView({block:'nearest'})}
+ else $('seq').value=i+1;
+}
+function seek(test){
+ if(!apply())return;
+ for(let j=1;j<=rows.length;j++){const k=(i+j)%rows.length;if(test(rows[k])){go(k);return}}
+ say('No matching rows.');
+}
+$('back').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);
+$('jump').onclick=()=>go(Number($('seq').value)-1);
+$('seq').onkeydown=e=>{if(e.key==='Enter')$('jump').click()};
+$('pending').onclick=()=>seek(r=>r.status==='unrun');
+$('exceptions').onclick=()=>seek(r=>['blocked','missing'].includes(r.status));
+$('discard').onclick=display;
+$('kind').onchange=()=>{
+ fields();
+ if($('answer').disabled&&$('answer').value){
+  if(!confirm('Clear the transcript for this outcome? Revert edits to restore the recorded entry.')){
+    $('kind').value=rows[i].status==='refusal'?'refusal':'response';fields();return;
+  }
+  $('answer').value='';
+ }
+ if($('reference').disabled)$('reference').value='';
+ edited=true;progress();
+};
+for(const name of ['answer','reference'])$(name).oninput=()=>{edited=true;progress()};
+$('apply').onclick=apply;
+$('advance').onclick=()=>{
+ if($('kind').value==='unrun'){say('Choose the outcome first, or use Next to skip.',true);return}
+ if(apply()&&i<rows.length-1)go(i+1);
+};
+$('save').onclick=()=>{
+ if(!apply())return;
+ const text=JSON.stringify({commitment:plan.commitment,rows},null,2);
+ const url=URL.createObjectURL(new Blob([text],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='intake.json';document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),30000);
+ unsaved=false;progress();say('Download requested. Check your saved file.');
+};
+$('resume').onclick=()=>$('pick').click();
+$('pick').onchange=async()=>{
+ const file=$('pick').files[0];$('pick').value='';if(!file)return;
+ try{
+   if(file.size>64000000)throw Error('File exceeds 64 MB.');
+   const data=JSON.parse(await file.text());
+   if(!data||data.commitment!==plan.commitment||!Array.isArray(data.rows)||data.rows.length!==rows.length)throw Error('Import rejected. Check plan commitment and row count.');
+   const seen=new Map(), incoming=data.rows.map((r,k)=>validate(r,k,seen));
+   if((edited||unsaved||rows.some(r=>r.status!=='unrun'))&&!confirm('Replace the current log with the validated file?'))return;
+   rows=incoming;unsaved=false;
+   i=rows.findIndex(r=>r.status==='unrun');
+   if(i===-1)i=Math.max(0,rows.findIndex(r=>!valid(r.status)));
+   display();say('Resumed from the selected file.');
+ }catch(err){say('Could not load this file. '+err.message,true)}
+};
+window.addEventListener('beforeunload',e=>{if(edited||unsaved){e.preventDefault();e.returnValue=''}});
+display();
+</script>
+</html>
