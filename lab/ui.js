@@ -156,28 +156,49 @@ function vault(){
 }
 function record(){
  main.innerHTML=lead('Record first replies','Open the operator file or a saved checkpoint on a dedicated device. This form cannot make calls, activate a camera, or access hidden images.')+
- '<section>'+upload('operator','Operator or progress file')+'<p id="loaded"></p></section><div id="recording"></div>';
+ '<div id="voiceTool"></div><section>'+upload('operator','Operator or progress file')+'<p id="loaded"></p></section><div id="recording"></div>';
+ voiceDesk.mount();
  by('operator').onchange=guard(async()=>{
   const f=await file(by('operator').files[0]),resume=f.type==='BV1-progress',roster=resume?f.roster:f;
-  await validPlan(roster);check(!changed||confirm('Discard unsaved changes?'));
+  await validPlan(roster);check(!resume||f.id===roster.id,'Checkpoint and roster belong to different studies.');
   const rows=resume?f.rows:roster.plan.map(p=>({seq:p.seq,status:'unrun',response:'',source:''}));
   const kinds={unrun:'Unrun',response:'First description',refusal:'Refusal or no guess',silence:'Verified silence',blocked:'Could not deliver',missing:'Missing evidence'};
-  check(rows.length===400&&rows.every((r,i)=>r.seq===i+1&&Object.hasOwn(kinds,r.status)&&typeof r.response==='string'&&typeof r.source==='string'));
-  const good=r=>['response','refusal','silence'].includes(r.status);
-  let index=Math.max(0,rows.findIndex(r=>!good(r)));changed=false;
+  check(Array.isArray(rows)&&rows.length===400&&rows.every((r,i)=>r&&r.seq===i+1&&typeof r.status==='string'&&Object.hasOwn(kinds,r.status)&&typeof r.response==='string'&&typeof r.source==='string'),'Invalid progress rows.');
+  // Match validReplies before offering a lock. Flag both sides of a duplicate.
+  const delivered=r=>['response','refusal','silence'].includes(r.status);
+  function issues(){
+   const refs=new Map();
+   for(const r of rows)if(delivered(r)){
+    const key=r.source.trim();refs.set(key,(refs.get(key)||0)+1)
+   }
+   return rows.map(r=>{
+    if(!delivered(r))return 'Delivery unverified';
+    const key=r.source.trim();
+    if(!key)return 'Missing evidence reference';
+    if(refs.get(key)>1)return 'Duplicate evidence reference';
+    if(r.status==='silence')return r.response.trim()?'Silence cannot contain text':'';
+    return r.response.trim()?'':'Missing reply text'
+   })
+  }
+  const firstGap=()=>Math.max(0,issues().findIndex(Boolean));
+  check(!changed||confirm('Discard unsaved changes?'));
+  voiceDesk.attach(roster,resume?f.playback:null,resume);
+  let index=firstGap();changed=false;
   by('loaded').textContent='Study '+roster.id;
   by('recording').innerHTML='<div class="two"><section><small id="progress"></small><progress max="400" id="bar"></progress><label>Trial number<input id="seq" type="number" min="1" max="400"></label><div class="flex between"><button id="back">← Previous</button><button id="advance">Next →</button></div><button id="resume">First gap</button><hr><button class="fill" id="checkpoint">Save progress</button><button id="freeze" class="primary fill">Lock all replies</button><p id="frozen" class="help">Save progress before closing. All 400 deliveries and references are required to lock.</p></section>'+
   '<section><small id="trial"></small><p class="prompt" id="words"></p><label>Delivery state<select id="state">'+Object.entries(kinds).map(([k,v])=>opt(k,v)).join('')+'</select></label><label>Evidence reference<input id="ref" placeholder="Unique local record and turn"></label><label>Verbatim first reply<textarea id="text" rows="4" placeholder="Keep uncertainty, errors and contradictions."></textarea></label><p class="help">For refusal, preserve the exact wording. Silence requires confirmed delivery and a working channel for the full window. Keep technical failures unscored.</p></section></div>';
   function progress(){
-   const n=rows.filter(good).length;by('bar').value=n;by('progress').textContent=n+' / 400 delivered'+(changed?' · unsaved':'');
+   const gaps=issues(),n=gaps.filter(x=>!x).length;by('bar').value=n;
+   by('progress').textContent=n+' / 400 complete'+(changed?' · unsaved':'')+
+    (delivered(rows[index])&&gaps[index]?' · '+gaps[index]:'');
    by('text').disabled=!['refusal','response'].includes(by('state').value);
-   by('freeze').disabled=n!==400;
+   by('freeze').disabled=n!==400;voiceDesk.update();
   }
   function show(i){
    index=i;const p=roster.plan[i],x=rows[i];
    by('seq').value=i+1;by('trial').textContent=p.persona+' · '+p.mode+' · '+p.id;
    by('words').textContent=p.prompt;by('state').value=x.status;by('ref').value=x.source;by('text').value=x.response;
-   by('back').disabled=i===0;by('advance').disabled=i===399;progress()
+   by('back').disabled=i===0;by('advance').disabled=i===399;voiceDesk.show(p);progress()
   }
   function sync(){
    const x=rows[index];x.status=by('state').value;x.source=by('ref').value;x.response=by('text').value;
@@ -186,10 +207,11 @@ function record(){
   }
   for(const id of ['ref','state','text'])by(id).oninput=sync;
   by('seq').onchange=()=>show(Math.max(0,Math.min(399,Math.round(Number(by('seq').value)||1)-1)));
-  act('back',()=>show(index-1));act('advance',()=>show(index+1));act('resume',()=>show(Math.max(0,rows.findIndex(x=>!good(x)))));
-  act('checkpoint',()=>{download(roster.id,{type:'BV1-progress',id:roster.id,roster,rows});changed=false;progress()});
+  act('back',()=>show(index-1));act('advance',()=>show(index+1));act('resume',()=>show(firstGap()));
+  act('checkpoint',()=>{download(roster.id,{type:'BV1-progress',id:roster.id,roster,rows,playback:voiceDesk.journal});changed=false;progress()});
   act('freeze',async()=>{
    const data=await freezeRun(roster,rows);download(roster.id,data);changed=false;progress();
+   voiceDesk.freeze();
    by('frozen').textContent='Timestamp this reply digest before judging. '+data.lock;
    for(const id of ['ref','state','text','freeze','advance','back','seq','resume','checkpoint','operator'])by(id).disabled=true
   });show(index)
@@ -233,7 +255,7 @@ function judge(){
 function guide(){
  main.innerHTML=lead('Run a blind study','This program creates and scores a study without connecting to any provider. Durable checkpoints require downloaded files.')+
  '<section><h2>Separate the roles</h2><p><b>1. Custodian.</b> Use a separate offline computer. Choose the study design once, download all four files, and timestamp the receipt and protocol independently. Keep the secret key offline and apart from the encrypted vault. To open the app directly in the correct role, rename a copy to Operator.html or Judge.html before transferring it. A tab on the same computer cannot enforce blinding.</p>'+
- '<p><b>2. Operator.</b> Open only the operator file in Record on another device. Never load any vault, key or ballot. Read each prompt once, with camera, screen-sharing, prior context and memory disabled. Use only authorized free sessions. No feedback or retries after delivery. Log source references and exact replies. Save progress between calls.</p>'+
+ '<p><b>2. Operator.</b> If using the offline voice, test a dedicated virtual audio cable with the call disconnected. Select that microphone in the call browser. Open only the operator file in Record on another device. Never load any vault, key or ballot. Speak each prompt once using the fixed voice or read it manually, with camera, screen-sharing, prior context and memory disabled. Use only authorized free sessions. No feedback or retries after delivery. Log source references and exact replies. Save progress between calls.</p>'+
  '<p><b>3. Custodian.</b> Verify delivery records and the timestamped reply lock before generating a ballot. Inspect for identifying language. The ballot contains masked responses and unlabeled candidates. Provide only this file to a preselected independent judge.</p>'+
  '<p><b>4. Judge.</b> Rank by visible fit, highest first. Consider omissions, contradictions and specificity. Play every moving candidate for at least two loops. Break exact ties by smaller displayed position. Confirm each ranking, save progress and timestamp the final digest.</p>'+
  '<p><b>5. Custodian.</b> Verify all locks. Use Open results and export every row. The key holder can decrypt early. Without independent custody and witnessed timestamps this is a practice run.</p></section>'+

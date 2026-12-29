@@ -4,6 +4,12 @@ An offline simulator and research toolkit for the Emma and Nora remote-viewing c
 
 **Live study status · 29 December 2026** — 200 matched targets planned, 400 replies required, **0 delivered**. The guest session reached a microphone block before prompt delivery. No measured hit rate or comparison between the personas exists. The simulation scripts have no connection to either product.
 
+## New research and voice tools
+
+- [Who built Emma and Nora and what the public code contains](research/nuance-code.md) traces the developer repository, model descriptions, performer interviews and claims about unseen information. [Monroe, Gateway and Tesla](research/monroe-tesla.md) checks the reported probabilities and identifies possible information channels.
+- [Windows virtual microphone and voice](voice/README.md) explains the offline Piper voice, VB-CABLE endpoints and private playback log. [Transport tests](voice/preflight.md) distinguish local sound, a virtual microphone and actual provider delivery. [Windows fallback](voice/windows.md) sends a single operator WAV to an explicitly selected cable. No interface uses paid model or speech credits.
+- The [local two-model protocol](models/protocol.md) fixes a separate five-scene identification task. It uses independent open models. Its observations never enter the Emma or Nora trial register.
+
 ## Open the program
 
 [Download the single HTML app](https://github.com/occult-kranti/Nora-nuancelabs-aipyschosis-research-remoteview/raw/refs/heads/main/Blind-Image-Lab.html). Save the file and open it in a modern browser. GitHub’s file preview displays source. The downloaded app runs without a server, subscription, API credentials or network connection.

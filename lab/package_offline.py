@@ -21,3 +21,7 @@ anchor='<details><summary>How do I collect actual answers?'
 assert s.count(anchor)==1
 s=s.replace(anchor,panels.replace("'","\\'")+anchor)
 (out/'Blind-Image-Lab-Offline.html').write_text(s)
+# Start on Record so an operator doesn't see example targets on opening.
+voice=s.replace("location.hash==='#record'?", "(!location.hash||location.hash==='#record')?")
+assert voice!=s
+(out/'Blind-Image-Lab-Voice.html').write_text(voice)
