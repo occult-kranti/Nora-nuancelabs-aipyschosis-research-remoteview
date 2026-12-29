@@ -1,0 +1,128 @@
+{
+  "TFIDF": {
+    "hits": 22,
+    "panels": [
+      6,
+      3,
+      4,
+      6,
+      3
+    ],
+    "omit_partial": 16,
+    "all_fifteen": 6,
+    "all_ten": 6,
+    "mrr": 0.6676666666666669,
+    "reversed_changes": 0
+  },
+  "BGE": {
+    "hits": 21,
+    "panels": [
+      4,
+      2,
+      6,
+      2,
+      7
+    ],
+    "omit_partial": 19,
+    "all_fifteen": 7,
+    "all_ten": 4,
+    "mrr": 0.615,
+    "reversed_changes": 0
+  },
+  "BGE-fit": {
+    "hits": 13,
+    "panels": [
+      2,
+      2,
+      3,
+      2,
+      4
+    ],
+    "omit_partial": 11,
+    "all_fifteen": 5,
+    "all_ten": 4,
+    "mrr": 0.5269999999999999,
+    "reversed_changes": 0
+  },
+  "Smol": {
+    "hits": 17,
+    "panels": [
+      5,
+      4,
+      3,
+      2,
+      3
+    ],
+    "omit_partial": 15,
+    "all_fifteen": 5,
+    "all_ten": 3,
+    "mrr": 0.5703333333333334,
+    "reversed_changes": 0
+  },
+  "Smol-fit": {
+    "hits": 21,
+    "panels": [
+      5,
+      4,
+      4,
+      3,
+      5
+    ],
+    "omit_partial": 18,
+    "all_fifteen": 8,
+    "all_ten": 5,
+    "mrr": 0.6113333333333333,
+    "reversed_changes": 0
+  },
+  "uniform": {
+    "hits": 21,
+    "panels": [
+      5,
+      4,
+      5,
+      3,
+      4
+    ],
+    "omit_partial": 18,
+    "all_fifteen": 8,
+    "all_ten": 5,
+    "mrr": 0.626,
+    "reversed_changes": 0
+  },
+  "plain": {
+    "hits": 23,
+    "panels": [
+      7,
+      3,
+      5,
+      5,
+      3
+    ],
+    "omit_partial": 18,
+    "all_fifteen": 10,
+    "all_ten": 5,
+    "mrr": 0.6676666666666666,
+    "reversed_changes": 0
+  },
+  "augmented": {
+    "hits": 23,
+    "panels": [
+      7,
+      3,
+      5,
+      5,
+      3
+    ],
+    "omit_partial": 18,
+    "all_fifteen": 10,
+    "all_ten": 5,
+    "mrr": 0.6676666666666666,
+    "reversed_changes": 0
+  },
+  "paired": {
+    "gains": 6,
+    "losses": 4,
+    "both": 17,
+    "neither": 23
+  }
+}

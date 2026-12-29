@@ -1,0 +1,62 @@
+{
+  "train": {
+    "sections": 100,
+    "raw_words": 60000,
+    "available_matches": 5922,
+    "dropped_by_cap": 1472,
+    "possible_lost_negation_sections": 10,
+    "unique_terms": 252
+  },
+  "primary": {
+    "sections": 80,
+    "raw_words": 48000,
+    "available_matches": 4985,
+    "dropped_by_cap": 1387,
+    "possible_lost_negation_sections": 7,
+    "unique_terms": 239
+  },
+  "extra": {
+    "sections": 50,
+    "raw_words": 29729,
+    "available_matches": 3135,
+    "dropped_by_cap": 885,
+    "possible_lost_negation_sections": 8,
+    "unique_terms": 214
+  },
+  "train_vs_primary": {
+    "unfiltered_10gram": {
+      "pairs": 8000,
+      "pairs_sharing_any": 24,
+      "max_jaccard": 0.0033984706881903144
+    },
+    "filtered_4gram": {
+      "pairs": 8000,
+      "pairs_sharing_any": 159,
+      "max_jaccard": 0.05
+    }
+  },
+  "train_vs_extra": {
+    "unfiltered_10gram": {
+      "pairs": 5000,
+      "pairs_sharing_any": 1,
+      "max_jaccard": 0.000846740050804403
+    },
+    "filtered_4gram": {
+      "pairs": 5000,
+      "pairs_sharing_any": 59,
+      "max_jaccard": 0.05063291139240506
+    }
+  },
+  "primary_vs_extra": {
+    "unfiltered_10gram": {
+      "pairs": 4000,
+      "pairs_sharing_any": 0,
+      "max_jaccard": 0.0
+    },
+    "filtered_4gram": {
+      "pairs": 4000,
+      "pairs_sharing_any": 31,
+      "max_jaccard": 0.023809523809523808
+    }
+  }
+}
