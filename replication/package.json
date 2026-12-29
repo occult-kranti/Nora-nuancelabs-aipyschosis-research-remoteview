@@ -1,0 +1,1 @@
+{"private":true,"name":"five-scene-study","type":"module","engines":{"node":">=22"},"dependencies":{"node-llama-cpp":"3.22.5"}}
