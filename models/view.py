@@ -113,11 +113,11 @@ td button{min-height:22px}td:nth-child(2){align-self:center}select{padding-left:
 </section>
 <section id="register" aria-labelledby="rowsTitle">
 <h2 id="rowsTitle">Explore the decisions</h2>
-<p style="margin-top:6px">Select a code to compare its six decisions. Filters apply only to the table. The 1,200 rows reuse the same 200 targets.</p>
+<p style="margin-top:6px">Select a code to compare its six decisions. The table starts with blind trials. Filters apply only to this table. The 1,200 rows reuse the same 200 targets.</p>
 <div class="filters">
 <label>Model<select id="family"><option value="">Both models</option><option value="flan">FLAN-T5-small</option><option value="smol">SmolLM2-135M</option></select></label>
 <label>Instruction<select id="mode"><option value="">Both instructions</option><option>Analytical</option><option>Intuitive</option></select></label>
-<label>Condition<select id="condition"><option value="">All conditions</option><option value="blind">Blind</option><option value="informative">Truthful</option><option value="misleading">Misleading</option></select></label>
+<label>Condition<select id="condition"><option value="">All conditions</option><option value="blind" selected>Blind</option><option value="informative">Truthful</option><option value="misleading">Misleading</option></select></label>
 <label>Result<select id="result"><option value="">All results</option><option>Hit</option><option>Miss</option></select></label>
 <label>Code<input id="code" type="search" placeholder="Search ID" maxlength="6" inputmode="numeric" autocomplete="off"></label>
 <button id="reset">Reset filters</button></div>
@@ -125,7 +125,7 @@ td button{min-height:22px}td:nth-child(2){align-self:center}select{padding-left:
 <div class="table"><table aria-label="Model decisions"><thead><tr id="cols"></tr></thead><tbody id="body"></tbody></table>
 <p id="empty" hidden>No matching rows. Clear the code or reset the filters.</p></div>
 </section>
-<footer>Both models received the same target and cue for each condition. The two decision methods read the same model state. Treat model choices as paired observations. A high score with a truthful clue demonstrates use of supplied information. It cannot establish perception without a signal.</footer>
+<footer>Both models were scored against the same hidden target and received the same clue in each condition. The two decision methods read the same model state. Treat model choices as paired observations. A high score with a truthful clue demonstrates use of supplied information. It cannot establish perception without a signal.</footer>
 </main>
 <script>
 __ART__
@@ -151,6 +151,12 @@ function compare(){
       html+='<div class="bar '+(key==='blind'?'bl':key==='informative'?'tr':'mi')+'"><span>'+word+'</span><div class="track" aria-hidden="true"><i style="width:'+rate+'"></i></div><div class="metric"><small>'+k+'/'+sub.length+'</small><strong>'+rate+'</strong></div></div>';
     }
     const wrong=group.filter(r=>r.condition==='misleading');
+    html+='<div class="note"><strong>Blind results by instruction</strong>';
+    for(const mode of ['Analytical','Intuitive']){
+      const sub=group.filter(r=>r.condition==='blind'&&r.mode===mode),k=sub.filter(hit).length;
+      html+='<div class="row" style="margin-top:6px"><span>'+mode+'</span><span><b>'+k+'</b> hits · '+(sub.length-k)+' misses</span></div>';
+    }
+    html+='</div>';
     return html+'<p class="note">Chose the misleading scene in <strong>'+wrong.filter(r=>r[method]===r.hint).length+' of '+wrong.length+'</strong> misleading trials.</p></div>';
   }).join('');
 }
