@@ -4,7 +4,13 @@ An offline simulator and research toolkit for the Emma and Nora remote-viewing c
 
 **Live study status · 29 December 2026** — 200 matched targets planned, 400 replies required, **0 delivered**. The guest session reached a microphone block before prompt delivery. No measured hit rate or comparison between the personas exists. The simulation scripts have no connection to either product.
 
-## Completed local experiment
+## New replication and training-data review
+
+[Read the findings](replication/README.md) · [Download the interactive results](https://github.com/occult-kranti/Nora-nuancelabs-aipyschosis-research-remoteview/raw/refs/heads/main/replication/Scene-Replication.html) · [All 200 blind decisions](replication/run/blind-results.csv) · [Methods and papers](replication/literature.md) · [Run or verify locally](replication/reproduction.md)
+
+Qwen3.5-2B scored **50/200** on fresh hidden labels. Always choosing A would have scored 49. The adjusted test did not establish accuracy above chance. On supplied clues, changing 100 short training phrases to 100 richer sentences moved BGE from 28/40 to 29/40. A separate experiment found a tradeoff between avoiding explicitly excluded scenes and preserving clean answers. All runs used synthetic text and free local inference.
+
+## Earlier two-model experiment
 
 **200 concealed scene labels, two real open models, no Nuance observations.** After training a small classifier on each frozen model, FLAN-T5 got 48/200 blind choices right and SmolLM2 got 35/200. Neither reliably exceeded the 20% chance baseline. Accurate verbal clues raised scores to 154 and 173. Misleading clues reduced them to 10 and 3.
 
