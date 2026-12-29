@@ -1,0 +1,7 @@
+# Exploratory check · when naming a scene can mislead
+
+This addendum was designed during the Qwen run, before checking any V2 classifier scores. It is outside the two primary tests. [NevIR](https://aclanthology.org/2024.eacl-long.139/) and [Thunder-NUBench](https://aclanthology.org/2026.findings-eacl.250/) motivate checking whether changing polarity while keeping the same noun changes behavior. This is a new adaptation, not a reproduction of either benchmark.
+
+Use the frozen BGE classifier trained on 100 new descriptions. For each of its 40 held-out cases, choose a wrong scene by cycling the four nonzero class offsets twice per true class. Each ordered true–wrong pair occurs twice. Append either *The picture does show [wrong scene].* or *The picture does not show [wrong scene].* Only one token changes. Score the same head again with neither refitting nor rejection.
+
+The positive statement contradicts the original cue and has no objectively correct single reading. Count attraction toward the named decoy in each condition and the number of decisions that change across the two forms. Look separately at clean successes lost after a truthful exclusion. The strength of the exclusion test is that the negative sentence is compatible with the intended label. A high rate of choosing the excluded alternative is a concrete failure for a matching system. Similarity-based classification of these snippets is not a test of every form of negation or a model's general comprehension. Full sentences and tokens remain available for inspection.

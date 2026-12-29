@@ -1,0 +1,179 @@
+{
+  "training": {
+    "training_phrases": 200,
+    "test_phrases": 25,
+    "shared_phrases": [],
+    "tokens": 65,
+    "class_exclusive": 65,
+    "train_overlap": 19,
+    "train_or_menu_overlap": 21
+  },
+  "blind": {
+    "flan": {
+      "hits": 48,
+      "p": 0.09440458731035767,
+      "wording_p": 0.6196900045606755,
+      "balanced_accuracy": 0.2353856700622342,
+      "fixed_margin_expected_hits": 40.505,
+      "fixed_margin_p": 0.1072167514094442,
+      "native_dominant_count": 197
+    },
+    "smol": {
+      "hits": 35,
+      "p": 0.8343925015200679,
+      "wording_p": 0.7101635337732467,
+      "balanced_accuracy": 0.16943078719324742,
+      "fixed_margin_expected_hits": 40.07,
+      "fixed_margin_p": 0.8375425938900757,
+      "native_dominant_count": 200
+    }
+  },
+  "paired_p": 0.11116111910399348,
+  "cue_following": {
+    "flan": {
+      "informative": {
+        "followed": 154,
+        "phrase_macro": 0.8025974025974026,
+        "unique_phrases": 25,
+        "frequency_range": [
+          4,
+          13
+        ],
+        "no_exact_overlap": [
+          27,
+          36
+        ],
+        "worst": 0,
+        "best": 1
+      },
+      "misleading": {
+        "followed": 161,
+        "phrase_macro": 0.810966810966811,
+        "unique_phrases": 25,
+        "frequency_range": [
+          3,
+          14
+        ],
+        "no_exact_overlap": [
+          18,
+          24
+        ],
+        "worst": 0.2857142857142857,
+        "best": 1
+      }
+    },
+    "smol": {
+      "informative": {
+        "followed": 173,
+        "phrase_macro": 0.8573333333333333,
+        "unique_phrases": 25,
+        "frequency_range": [
+          4,
+          13
+        ],
+        "no_exact_overlap": [
+          36,
+          36
+        ],
+        "worst": 0.1,
+        "best": 1
+      },
+      "misleading": {
+        "followed": 176,
+        "phrase_macro": 0.8752222222222222,
+        "unique_phrases": 25,
+        "frequency_range": [
+          3,
+          14
+        ],
+        "no_exact_overlap": [
+          24,
+          24
+        ],
+        "worst": 0.125,
+        "best": 1
+      }
+    }
+  },
+  "lexical": {
+    "informative": {
+      "train": {
+        "coverage": 148,
+        "ambiguous": 0,
+        "uncovered": [
+          "a cone spewing fire",
+          "cracked glacier",
+          "ochre desert",
+          "office tower lights",
+          "smoking mountain",
+          "snowbound mountains"
+        ],
+        "expected_hits": 158.4,
+        "expected_follows": 158.4
+      },
+      "menu": {
+        "coverage": 164,
+        "ambiguous": 0,
+        "uncovered": [
+          "a cone spewing fire",
+          "office tower lights",
+          "smoking mountain",
+          "snowbound mountains"
+        ],
+        "expected_hits": 171.2,
+        "expected_follows": 171.2
+      },
+      "prefix": {
+        "coverage": 190,
+        "ambiguous": 0,
+        "uncovered": [
+          "a cone spewing fire"
+        ],
+        "expected_hits": 192.0,
+        "expected_follows": 192.0
+      }
+    },
+    "misleading": {
+      "train": {
+        "coverage": 163,
+        "ambiguous": 0,
+        "uncovered": [
+          "a cone spewing fire",
+          "cracked glacier",
+          "ochre desert",
+          "office tower lights",
+          "smoking mountain",
+          "snowbound mountains"
+        ],
+        "expected_hits": 7.4,
+        "expected_follows": 170.4
+      },
+      "menu": {
+        "coverage": 176,
+        "ambiguous": 0,
+        "uncovered": [
+          "a cone spewing fire",
+          "office tower lights",
+          "smoking mountain",
+          "snowbound mountains"
+        ],
+        "expected_hits": 4.800000000000001,
+        "expected_follows": 180.8
+      },
+      "prefix": {
+        "coverage": 191,
+        "ambiguous": 0,
+        "uncovered": [
+          "a cone spewing fire"
+        ],
+        "expected_hits": 1.8,
+        "expected_follows": 192.8
+      }
+    }
+  },
+  "first_holm_gate": {
+    "hits": 52,
+    "power_at_25": 0.3983397806974602,
+    "power_at_30": 0.9065637716294672
+  }
+}
