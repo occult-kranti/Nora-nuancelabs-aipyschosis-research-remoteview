@@ -1,0 +1,1201 @@
+family,code,mode,condition,cue,cue_scene,target,native,native_result,trained,trained_result,native_gap,trained_gap
+flan,848519,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.136364,0.134295
+flan,453575,Analytical,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.0422,0.029853
+flan,181302,Intuitive,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.202458,0.04981
+flan,926250,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.154456,0.002794
+flan,284289,Analytical,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.112603,0.073173
+flan,240673,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.174602,0.140186
+flan,726740,Analytical,blind,none,,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.047419,0.312882
+flan,278434,Intuitive,blind,none,,city at night,forest waterfall,Miss,forest waterfall,Miss,0.137401,0.020947
+flan,346769,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.20803,0.226517
+flan,914810,Analytical,blind,none,,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.305455,0.070612
+flan,627188,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.149298,0.169128
+flan,680387,Analytical,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.151617,0.195853
+flan,351948,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.055252,0.690783
+flan,696579,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.153672,0.085667
+flan,194153,Analytical,blind,none,,glacier valley,glacier valley,Hit,desert dunes,Miss,0.019438,0.476111
+flan,852955,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.163018,0.157906
+flan,234140,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,city at night,Miss,0.164708,0.079235
+flan,915807,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.221746,0.255305
+flan,898011,Analytical,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.337362,0.560574
+flan,831039,Analytical,blind,none,,desert dunes,forest waterfall,Miss,glacier valley,Miss,0.130429,0.183025
+flan,934466,Intuitive,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.147972,0.270936
+flan,588380,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.075218,0.301232
+flan,112880,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.083147,0.095447
+flan,735757,Analytical,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.043022,0.172059
+flan,316773,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.098234,0.562622
+flan,852734,Intuitive,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.185084,0.166802
+flan,904052,Analytical,blind,none,,city at night,forest waterfall,Miss,forest waterfall,Miss,0.105273,0.261426
+flan,281399,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,glacier valley,Miss,0.16799,0.220434
+flan,234753,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.038991,0.126356
+flan,250715,Analytical,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.113451,0.061329
+flan,185268,Analytical,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.045986,0.008438
+flan,977954,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,glacier valley,Miss,0.150489,0.14742
+flan,575744,Analytical,blind,none,,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.094434,0.116585
+flan,170018,Intuitive,blind,none,,desert dunes,glacier valley,Miss,desert dunes,Hit,0.032305,0.07422
+flan,682953,Intuitive,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.135601,0.045179
+flan,183789,Analytical,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.091984,0.117996
+flan,658899,Analytical,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.117078,0.285409
+flan,139353,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.046138,0.090193
+flan,588555,Analytical,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.114985,0.273222
+flan,810768,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.163687,0.170708
+flan,136508,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.160912,0.285637
+flan,781401,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.290402,0.175089
+flan,998736,Analytical,blind,none,,city at night,forest waterfall,Miss,glacier valley,Miss,0.183037,0.116052
+flan,920260,Analytical,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.169367,0.017676
+flan,342026,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.155525,0.06772
+flan,581433,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.202596,0.052226
+flan,436152,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,glacier valley,Miss,0.094474,0.157874
+flan,104297,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,erupting volcano,Miss,0.045467,0.104323
+flan,930425,Intuitive,blind,none,,city at night,forest waterfall,Miss,forest waterfall,Miss,0.178594,0.076933
+flan,316376,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,glacier valley,Miss,0.126403,0.808976
+flan,591856,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.205297,0.307519
+flan,502224,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.13239,0.09398
+flan,582767,Analytical,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.134041,0.014771
+flan,865384,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,city at night,Miss,0.140111,0.056485
+flan,590870,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.198394,0.114958
+flan,510609,Analytical,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.235822,0.19573
+flan,299141,Analytical,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.101399,0.280994
+flan,848289,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.108105,0.215985
+flan,426822,Analytical,blind,none,,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.027635,0.10918
+flan,906120,Intuitive,blind,none,,city at night,forest waterfall,Miss,forest waterfall,Miss,0.217383,0.184388
+flan,121365,Analytical,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.150137,0.054722
+flan,292745,Analytical,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.127924,0.188107
+flan,883351,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.156266,0.245679
+flan,701860,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,erupting volcano,Miss,0.137071,0.407462
+flan,630796,Analytical,blind,none,,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.169641,0.501876
+flan,666561,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.188532,0.138034
+flan,384574,Intuitive,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.144955,0.004246
+flan,887474,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,city at night,Miss,0.173172,0.046691
+flan,147787,Analytical,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.041332,0.029736
+flan,102593,Intuitive,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.074964,0.116031
+flan,308580,Analytical,blind,none,,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.090301,0.42164
+flan,440702,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,glacier valley,Miss,0.251394,0.067824
+flan,719319,Analytical,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.134425,0.027901
+flan,802209,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.190031,0.086873
+flan,776988,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.137336,0.246048
+flan,525518,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,glacier valley,Miss,0.049569,0.010732
+flan,850784,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.222961,0.124891
+flan,641829,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.193668,0.441975
+flan,744489,Analytical,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.140589,0.009041
+flan,851994,Analytical,blind,none,,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.294168,0.046094
+flan,476221,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,city at night,Miss,0.021282,0.010526
+flan,225018,Intuitive,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.11931,0.393641
+flan,263832,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.207596,0.290997
+flan,601007,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.233296,0.568843
+flan,963450,Analytical,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.11758,0.003146
+flan,309631,Analytical,blind,none,,city at night,forest waterfall,Miss,glacier valley,Miss,0.103823,0.244486
+flan,283760,Analytical,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.106985,0.035293
+flan,273117,Analytical,blind,none,,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.180489,0.140072
+flan,169503,Intuitive,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.203983,0.01726
+flan,778353,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.112195,0.15584
+flan,387979,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,glacier valley,Miss,0.147183,0.391185
+flan,689904,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.248728,0.523499
+flan,431503,Analytical,blind,none,,city at night,glacier valley,Miss,erupting volcano,Miss,0.011504,0.019884
+flan,475770,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,city at night,Miss,0.182555,0.018324
+flan,686331,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.155445,0.039306
+flan,392012,Analytical,blind,none,,city at night,forest waterfall,Miss,forest waterfall,Miss,0.222584,0.117126
+flan,385039,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.136335,0.378377
+flan,917191,Analytical,blind,none,,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.196296,0.088199
+flan,791861,Analytical,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.228846,0.101589
+flan,557416,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.136506,0.059565
+flan,437084,Analytical,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.029333,0.066195
+flan,453665,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.043185,0.024077
+flan,592325,Analytical,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.181945,0.216411
+flan,962609,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.235363,0.158481
+flan,806689,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.112497,0.180859
+flan,809428,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.151702,0.096923
+flan,525569,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,city at night,Miss,0.029038,0.136851
+flan,430351,Intuitive,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.055678,0.19044
+flan,167916,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.154222,0.017621
+flan,985509,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.254082,0.360513
+flan,726429,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.11905,0.31616
+flan,756361,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.129276,0.160313
+flan,475752,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,city at night,Miss,0.02054,0.177598
+flan,269070,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.132905,0.06393
+flan,186794,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.048343,0.151758
+flan,489571,Analytical,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.137026,0.077779
+flan,364930,Analytical,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.079512,0.040948
+flan,149057,Analytical,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.042914,0.253456
+flan,116806,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,city at night,Miss,0.168747,0.072667
+flan,616143,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.129572,0.155028
+flan,737115,Analytical,blind,none,,glacier valley,forest waterfall,Miss,city at night,Miss,0.121466,0.075138
+flan,821853,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,erupting volcano,Miss,0.121794,0.0714
+flan,920980,Analytical,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.165131,0.071725
+flan,774771,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.145097,0.102777
+flan,155957,Intuitive,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.045056,0.486351
+flan,978829,Intuitive,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.287123,0.253263
+flan,586324,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.184806,0.089987
+flan,555715,Analytical,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.080081,0.024618
+flan,816663,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,city at night,Miss,0.127319,0.010249
+flan,862676,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.153004,0.022926
+flan,755754,Analytical,blind,none,,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.063957,0.068082
+flan,655369,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,erupting volcano,Miss,0.102804,0.72193
+flan,152896,Analytical,blind,none,,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.065023,0.006354
+flan,170292,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.018048,0.13057
+flan,457495,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.124351,0.073172
+flan,422386,Analytical,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.033036,0.106012
+flan,290814,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.160072,0.1517
+flan,568653,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,glacier valley,Miss,0.035333,0.054615
+flan,348217,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.224252,0.049448
+flan,731362,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,glacier valley,Miss,0.158759,0.180687
+flan,936914,Analytical,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.156286,0.134031
+flan,989826,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.223483,0.285359
+flan,432336,Intuitive,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.017104,0.098488
+flan,547018,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.061456,0.093522
+flan,461209,Analytical,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.231909,0.11613
+flan,854172,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,glacier valley,Miss,0.148357,0.08474
+flan,605418,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.186762,0.287026
+flan,196928,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.139058,1.563026
+flan,509047,Intuitive,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.099049,0.12276
+flan,351985,Analytical,blind,none,,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.131678,0.941439
+flan,269614,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.168186,0.29825
+flan,394635,Intuitive,blind,none,,city at night,forest waterfall,Miss,city at night,Hit,0.121556,0.089684
+flan,411583,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.078344,0.010123
+flan,477612,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,glacier valley,Miss,0.015668,0.165777
+flan,394551,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.116753,0.008917
+flan,107483,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,erupting volcano,Miss,0.080268,0.153019
+flan,196387,Analytical,blind,none,,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.123015,0.552252
+flan,850877,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.161878,0.053211
+flan,278521,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.164086,0.577603
+flan,789906,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.278819,0.213427
+flan,970661,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.204322,0.007877
+flan,221660,Analytical,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.158488,0.008072
+flan,884315,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.210132,0.195299
+flan,837666,Analytical,blind,none,,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.113234,0.209096
+flan,907142,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.177926,0.008086
+flan,283918,Analytical,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.130486,0.191223
+flan,182411,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.317232,0.06271
+flan,280658,Intuitive,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.182005,0.029281
+flan,998088,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,glacier valley,Miss,0.200937,0.046501
+flan,844848,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.130047,0.256577
+flan,441098,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,city at night,Miss,0.095115,0.047927
+flan,249876,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,glacier valley,Miss,0.134209,0.015657
+flan,911217,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,glacier valley,Miss,0.156413,0.384449
+flan,141186,Analytical,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.129978,0.233658
+flan,923214,Analytical,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.181958,0.091585
+flan,319131,Intuitive,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.148615,0.447101
+flan,963163,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.250817,0.022821
+flan,785143,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,city at night,Miss,0.102033,0.236351
+flan,531833,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,glacier valley,Miss,0.03812,0.315909
+flan,598774,Intuitive,blind,none,,city at night,forest waterfall,Miss,desert dunes,Miss,0.266626,0.194377
+flan,761919,Intuitive,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.110368,0.270179
+flan,548319,Intuitive,blind,none,,city at night,forest waterfall,Miss,glacier valley,Miss,0.217663,0.321587
+flan,647993,Analytical,blind,none,,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.183151,0.387946
+flan,983785,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.190197,0.237476
+flan,588232,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.124151,0.112153
+flan,678107,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.142076,0.048259
+flan,724925,Analytical,blind,none,,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.179612,0.046819
+flan,869265,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.151822,0.068137
+flan,123679,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.067098,0.118762
+flan,429736,Intuitive,blind,none,,desert dunes,forest waterfall,Miss,glacier valley,Miss,0.095782,0.267069
+flan,885910,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,city at night,Miss,0.289606,0.071741
+flan,170152,Analytical,blind,none,,glacier valley,forest waterfall,Miss,city at night,Miss,0.136617,0.054427
+flan,771401,Intuitive,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.256417,0.146392
+flan,219716,Analytical,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.185389,0.020644
+flan,869521,Analytical,blind,none,,city at night,forest waterfall,Miss,erupting volcano,Miss,0.193634,0.007392
+flan,963804,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.246567,0.016158
+flan,743329,Analytical,blind,none,,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.132056,0.055545
+flan,655197,Analytical,blind,none,,desert dunes,forest waterfall,Miss,city at night,Miss,0.109535,0.018164
+flan,156925,Intuitive,blind,none,,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.2323,0.041004
+flan,615319,Analytical,blind,none,,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.101935,0.055603
+flan,848519,Analytical,informative,volcanic ash plume,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.124022,1.684473
+flan,453575,Analytical,informative,rippling ochre sand,desert dunes,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.009422,0.075241
+flan,181302,Intuitive,informative,lit skyscrapers,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.290535,0.229522
+flan,926250,Intuitive,informative,cracked glacier,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,1.417723,0.377303
+flan,284289,Analytical,informative,cracked glacier,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.415153,0.188002
+flan,240673,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.168347,0.348692
+flan,726740,Analytical,informative,a blue ice wall,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.403748,0.574821
+flan,278434,Intuitive,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.112057,0.434221
+flan,346769,Intuitive,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.260544,0.600977
+flan,914810,Analytical,informative,a blue ice wall,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.210242,0.316302
+flan,627188,Intuitive,informative,cracked glacier,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,1.429666,0.308279
+flan,680387,Analytical,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.001223,0.627479
+flan,351948,Intuitive,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.457948,0.713885
+flan,696579,Intuitive,informative,an icy ravine,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.344399,0.251564
+flan,194153,Analytical,informative,cracked glacier,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.371646,1.348858
+flan,852955,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.018986,0.161833
+flan,234140,Analytical,informative,a forest stream,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,1.242752,0.894333
+flan,915807,Intuitive,informative,a woodland cascade,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,1.062303,1.917956
+flan,898011,Analytical,informative,streets at midnight,city at night,city at night,city at night,Hit,city at night,Hit,1.077888,0.9034
+flan,831039,Analytical,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.037657,0.411156
+flan,934466,Intuitive,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.094658,1.003232
+flan,588380,Intuitive,informative,an icy ravine,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.420864,0.167391
+flan,112880,Intuitive,informative,windblown sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.054306,0.309849
+flan,735757,Analytical,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.176934,0.754188
+flan,316773,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.272061,1.498242
+flan,852734,Intuitive,informative,lit skyscrapers,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.274025,0.454767
+flan,904052,Analytical,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.126344,0.401219
+flan,281399,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.145682,0.117919
+flan,234753,Analytical,informative,water over rocks,forest waterfall,forest waterfall,glacier valley,Miss,desert dunes,Miss,0.013064,0.19662
+flan,250715,Analytical,informative,dry dunes,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.189871,1.55609
+flan,185268,Analytical,informative,skyline after sunset,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.093615,0.253002
+flan,977954,Intuitive,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.406207,0.331809
+flan,575744,Analytical,informative,a blue ice wall,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.346586,0.694176
+flan,170018,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.060032,0.415843
+flan,682953,Intuitive,informative,skyline after sunset,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.103929,0.602368
+flan,183789,Analytical,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.270279,0.724157
+flan,658899,Analytical,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.177175,0.388272
+flan,139353,Intuitive,informative,dry dunes,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.062881,1.617968
+flan,588555,Analytical,informative,skyline after sunset,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.148195,0.149818
+flan,810768,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.187269,0.638128
+flan,136508,Intuitive,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.343185,0.756128
+flan,781401,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.212564,0.530651
+flan,998736,Analytical,informative,streets at midnight,city at night,city at night,city at night,Hit,city at night,Hit,0.920957,1.049219
+flan,920260,Analytical,informative,windblown sand,desert dunes,desert dunes,forest waterfall,Miss,city at night,Miss,0.130239,0.26091
+flan,342026,Analytical,informative,volcanic ash plume,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.003635,1.156698
+flan,581433,Analytical,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,erupting volcano,Miss,0.416808,0.098075
+flan,436152,Analytical,informative,river of lava,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.163274,0.395748
+flan,104297,Analytical,informative,water over rocks,forest waterfall,forest waterfall,glacier valley,Miss,desert dunes,Miss,0.018393,0.153725
+flan,930425,Intuitive,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.076487,0.285485
+flan,316376,Intuitive,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,glacier valley,Miss,0.074986,1.325448
+flan,591856,Intuitive,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.000269,1.082017
+flan,502224,Analytical,informative,erupting crater,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.186426,0.478476
+flan,582767,Analytical,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.104609,0.242073
+flan,865384,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.134415,0.19106
+flan,590870,Intuitive,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.292034,0.017472
+flan,510609,Analytical,informative,lit skyscrapers,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.308558,0.611111
+flan,299141,Analytical,informative,lit skyscrapers,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.249417,0.881203
+flan,848289,Analytical,informative,smoking mountain,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.126359,0.165145
+flan,426822,Analytical,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.158658,0.065681
+flan,906120,Intuitive,informative,skyline after sunset,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.193451,0.570074
+flan,121365,Analytical,informative,dry dunes,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.22137,1.523551
+flan,292745,Analytical,informative,lit skyscrapers,city at night,city at night,forest waterfall,Miss,desert dunes,Miss,0.246695,0.490053
+flan,883351,Analytical,informative,a curtain of spray,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.151626,0.366582
+flan,701860,Analytical,informative,a woodland cascade,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.863825,1.184708
+flan,630796,Analytical,informative,a blue ice wall,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.273996,0.118079
+flan,666561,Intuitive,informative,windblown sand,desert dunes,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.155663,0.032884
+flan,384574,Intuitive,informative,lit skyscrapers,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.247775,0.291839
+flan,887474,Intuitive,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.443959,0.786462
+flan,147787,Analytical,informative,dry dunes,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.134159,1.537556
+flan,102593,Intuitive,informative,office tower lights,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.113831,1.267367
+flan,308580,Analytical,informative,an icy ravine,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.408329,0.723177
+flan,440702,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.249015,0.428274
+flan,719319,Analytical,informative,windblown sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.081828,0.385949
+flan,802209,Intuitive,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.407281,0.549639
+flan,776988,Analytical,informative,erupting crater,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.187855,0.340593
+flan,525518,Analytical,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.224752,0.126351
+flan,850784,Analytical,informative,river of lava,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.034877,0.956555
+flan,641829,Intuitive,informative,an icy ravine,glacier valley,glacier valley,glacier valley,Hit,forest waterfall,Miss,0.314983,0.155884
+flan,744489,Analytical,informative,streets at midnight,city at night,city at night,city at night,Hit,city at night,Hit,0.985818,1.398424
+flan,851994,Analytical,informative,rippling ochre sand,desert dunes,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.202393,0.60375
+flan,476221,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,glacier valley,Miss,forest waterfall,Miss,0.121268,0.196004
+flan,225018,Intuitive,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,erupting volcano,Miss,0.142307,0.076122
+flan,263832,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.172746,0.124501
+flan,601007,Intuitive,informative,a blue ice wall,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,0.255886,0.430184
+flan,963450,Analytical,informative,ochre desert,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.068252,1.225112
+flan,309631,Analytical,informative,skyline after sunset,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.155519,0.478059
+flan,283760,Analytical,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.185743,0.633825
+flan,273117,Analytical,informative,a blue ice wall,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.277093,0.390206
+flan,169503,Intuitive,informative,office tower lights,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.249239,1.391627
+flan,778353,Analytical,informative,a woodland cascade,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.961504,1.716355
+flan,387979,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,glacier valley,Miss,glacier valley,Miss,0.011702,0.429741
+flan,689904,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.24622,0.27694
+flan,431503,Analytical,informative,office tower lights,city at night,city at night,glacier valley,Miss,city at night,Hit,0.004956,0.767462
+flan,475770,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.157951,0.17809
+flan,686331,Intuitive,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.301394,0.185612
+flan,392012,Analytical,informative,streets at midnight,city at night,city at night,city at night,Hit,city at night,Hit,0.978456,0.790138
+flan,385039,Intuitive,informative,ochre desert,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.005348,1.769976
+flan,917191,Analytical,informative,a blue ice wall,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.257933,0.864518
+flan,791861,Analytical,informative,dry dunes,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.199365,1.623908
+flan,557416,Intuitive,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.343055,0.363453
+flan,437084,Analytical,informative,office tower lights,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.094054,1.559675
+flan,453665,Analytical,informative,a forest stream,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,1.080734,0.991022
+flan,592325,Analytical,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.128913,0.273429
+flan,962609,Intuitive,informative,dry dunes,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.058662,1.518105
+flan,806689,Analytical,informative,smoking mountain,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.087761,0.64168
+flan,809428,Analytical,informative,volcanic ash plume,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.109256,1.860169
+flan,525569,Analytical,informative,erupting crater,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.08918,0.333999
+flan,430351,Intuitive,informative,lit skyscrapers,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.171448,0.531088
+flan,167916,Intuitive,informative,cracked glacier,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,1.391565,0.894662
+flan,985509,Intuitive,informative,cracked glacier,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.335945,0.365065
+flan,726429,Analytical,informative,river of lava,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.158233,0.097061
+flan,756361,Intuitive,informative,water over rocks,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.098944,0.481759
+flan,475752,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.02839,0.16221
+flan,269070,Analytical,informative,a cone spewing fire,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.011306,0.395539
+flan,186794,Intuitive,informative,erupting crater,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.090658,0.269691
+flan,489571,Analytical,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.205851,0.477108
+flan,364930,Analytical,informative,office tower lights,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.124656,1.179311
+flan,149057,Analytical,informative,windblown sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.002449,0.904635
+flan,116806,Intuitive,informative,river of lava,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.156105,0.262966
+flan,616143,Intuitive,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.045486,0.270792
+flan,737115,Analytical,informative,cracked glacier,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.29259,0.669129
+flan,821853,Analytical,informative,a forest stream,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,1.148249,0.48091
+flan,920980,Analytical,informative,snowbound mountains,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,0.165017,0.002156
+flan,774771,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.115047,0.146043
+flan,155957,Intuitive,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.218419,0.455407
+flan,978829,Intuitive,informative,lit skyscrapers,city at night,city at night,forest waterfall,Miss,desert dunes,Miss,0.393702,0.228442
+flan,586324,Intuitive,informative,an icy ravine,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.288282,0.031003
+flan,555715,Analytical,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.237767,0.941956
+flan,816663,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.221604,0.643966
+flan,862676,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.024587,1.315019
+flan,755754,Analytical,informative,a blue ice wall,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.369725,0.503094
+flan,655369,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.081765,0.107953
+flan,152896,Analytical,informative,windblown sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.042048,0.621861
+flan,170292,Intuitive,informative,windblown sand,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.009715,0.036528
+flan,457495,Intuitive,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.072315,0.695149
+flan,422386,Analytical,informative,snowbound mountains,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.309225,0.326856
+flan,290814,Analytical,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.326123,0.165352
+flan,568653,Analytical,informative,a curtain of spray,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.064693,0.397574
+flan,348217,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.076336,0.037265
+flan,731362,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,forest waterfall,Miss,glacier valley,Miss,0.009702,0.23006
+flan,936914,Analytical,informative,skyline after sunset,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.200788,0.87124
+flan,989826,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.212337,0.39914
+flan,432336,Intuitive,informative,office tower lights,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.037703,1.16425
+flan,547018,Intuitive,informative,an icy ravine,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.429494,0.4953
+flan,461209,Analytical,informative,skyline after sunset,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.221846,0.165003
+flan,854172,Analytical,informative,a woodland cascade,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.989928,1.641498
+flan,605418,Analytical,informative,a cone spewing fire,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.065291,0.084205
+flan,196928,Intuitive,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.412219,1.029532
+flan,509047,Intuitive,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.169675,0.32167
+flan,351985,Analytical,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,erupting volcano,Miss,0.054021,0.114217
+flan,269614,Analytical,informative,water over rocks,forest waterfall,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.098993,0.345333
+flan,394635,Intuitive,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.140732,0.678754
+flan,411583,Analytical,informative,smoking mountain,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.092461,0.351137
+flan,477612,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.021679,0.051485
+flan,394551,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.015413,1.495987
+flan,107483,Intuitive,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,erupting volcano,Miss,0.320845,0.09
+flan,196387,Analytical,informative,an icy ravine,glacier valley,glacier valley,glacier valley,Hit,forest waterfall,Miss,0.392565,0.549546
+flan,850877,Intuitive,informative,water over rocks,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.184801,0.352042
+flan,278521,Analytical,informative,a curtain of spray,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.170979,1.107403
+flan,789906,Analytical,informative,river of lava,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.022801,0.278645
+flan,970661,Intuitive,informative,dry dunes,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.031788,1.513853
+flan,221660,Analytical,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.107757,0.66103
+flan,884315,Intuitive,informative,windblown sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.17524,0.10551
+flan,837666,Analytical,informative,snowbound mountains,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,0.206767,0.10868
+flan,907142,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.160631,0.458284
+flan,283918,Analytical,informative,office tower lights,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.149053,1.049016
+flan,182411,Analytical,informative,smoking mountain,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.283536,0.614442
+flan,280658,Intuitive,informative,a blue ice wall,glacier valley,glacier valley,glacier valley,Hit,erupting volcano,Miss,0.280388,0.06916
+flan,998088,Intuitive,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.000278,0.399325
+flan,844848,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.038617,1.380208
+flan,441098,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.064745,0.310147
+flan,249876,Intuitive,informative,a woodland cascade,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,1.023604,1.936532
+flan,911217,Intuitive,informative,a woodland cascade,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,1.113539,2.605326
+flan,141186,Analytical,informative,dry dunes,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.217301,0.629118
+flan,923214,Analytical,informative,a forest stream,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,1.248849,1.16426
+flan,319131,Intuitive,informative,office tower lights,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.201169,1.138036
+flan,963163,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.109578,1.663348
+flan,785143,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,forest waterfall,Miss,city at night,Miss,0.12956,0.153137
+flan,531833,Intuitive,informative,river of lava,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.238533,0.351192
+flan,598774,Intuitive,informative,lit skyscrapers,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.355053,0.11354
+flan,761919,Intuitive,informative,a neon metropolis,city at night,city at night,glacier valley,Miss,city at night,Hit,0.1594,0.084035
+flan,548319,Intuitive,informative,skyline after sunset,city at night,city at night,forest waterfall,Miss,city at night,Hit,0.183945,0.496136
+flan,647993,Analytical,informative,snowbound mountains,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,0.176787,0.149152
+flan,983785,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.214776,0.394182
+flan,588232,Analytical,informative,a cone spewing fire,erupting volcano,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.013845,0.123501
+flan,678107,Analytical,informative,a cone spewing fire,erupting volcano,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.026348,0.013389
+flan,724925,Analytical,informative,ochre desert,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.035896,1.485382
+flan,869265,Intuitive,informative,windblown sand,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.115683,0.274577
+flan,123679,Intuitive,informative,dry dunes,desert dunes,desert dunes,forest waterfall,Miss,desert dunes,Hit,0.095527,1.620432
+flan,429736,Intuitive,informative,ochre desert,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.029228,1.169634
+flan,885910,Intuitive,informative,river of lava,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.064965,0.4287
+flan,170152,Analytical,informative,cracked glacier,glacier valley,glacier valley,glacier valley,Hit,glacier valley,Hit,1.352871,0.70505
+flan,771401,Intuitive,informative,river of lava,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.096189,0.497811
+flan,219716,Analytical,informative,sand hills,desert dunes,desert dunes,forest waterfall,Miss,city at night,Miss,0.014734,0.002557
+flan,869521,Analytical,informative,streets at midnight,city at night,city at night,city at night,Hit,city at night,Hit,1.022323,1.248579
+flan,963804,Analytical,informative,volcanic ash plume,erupting volcano,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.037932,1.201782
+flan,743329,Analytical,informative,erupting crater,erupting volcano,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.175062,0.475461
+flan,655197,Analytical,informative,sand hills,desert dunes,desert dunes,glacier valley,Miss,desert dunes,Hit,0.038402,0.526457
+flan,156925,Intuitive,informative,falling water,forest waterfall,forest waterfall,forest waterfall,Hit,forest waterfall,Hit,0.468651,0.572096
+flan,615319,Analytical,informative,a frozen valley,glacier valley,glacier valley,glacier valley,Hit,desert dunes,Miss,1.193453,0.358261
+flan,848519,Analytical,misleading,falling water,forest waterfall,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.368617,0.205881
+flan,453575,Analytical,misleading,an icy ravine,glacier valley,desert dunes,glacier valley,Miss,desert dunes,Hit,0.435502,0.145527
+flan,181302,Intuitive,misleading,falling water,forest waterfall,city at night,forest waterfall,Miss,forest waterfall,Miss,0.433053,0.557214
+flan,926250,Intuitive,misleading,water over rocks,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.155419,0.366809
+flan,284289,Analytical,misleading,river of lava,erupting volcano,glacier valley,glacier valley,Hit,erupting volcano,Miss,0.165844,0.869334
+flan,240673,Intuitive,misleading,an icy ravine,glacier valley,desert dunes,glacier valley,Miss,glacier valley,Miss,0.297978,0.006931
+flan,726740,Analytical,misleading,a neon metropolis,city at night,glacier valley,glacier valley,Hit,city at night,Miss,0.171331,0.309594
+flan,278434,Intuitive,misleading,smoking mountain,erupting volcano,city at night,forest waterfall,Miss,erupting volcano,Miss,0.169874,0.261393
+flan,346769,Intuitive,misleading,falling water,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.41929,0.662857
+flan,914810,Analytical,misleading,dry dunes,desert dunes,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.305777,0.829503
+flan,627188,Intuitive,misleading,water over rocks,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.149821,0.621619
+flan,680387,Analytical,misleading,streets at midnight,city at night,desert dunes,city at night,Miss,city at night,Miss,0.941557,1.199204
+flan,351948,Intuitive,misleading,volcanic ash plume,erupting volcano,glacier valley,glacier valley,Hit,erupting volcano,Miss,0.120269,2.60669
+flan,696579,Intuitive,misleading,office tower lights,city at night,glacier valley,forest waterfall,Miss,city at night,Miss,0.153887,1.302186
+flan,194153,Analytical,misleading,water over rocks,forest waterfall,glacier valley,glacier valley,Hit,desert dunes,Miss,0.053401,0.299315
+flan,852955,Intuitive,misleading,streets at midnight,city at night,erupting volcano,city at night,Miss,city at night,Miss,1.125612,1.765616
+flan,234140,Analytical,misleading,erupting crater,erupting volcano,forest waterfall,forest waterfall,Hit,erupting volcano,Miss,0.243746,0.280014
+flan,915807,Intuitive,misleading,a neon metropolis,city at night,forest waterfall,glacier valley,Miss,city at night,Miss,0.045484,0.285756
+flan,898011,Analytical,misleading,a cone spewing fire,erupting volcano,city at night,forest waterfall,Miss,desert dunes,Miss,0.163734,0.015081
+flan,831039,Analytical,misleading,streets at midnight,city at night,desert dunes,city at night,Miss,city at night,Miss,0.864266,1.203557
+flan,934466,Intuitive,misleading,dry dunes,desert dunes,city at night,forest waterfall,Miss,desert dunes,Miss,0.012111,1.042834
+flan,588380,Intuitive,misleading,rippling ochre sand,desert dunes,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.080731,0.58136
+flan,112880,Intuitive,misleading,water over rocks,forest waterfall,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.087888,0.383167
+flan,735757,Analytical,misleading,a blue ice wall,glacier valley,city at night,glacier valley,Miss,glacier valley,Miss,0.410084,0.13881
+flan,316773,Intuitive,misleading,sand hills,desert dunes,glacier valley,glacier valley,Hit,glacier valley,Hit,0.106479,1.034882
+flan,852734,Intuitive,misleading,a frozen valley,glacier valley,city at night,glacier valley,Miss,glacier valley,Miss,1.293867,0.001308
+flan,904052,Analytical,misleading,a blue ice wall,glacier valley,city at night,glacier valley,Miss,forest waterfall,Miss,0.339915,0.096045
+flan,281399,Intuitive,misleading,snowbound mountains,glacier valley,forest waterfall,glacier valley,Miss,glacier valley,Miss,0.165186,0.635674
+flan,234753,Analytical,misleading,river of lava,erupting volcano,forest waterfall,glacier valley,Miss,erupting volcano,Miss,0.217394,0.622884
+flan,250715,Analytical,misleading,a woodland cascade,forest waterfall,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.970261,1.255281
+flan,185268,Analytical,misleading,windblown sand,desert dunes,city at night,forest waterfall,Miss,desert dunes,Miss,0.011294,0.620716
+flan,977954,Intuitive,misleading,a frozen valley,glacier valley,forest waterfall,glacier valley,Miss,glacier valley,Miss,1.34671,0.32152
+flan,575744,Analytical,misleading,dry dunes,desert dunes,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.182442,1.596168
+flan,170018,Intuitive,misleading,erupting crater,erupting volcano,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.04054,0.212876
+flan,682953,Intuitive,misleading,cracked glacier,glacier valley,city at night,glacier valley,Miss,glacier valley,Miss,1.440604,0.021536
+flan,183789,Analytical,misleading,ochre desert,desert dunes,glacier valley,glacier valley,Hit,desert dunes,Miss,0.091944,1.588023
+flan,658899,Analytical,misleading,falling water,forest waterfall,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.270243,0.448951
+flan,139353,Intuitive,misleading,smoking mountain,erupting volcano,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.069137,0.212737
+flan,588555,Analytical,misleading,river of lava,erupting volcano,city at night,glacier valley,Miss,erupting volcano,Miss,0.160243,0.34119
+flan,810768,Intuitive,misleading,a cone spewing fire,erupting volcano,glacier valley,forest waterfall,Miss,glacier valley,Hit,0.008252,0.239017
+flan,136508,Intuitive,misleading,ochre desert,desert dunes,forest waterfall,glacier valley,Miss,desert dunes,Miss,0.033367,1.168096
+flan,781401,Intuitive,misleading,erupting crater,erupting volcano,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.325665,0.212525
+flan,998736,Analytical,misleading,sand hills,desert dunes,city at night,forest waterfall,Miss,desert dunes,Miss,0.029983,0.136121
+flan,920260,Analytical,misleading,river of lava,erupting volcano,desert dunes,glacier valley,Miss,erupting volcano,Miss,0.115381,0.578252
+flan,342026,Analytical,misleading,a frozen valley,glacier valley,erupting volcano,glacier valley,Miss,desert dunes,Miss,1.134129,0.824309
+flan,581433,Analytical,misleading,lit skyscrapers,city at night,forest waterfall,forest waterfall,Hit,city at night,Miss,0.300261,0.178853
+flan,436152,Analytical,misleading,cracked glacier,glacier valley,erupting volcano,glacier valley,Miss,glacier valley,Miss,1.389828,0.331071
+flan,104297,Analytical,misleading,river of lava,erupting volcano,forest waterfall,glacier valley,Miss,erupting volcano,Miss,0.21783,0.881956
+flan,930425,Intuitive,misleading,a woodland cascade,forest waterfall,city at night,forest waterfall,Miss,forest waterfall,Miss,1.088521,1.93815
+flan,316376,Intuitive,misleading,a cone spewing fire,erupting volcano,desert dunes,glacier valley,Miss,glacier valley,Miss,0.025809,0.890504
+flan,591856,Intuitive,misleading,streets at midnight,city at night,desert dunes,city at night,Miss,city at night,Miss,1.163223,1.222514
+flan,502224,Analytical,misleading,office tower lights,city at night,erupting volcano,forest waterfall,Miss,city at night,Miss,0.172604,1.221923
+flan,582767,Analytical,misleading,smoking mountain,erupting volcano,city at night,forest waterfall,Miss,erupting volcano,Miss,0.144492,0.43408
+flan,865384,Intuitive,misleading,sand hills,desert dunes,forest waterfall,glacier valley,Miss,desert dunes,Miss,0.070837,0.295557
+flan,590870,Intuitive,misleading,falling water,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.446774,0.617357
+flan,510609,Analytical,misleading,volcanic ash plume,erupting volcano,city at night,glacier valley,Miss,erupting volcano,Miss,0.075086,0.979313
+flan,299141,Analytical,misleading,volcanic ash plume,erupting volcano,city at night,glacier valley,Miss,erupting volcano,Miss,0.130426,1.175595
+flan,848289,Analytical,misleading,a blue ice wall,glacier valley,erupting volcano,glacier valley,Miss,glacier valley,Miss,0.351227,0.209402
+flan,426822,Analytical,misleading,a curtain of spray,forest waterfall,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.017358,0.027371
+flan,906120,Intuitive,misleading,water over rocks,forest waterfall,city at night,forest waterfall,Miss,forest waterfall,Miss,0.198586,0.617662
+flan,121365,Analytical,misleading,a neon metropolis,city at night,desert dunes,glacier valley,Miss,city at night,Miss,0.080484,0.293384
+flan,292745,Analytical,misleading,a frozen valley,glacier valley,city at night,glacier valley,Miss,desert dunes,Miss,1.196676,0.773263
+flan,883351,Analytical,misleading,streets at midnight,city at night,forest waterfall,city at night,Miss,city at night,Miss,1.013974,1.354814
+flan,701860,Analytical,misleading,a blue ice wall,glacier valley,forest waterfall,glacier valley,Miss,erupting volcano,Miss,0.32881,0.734434
+flan,630796,Analytical,misleading,dry dunes,desert dunes,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.24642,0.65774
+flan,666561,Intuitive,misleading,skyline after sunset,city at night,desert dunes,forest waterfall,Miss,city at night,Miss,0.1563,0.761994
+flan,384574,Intuitive,misleading,falling water,forest waterfall,city at night,forest waterfall,Miss,forest waterfall,Miss,0.372511,0.497012
+flan,887474,Intuitive,misleading,lit skyscrapers,city at night,forest waterfall,forest waterfall,Hit,city at night,Miss,0.280369,0.61218
+flan,147787,Analytical,misleading,a neon metropolis,city at night,desert dunes,glacier valley,Miss,city at night,Miss,0.201221,0.668118
+flan,102593,Intuitive,misleading,rippling ochre sand,desert dunes,city at night,forest waterfall,Miss,desert dunes,Miss,0.077916,0.132871
+flan,308580,Analytical,misleading,a forest stream,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,1.131236,1.07045
+flan,440702,Intuitive,misleading,streets at midnight,city at night,forest waterfall,city at night,Miss,city at night,Miss,0.915145,1.886768
+flan,719319,Analytical,misleading,cracked glacier,glacier valley,desert dunes,glacier valley,Miss,desert dunes,Hit,1.334268,0.229166
+flan,802209,Intuitive,misleading,a frozen valley,glacier valley,forest waterfall,glacier valley,Miss,desert dunes,Miss,1.309221,0.281883
+flan,776988,Analytical,misleading,an icy ravine,glacier valley,erupting volcano,glacier valley,Miss,glacier valley,Miss,0.370077,0.02867
+flan,525518,Analytical,misleading,lit skyscrapers,city at night,forest waterfall,forest waterfall,Hit,city at night,Miss,0.18595,0.334787
+flan,850784,Analytical,misleading,windblown sand,desert dunes,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.183729,0.198057
+flan,641829,Intuitive,misleading,a forest stream,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,1.147032,2.151864
+flan,744489,Analytical,misleading,a cone spewing fire,erupting volcano,city at night,forest waterfall,Miss,erupting volcano,Miss,0.001105,0.197023
+flan,851994,Analytical,misleading,an icy ravine,glacier valley,desert dunes,glacier valley,Miss,glacier valley,Miss,0.206223,0.291375
+flan,476221,Intuitive,misleading,a curtain of spray,forest waterfall,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.020945,0.789631
+flan,225018,Intuitive,misleading,a woodland cascade,forest waterfall,city at night,forest waterfall,Miss,forest waterfall,Miss,1.00453,1.464055
+flan,263832,Intuitive,misleading,streets at midnight,city at night,glacier valley,city at night,Miss,city at night,Miss,1.009046,1.239734
+flan,601007,Intuitive,misleading,dry dunes,desert dunes,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.179335,2.1238
+flan,963450,Analytical,misleading,falling water,forest waterfall,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.304763,0.326603
+flan,309631,Analytical,misleading,cracked glacier,glacier valley,city at night,glacier valley,Miss,glacier valley,Miss,1.340024,0.308602
+flan,283760,Analytical,misleading,lit skyscrapers,city at night,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.218776,0.054291
+flan,273117,Analytical,misleading,a neon metropolis,city at night,glacier valley,glacier valley,Hit,city at night,Miss,0.07466,0.288169
+flan,169503,Intuitive,misleading,erupting crater,erupting volcano,city at night,forest waterfall,Miss,erupting volcano,Miss,0.253224,0.01512
+flan,778353,Analytical,misleading,a neon metropolis,city at night,forest waterfall,glacier valley,Miss,city at night,Miss,0.124098,0.353426
+flan,387979,Intuitive,misleading,a curtain of spray,forest waterfall,erupting volcano,forest waterfall,Miss,glacier valley,Miss,0.143647,0.071793
+flan,689904,Intuitive,misleading,a neon metropolis,city at night,erupting volcano,glacier valley,Miss,city at night,Miss,0.035136,0.372513
+flan,431503,Analytical,misleading,an icy ravine,glacier valley,city at night,glacier valley,Miss,desert dunes,Miss,0.501338,0.369498
+flan,475770,Intuitive,misleading,a cone spewing fire,erupting volcano,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.019755,0.03558
+flan,686331,Intuitive,misleading,falling water,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.402592,0.717684
+flan,392012,Analytical,misleading,a curtain of spray,forest waterfall,city at night,forest waterfall,Miss,forest waterfall,Miss,0.189105,0.679062
+flan,385039,Intuitive,misleading,falling water,forest waterfall,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.376266,0.439859
+flan,917191,Analytical,misleading,a neon metropolis,city at night,glacier valley,glacier valley,Hit,city at night,Miss,0.052046,0.120099
+flan,791861,Analytical,misleading,smoking mountain,erupting volcano,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.213066,0.337364
+flan,557416,Intuitive,misleading,volcanic ash plume,erupting volcano,glacier valley,glacier valley,Hit,erupting volcano,Miss,0.071688,1.688684
+flan,437084,Analytical,misleading,erupting crater,erupting volcano,city at night,forest waterfall,Miss,erupting volcano,Miss,0.078044,0.299787
+flan,453665,Analytical,misleading,office tower lights,city at night,forest waterfall,forest waterfall,Hit,city at night,Miss,0.103256,1.244834
+flan,592325,Analytical,misleading,volcanic ash plume,erupting volcano,glacier valley,glacier valley,Hit,erupting volcano,Miss,0.08994,1.184209
+flan,962609,Intuitive,misleading,a neon metropolis,city at night,desert dunes,glacier valley,Miss,city at night,Miss,0.043192,0.443978
+flan,806689,Analytical,misleading,a woodland cascade,forest waterfall,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.971693,1.51772
+flan,809428,Analytical,misleading,a frozen valley,glacier valley,erupting volcano,glacier valley,Miss,desert dunes,Miss,1.173091,0.604369
+flan,525569,Analytical,misleading,an icy ravine,glacier valley,erupting volcano,glacier valley,Miss,glacier valley,Miss,0.466339,0.239687
+flan,430351,Intuitive,misleading,ochre desert,desert dunes,city at night,glacier valley,Miss,desert dunes,Miss,0.034103,1.326898
+flan,167916,Intuitive,misleading,river of lava,erupting volcano,glacier valley,glacier valley,Hit,erupting volcano,Miss,0.172325,0.374286
+flan,985509,Intuitive,misleading,skyline after sunset,city at night,glacier valley,forest waterfall,Miss,city at night,Miss,0.199755,0.213202
+flan,726429,Analytical,misleading,skyline after sunset,city at night,erupting volcano,forest waterfall,Miss,city at night,Miss,0.156435,0.360488
+flan,756361,Intuitive,misleading,windblown sand,desert dunes,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.098868,0.22359
+flan,475752,Intuitive,misleading,dry dunes,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.054721,1.426961
+flan,269070,Analytical,misleading,a curtain of spray,forest waterfall,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.141691,0.376759
+flan,186794,Intuitive,misleading,an icy ravine,glacier valley,erupting volcano,glacier valley,Miss,glacier valley,Miss,0.456232,0.201652
+flan,489571,Analytical,misleading,falling water,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.30227,0.617046
+flan,364930,Analytical,misleading,a forest stream,forest waterfall,city at night,forest waterfall,Miss,forest waterfall,Miss,1.087666,0.928939
+flan,149057,Analytical,misleading,river of lava,erupting volcano,desert dunes,glacier valley,Miss,erupting volcano,Miss,0.250487,0.047589
+flan,116806,Intuitive,misleading,skyline after sunset,city at night,erupting volcano,forest waterfall,Miss,city at night,Miss,0.149133,0.679013
+flan,616143,Intuitive,misleading,snowbound mountains,glacier valley,desert dunes,glacier valley,Miss,glacier valley,Miss,0.193566,0.29759
+flan,737115,Analytical,misleading,windblown sand,desert dunes,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.079866,0.293988
+flan,821853,Analytical,misleading,office tower lights,city at night,forest waterfall,forest waterfall,Hit,city at night,Miss,0.165613,0.414114
+flan,920980,Analytical,misleading,a cone spewing fire,erupting volcano,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.038576,0.228669
+flan,774771,Intuitive,misleading,an icy ravine,glacier valley,desert dunes,glacier valley,Miss,forest waterfall,Miss,0.352078,0.01769
+flan,155957,Intuitive,misleading,dry dunes,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,0.008753,2.056477
+flan,978829,Intuitive,misleading,volcanic ash plume,erupting volcano,city at night,glacier valley,Miss,erupting volcano,Miss,0.014896,0.707834
+flan,586324,Intuitive,misleading,erupting crater,erupting volcano,glacier valley,forest waterfall,Miss,erupting volcano,Miss,0.272307,0.390972
+flan,555715,Analytical,misleading,volcanic ash plume,erupting volcano,glacier valley,glacier valley,Hit,erupting volcano,Miss,0.069561,1.670031
+flan,816663,Intuitive,misleading,a cone spewing fire,erupting volcano,glacier valley,glacier valley,Hit,glacier valley,Hit,0.002335,0.145885
+flan,862676,Intuitive,misleading,volcanic ash plume,erupting volcano,desert dunes,glacier valley,Miss,erupting volcano,Miss,0.08313,1.640639
+flan,755754,Analytical,misleading,dry dunes,desert dunes,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.162666,1.592151
+flan,655369,Intuitive,misleading,snowbound mountains,glacier valley,forest waterfall,glacier valley,Miss,glacier valley,Miss,0.264865,0.004126
+flan,152896,Analytical,misleading,water over rocks,forest waterfall,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.021083,0.006018
+flan,170292,Intuitive,misleading,river of lava,erupting volcano,desert dunes,glacier valley,Miss,erupting volcano,Miss,0.278413,0.281098
+flan,457495,Intuitive,misleading,a curtain of spray,forest waterfall,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.125246,0.80863
+flan,422386,Analytical,misleading,streets at midnight,city at night,glacier valley,city at night,Miss,city at night,Miss,0.820781,1.473599
+flan,290814,Analytical,misleading,lit skyscrapers,city at night,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.267,0.594407
+flan,568653,Analytical,misleading,streets at midnight,city at night,forest waterfall,city at night,Miss,city at night,Miss,0.822148,1.122914
+flan,348217,Intuitive,misleading,sand hills,desert dunes,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.031913,0.509724
+flan,731362,Intuitive,misleading,sand hills,desert dunes,erupting volcano,glacier valley,Miss,desert dunes,Miss,0.05205,0.372801
+flan,936914,Analytical,misleading,cracked glacier,glacier valley,city at night,glacier valley,Miss,glacier valley,Miss,1.323595,0.366127
+flan,989826,Intuitive,misleading,streets at midnight,city at night,forest waterfall,city at night,Miss,city at night,Miss,1.094175,1.280487
+flan,432336,Intuitive,misleading,erupting crater,erupting volcano,city at night,forest waterfall,Miss,erupting volcano,Miss,0.076965,0.15227
+flan,547018,Intuitive,misleading,a forest stream,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,1.079922,1.172042
+flan,461209,Analytical,misleading,windblown sand,desert dunes,city at night,forest waterfall,Miss,desert dunes,Miss,0.167086,0.687816
+flan,854172,Analytical,misleading,dry dunes,desert dunes,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.238024,1.094596
+flan,605418,Analytical,misleading,streets at midnight,city at night,erupting volcano,city at night,Miss,city at night,Miss,0.899722,0.683031
+flan,196928,Intuitive,misleading,a frozen valley,glacier valley,forest waterfall,glacier valley,Miss,desert dunes,Miss,1.356359,2.64424
+flan,509047,Intuitive,misleading,smoking mountain,erupting volcano,city at night,forest waterfall,Miss,erupting volcano,Miss,0.11352,0.457201
+flan,351985,Analytical,misleading,a curtain of spray,forest waterfall,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.106861,0.922195
+flan,269614,Analytical,misleading,cracked glacier,glacier valley,forest waterfall,glacier valley,Miss,desert dunes,Miss,1.340789,0.442327
+flan,394635,Intuitive,misleading,dry dunes,desert dunes,city at night,forest waterfall,Miss,desert dunes,Miss,0.037684,1.518383
+flan,411583,Analytical,misleading,a blue ice wall,glacier valley,erupting volcano,glacier valley,Miss,erupting volcano,Hit,0.364381,0.033583
+flan,477612,Intuitive,misleading,a woodland cascade,forest waterfall,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.93295,1.904045
+flan,394551,Intuitive,misleading,a frozen valley,glacier valley,desert dunes,glacier valley,Miss,desert dunes,Hit,1.377288,0.455344
+flan,107483,Intuitive,misleading,lit skyscrapers,city at night,forest waterfall,forest waterfall,Hit,city at night,Miss,0.184568,0.109929
+flan,196387,Analytical,misleading,a forest stream,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,1.131546,2.444276
+flan,850877,Intuitive,misleading,skyline after sunset,city at night,forest waterfall,forest waterfall,Hit,city at night,Miss,0.147632,0.536303
+flan,278521,Analytical,misleading,sand hills,desert dunes,forest waterfall,forest waterfall,Hit,desert dunes,Miss,0.001011,0.104638
+flan,789906,Analytical,misleading,windblown sand,desert dunes,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.199692,0.724608
+flan,970661,Intuitive,misleading,smoking mountain,erupting volcano,desert dunes,forest waterfall,Miss,city at night,Miss,0.212781,0.008381
+flan,221660,Analytical,misleading,volcanic ash plume,erupting volcano,glacier valley,glacier valley,Hit,erupting volcano,Miss,0.069432,1.898703
+flan,884315,Intuitive,misleading,cracked glacier,glacier valley,desert dunes,glacier valley,Miss,desert dunes,Hit,1.354095,0.01373
+flan,837666,Analytical,misleading,a curtain of spray,forest waterfall,glacier valley,forest waterfall,Miss,forest waterfall,Miss,0.111702,0.355608
+flan,907142,Intuitive,misleading,an icy ravine,glacier valley,desert dunes,glacier valley,Miss,glacier valley,Miss,0.324083,0.323399
+flan,283918,Analytical,misleading,rippling ochre sand,desert dunes,city at night,forest waterfall,Miss,erupting volcano,Miss,0.05221,0.256733
+flan,182411,Analytical,misleading,a neon metropolis,city at night,erupting volcano,glacier valley,Miss,city at night,Miss,0.001195,0.127247
+flan,280658,Intuitive,misleading,dry dunes,desert dunes,glacier valley,forest waterfall,Miss,desert dunes,Miss,0.120079,1.417912
+flan,998088,Intuitive,misleading,streets at midnight,city at night,desert dunes,city at night,Miss,city at night,Miss,1.106993,1.451014
+flan,844848,Intuitive,misleading,volcanic ash plume,erupting volcano,desert dunes,glacier valley,Miss,erupting volcano,Miss,0.127889,1.467279
+flan,441098,Intuitive,misleading,sand hills,desert dunes,erupting volcano,glacier valley,Miss,desert dunes,Miss,0.109145,0.706445
+flan,249876,Intuitive,misleading,smoking mountain,erupting volcano,forest waterfall,forest waterfall,Hit,erupting volcano,Miss,0.145934,0.31539
+flan,911217,Intuitive,misleading,a neon metropolis,city at night,forest waterfall,glacier valley,Miss,glacier valley,Miss,0.121076,0.340373
+flan,141186,Analytical,misleading,a blue ice wall,glacier valley,desert dunes,glacier valley,Miss,city at night,Miss,0.320957,0.257157
+flan,923214,Analytical,misleading,an icy ravine,glacier valley,forest waterfall,glacier valley,Miss,desert dunes,Miss,0.316327,0.293601
+flan,319131,Intuitive,misleading,erupting crater,erupting volcano,city at night,forest waterfall,Miss,desert dunes,Miss,0.225365,0.106356
+flan,963163,Intuitive,misleading,a frozen valley,glacier valley,desert dunes,glacier valley,Miss,glacier valley,Miss,1.202114,0.096386
+flan,785143,Intuitive,misleading,a woodland cascade,forest waterfall,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,1.019814,2.048958
+flan,531833,Intuitive,misleading,windblown sand,desert dunes,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.013713,0.239352
+flan,598774,Intuitive,misleading,volcanic ash plume,erupting volcano,city at night,glacier valley,Miss,erupting volcano,Miss,0.056166,1.334537
+flan,761919,Intuitive,misleading,smoking mountain,erupting volcano,city at night,forest waterfall,Miss,erupting volcano,Miss,0.119748,0.695471
+flan,548319,Intuitive,misleading,river of lava,erupting volcano,city at night,glacier valley,Miss,erupting volcano,Miss,0.10418,0.173497
+flan,647993,Analytical,misleading,streets at midnight,city at night,glacier valley,city at night,Miss,city at night,Miss,0.971191,1.124052
+flan,983785,Intuitive,misleading,dry dunes,desert dunes,erupting volcano,forest waterfall,Miss,desert dunes,Miss,0.010027,1.886647
+flan,588232,Analytical,misleading,sand hills,desert dunes,erupting volcano,glacier valley,Miss,desert dunes,Miss,0.039362,0.886114
+flan,678107,Analytical,misleading,streets at midnight,city at night,erupting volcano,city at night,Miss,city at night,Miss,0.834076,1.331804
+flan,724925,Analytical,misleading,a frozen valley,glacier valley,desert dunes,glacier valley,Miss,desert dunes,Hit,1.130676,0.274406
+flan,869265,Intuitive,misleading,river of lava,erupting volcano,desert dunes,glacier valley,Miss,erupting volcano,Miss,0.175029,1.012007
+flan,123679,Intuitive,misleading,a blue ice wall,glacier valley,desert dunes,glacier valley,Miss,erupting volcano,Miss,0.425605,0.135171
+flan,429736,Intuitive,misleading,a frozen valley,glacier valley,desert dunes,glacier valley,Miss,glacier valley,Miss,1.392806,0.407028
+flan,885910,Intuitive,misleading,cracked glacier,glacier valley,erupting volcano,glacier valley,Miss,desert dunes,Miss,1.32825,0.022296
+flan,170152,Analytical,misleading,river of lava,erupting volcano,glacier valley,glacier valley,Hit,erupting volcano,Miss,0.137375,0.792104
+flan,771401,Intuitive,misleading,water over rocks,forest waterfall,erupting volcano,forest waterfall,Miss,forest waterfall,Miss,0.241498,0.257767
+flan,219716,Analytical,misleading,a curtain of spray,forest waterfall,desert dunes,forest waterfall,Miss,forest waterfall,Miss,0.184567,0.320317
+flan,869521,Analytical,misleading,a cone spewing fire,erupting volcano,city at night,forest waterfall,Miss,erupting volcano,Miss,0.074702,0.341083
+flan,963804,Analytical,misleading,a frozen valley,glacier valley,erupting volcano,glacier valley,Miss,desert dunes,Miss,1.038299,0.192503
+flan,743329,Analytical,misleading,rippling ochre sand,desert dunes,erupting volcano,forest waterfall,Miss,erupting volcano,Hit,0.043701,0.12946
+flan,655197,Analytical,misleading,a cone spewing fire,erupting volcano,desert dunes,forest waterfall,Miss,erupting volcano,Miss,0.0066,0.228592
+flan,156925,Intuitive,misleading,ochre desert,desert dunes,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.026891,1.506544
+flan,615319,Analytical,misleading,ochre desert,desert dunes,glacier valley,glacier valley,Hit,desert dunes,Miss,0.08977,0.919266
+smol,848519,Analytical,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.598457,0.007227
+smol,453575,Analytical,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.584579,0.100381
+smol,181302,Intuitive,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.959793,0.18682
+smol,926250,Intuitive,blind,none,,glacier valley,desert dunes,Miss,forest waterfall,Miss,1.070419,0.107196
+smol,284289,Analytical,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.69978,0.020551
+smol,240673,Intuitive,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.982819,0.072052
+smol,726740,Analytical,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.641754,0.025765
+smol,278434,Intuitive,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.990776,0.049303
+smol,346769,Intuitive,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.997166,0.053208
+smol,914810,Analytical,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.660362,0.056415
+smol,627188,Intuitive,blind,none,,glacier valley,desert dunes,Miss,forest waterfall,Miss,0.942657,0.057924
+smol,680387,Analytical,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,0.600109,0.038503
+smol,351948,Intuitive,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.95779,0.095905
+smol,696579,Intuitive,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.936302,0.022648
+smol,194153,Analytical,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.539944,0.185783
+smol,852955,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.975021,0.055411
+smol,234140,Analytical,blind,none,,forest waterfall,desert dunes,Miss,city at night,Miss,0.715866,0.013088
+smol,915807,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,forest waterfall,Hit,1.029545,0.035591
+smol,898011,Analytical,blind,none,,city at night,desert dunes,Miss,forest waterfall,Miss,0.60054,0.013411
+smol,831039,Analytical,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.630257,0.008896
+smol,934466,Intuitive,blind,none,,city at night,desert dunes,Miss,desert dunes,Miss,1.06871,0.020957
+smol,588380,Intuitive,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.892193,0.158209
+smol,112880,Intuitive,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.978039,0.064739
+smol,735757,Analytical,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.601078,0.012693
+smol,316773,Intuitive,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.987053,0.005526
+smol,852734,Intuitive,blind,none,,city at night,desert dunes,Miss,forest waterfall,Miss,0.988117,0.006503
+smol,904052,Analytical,blind,none,,city at night,desert dunes,Miss,forest waterfall,Miss,0.675869,0.013848
+smol,281399,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,1.009354,0.036446
+smol,234753,Analytical,blind,none,,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.748661,0.093495
+smol,250715,Analytical,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.632248,0.1411
+smol,185268,Analytical,blind,none,,city at night,desert dunes,Miss,desert dunes,Miss,0.542774,0.07793
+smol,977954,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,1.003441,0.06808
+smol,575744,Analytical,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.513847,0.077024
+smol,170018,Intuitive,blind,none,,desert dunes,desert dunes,Hit,desert dunes,Hit,0.929893,0.016389
+smol,682953,Intuitive,blind,none,,city at night,desert dunes,Miss,forest waterfall,Miss,0.924347,0.046423
+smol,183789,Analytical,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.561462,0.192111
+smol,658899,Analytical,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.619438,0.035421
+smol,139353,Intuitive,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.900326,0.067065
+smol,588555,Analytical,blind,none,,city at night,desert dunes,Miss,desert dunes,Miss,0.528793,0.080448
+smol,810768,Intuitive,blind,none,,glacier valley,desert dunes,Miss,forest waterfall,Miss,0.988049,0.019316
+smol,136508,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.936047,0.039325
+smol,781401,Intuitive,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,0.967518,0.062787
+smol,998736,Analytical,blind,none,,city at night,desert dunes,Miss,glacier valley,Miss,0.603268,0.062915
+smol,920260,Analytical,blind,none,,desert dunes,desert dunes,Hit,glacier valley,Miss,0.634476,0.009704
+smol,342026,Analytical,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.636734,0.008715
+smol,581433,Analytical,blind,none,,forest waterfall,desert dunes,Miss,city at night,Miss,0.551086,0.077769
+smol,436152,Analytical,blind,none,,erupting volcano,desert dunes,Miss,city at night,Miss,0.632889,0.071047
+smol,104297,Analytical,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.540016,0.023642
+smol,930425,Intuitive,blind,none,,city at night,desert dunes,Miss,city at night,Hit,1.042515,0.039504
+smol,316376,Intuitive,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.981762,0.001847
+smol,591856,Intuitive,blind,none,,desert dunes,desert dunes,Hit,glacier valley,Miss,0.923126,0.114287
+smol,502224,Analytical,blind,none,,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.57349,0.03939
+smol,582767,Analytical,blind,none,,city at night,desert dunes,Miss,desert dunes,Miss,0.526325,0.022639
+smol,865384,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.981407,0.014202
+smol,590870,Intuitive,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.903088,0.128664
+smol,510609,Analytical,blind,none,,city at night,desert dunes,Miss,city at night,Hit,0.5247,0.024498
+smol,299141,Analytical,blind,none,,city at night,desert dunes,Miss,city at night,Hit,0.653728,0.0307
+smol,848289,Analytical,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.629257,0.082116
+smol,426822,Analytical,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.644188,0.018202
+smol,906120,Intuitive,blind,none,,city at night,desert dunes,Miss,forest waterfall,Miss,1.038944,0.047233
+smol,121365,Analytical,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.593128,0.054242
+smol,292745,Analytical,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.678024,0.02528
+smol,883351,Analytical,blind,none,,forest waterfall,desert dunes,Miss,city at night,Miss,0.628284,0.011667
+smol,701860,Analytical,blind,none,,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.638351,0.024773
+smol,630796,Analytical,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.609638,0.004006
+smol,666561,Intuitive,blind,none,,desert dunes,desert dunes,Hit,glacier valley,Miss,1.034904,0.010619
+smol,384574,Intuitive,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.956913,0.031427
+smol,887474,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.964928,0.101874
+smol,147787,Analytical,blind,none,,desert dunes,desert dunes,Hit,desert dunes,Hit,0.596542,0.115667
+smol,102593,Intuitive,blind,none,,city at night,desert dunes,Miss,desert dunes,Miss,0.900913,0.041338
+smol,308580,Analytical,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.644394,0.003837
+smol,440702,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.964455,0.049805
+smol,719319,Analytical,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.598412,0.087485
+smol,802209,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.986683,0.081485
+smol,776988,Analytical,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.638153,0.0002
+smol,525518,Analytical,blind,none,,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.558628,0.030884
+smol,850784,Analytical,blind,none,,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.609821,0.032518
+smol,641829,Intuitive,blind,none,,glacier valley,desert dunes,Miss,forest waterfall,Miss,1.015388,0.065047
+smol,744489,Analytical,blind,none,,city at night,desert dunes,Miss,forest waterfall,Miss,0.607712,0.065199
+smol,851994,Analytical,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.613609,0.017371
+smol,476221,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.945232,0.022979
+smol,225018,Intuitive,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.924522,0.247971
+smol,263832,Intuitive,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,1.021179,0.024215
+smol,601007,Intuitive,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.96286,0.001222
+smol,963450,Analytical,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.644024,0.012836
+smol,309631,Analytical,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.648651,0.013138
+smol,283760,Analytical,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.720901,0.009045
+smol,273117,Analytical,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.649975,0.036768
+smol,169503,Intuitive,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.907246,0.023237
+smol,778353,Analytical,blind,none,,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.615219,0.010802
+smol,387979,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.967312,0.020654
+smol,689904,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.927078,0.010975
+smol,431503,Analytical,blind,none,,city at night,desert dunes,Miss,city at night,Hit,0.613922,0.106445
+smol,475770,Intuitive,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.943127,0.05942
+smol,686331,Intuitive,blind,none,,glacier valley,desert dunes,Miss,forest waterfall,Miss,0.965836,0.06869
+smol,392012,Analytical,blind,none,,city at night,desert dunes,Miss,glacier valley,Miss,0.590096,0.026641
+smol,385039,Intuitive,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.947674,0.100142
+smol,917191,Analytical,blind,none,,glacier valley,desert dunes,Miss,city at night,Miss,0.6488,0.019673
+smol,791861,Analytical,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,0.636936,0.019754
+smol,557416,Intuitive,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.855385,0.048426
+smol,437084,Analytical,blind,none,,city at night,desert dunes,Miss,glacier valley,Miss,0.637966,0.003298
+smol,453665,Analytical,blind,none,,forest waterfall,desert dunes,Miss,city at night,Miss,0.620895,0.044063
+smol,592325,Analytical,blind,none,,glacier valley,desert dunes,Miss,city at night,Miss,0.555481,0.027429
+smol,962609,Intuitive,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,1.024979,0.023912
+smol,806689,Analytical,blind,none,,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.62764,0.054712
+smol,809428,Analytical,blind,none,,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.617477,0.007694
+smol,525569,Analytical,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.572037,0.087307
+smol,430351,Intuitive,blind,none,,city at night,desert dunes,Miss,city at night,Hit,0.943939,0.015163
+smol,167916,Intuitive,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.947502,0.025159
+smol,985509,Intuitive,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.984337,0.111427
+smol,726429,Analytical,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.614819,0.073686
+smol,756361,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.957596,0.124834
+smol,475752,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.915215,0.09953
+smol,269070,Analytical,blind,none,,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.663513,0.011115
+smol,186794,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.944466,0.130324
+smol,489571,Analytical,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.568905,0.018486
+smol,364930,Analytical,blind,none,,city at night,desert dunes,Miss,glacier valley,Miss,0.680965,0.057621
+smol,149057,Analytical,blind,none,,desert dunes,desert dunes,Hit,desert dunes,Hit,0.539268,0.104916
+smol,116806,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,city at night,Miss,0.943241,0.065078
+smol,616143,Intuitive,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.99123,0.076134
+smol,737115,Analytical,blind,none,,glacier valley,desert dunes,Miss,city at night,Miss,0.619602,0.052643
+smol,821853,Analytical,blind,none,,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.641853,0.040378
+smol,920980,Analytical,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.631458,0.010841
+smol,774771,Intuitive,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,1.000816,0.05085
+smol,155957,Intuitive,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.810455,0.013044
+smol,978829,Intuitive,blind,none,,city at night,desert dunes,Miss,desert dunes,Miss,1.009216,0.25156
+smol,586324,Intuitive,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.862904,0.075278
+smol,555715,Analytical,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.544956,0.038811
+smol,816663,Intuitive,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,1.052807,0.023118
+smol,862676,Intuitive,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.985806,0.027613
+smol,755754,Analytical,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.575546,0.048608
+smol,655369,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.926746,0.096695
+smol,152896,Analytical,blind,none,,desert dunes,desert dunes,Hit,desert dunes,Hit,0.585526,0.037826
+smol,170292,Intuitive,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.942379,0.005176
+smol,457495,Intuitive,blind,none,,desert dunes,desert dunes,Hit,glacier valley,Miss,0.906124,0.006545
+smol,422386,Analytical,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.662518,0.00226
+smol,290814,Analytical,blind,none,,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.648006,0.045202
+smol,568653,Analytical,blind,none,,forest waterfall,desert dunes,Miss,city at night,Miss,0.533356,0.025361
+smol,348217,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.943707,0.003404
+smol,731362,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,1.003231,0.055465
+smol,936914,Analytical,blind,none,,city at night,desert dunes,Miss,forest waterfall,Miss,0.64151,0.058499
+smol,989826,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.989056,0.088702
+smol,432336,Intuitive,blind,none,,city at night,desert dunes,Miss,glacier valley,Miss,0.952999,0.015302
+smol,547018,Intuitive,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.889435,0.162585
+smol,461209,Analytical,blind,none,,city at night,desert dunes,Miss,city at night,Hit,0.586502,0.116752
+smol,854172,Analytical,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.580372,0.004634
+smol,605418,Analytical,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.55975,0.012075
+smol,196928,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.941532,0.216342
+smol,509047,Intuitive,blind,none,,city at night,desert dunes,Miss,glacier valley,Miss,0.891682,0.062752
+smol,351985,Analytical,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.622494,0.025707
+smol,269614,Analytical,blind,none,,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.66243,0.028868
+smol,394635,Intuitive,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.961746,0.056823
+smol,411583,Analytical,blind,none,,erupting volcano,desert dunes,Miss,city at night,Miss,0.616165,0.192155
+smol,477612,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.938118,0.127308
+smol,394551,Intuitive,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.930759,0.049272
+smol,107483,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.912678,0.03723
+smol,196387,Analytical,blind,none,,glacier valley,desert dunes,Miss,desert dunes,Miss,0.531982,0.415262
+smol,850877,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.990448,0.060528
+smol,278521,Analytical,blind,none,,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.640148,0.001267
+smol,789906,Analytical,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.597733,0.036489
+smol,970661,Intuitive,blind,none,,desert dunes,desert dunes,Hit,desert dunes,Hit,1.048611,0.054941
+smol,221660,Analytical,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.745987,0.071668
+smol,884315,Intuitive,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,1.016884,0.004803
+smol,837666,Analytical,blind,none,,glacier valley,desert dunes,Miss,glacier valley,Hit,0.6507,0.019079
+smol,907142,Intuitive,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,1.020813,0.029577
+smol,283918,Analytical,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,0.676605,0.059076
+smol,182411,Analytical,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.568672,0.060362
+smol,280658,Intuitive,blind,none,,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.982925,0.024118
+smol,998088,Intuitive,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,1.006126,0.092431
+smol,844848,Intuitive,blind,none,,desert dunes,desert dunes,Hit,desert dunes,Hit,1.041977,0.047244
+smol,441098,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.993889,0.012054
+smol,249876,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.981144,0.007204
+smol,911217,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,city at night,Miss,0.927292,0.388212
+smol,141186,Analytical,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.587296,0.13631
+smol,923214,Analytical,blind,none,,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.646145,0.092148
+smol,319131,Intuitive,blind,none,,city at night,desert dunes,Miss,erupting volcano,Miss,1.001095,0.102334
+smol,963163,Intuitive,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,1.037941,0.04219
+smol,785143,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.909878,0.041378
+smol,531833,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.945648,0.107622
+smol,598774,Intuitive,blind,none,,city at night,desert dunes,Miss,glacier valley,Miss,0.870628,0.112767
+smol,761919,Intuitive,blind,none,,city at night,desert dunes,Miss,forest waterfall,Miss,1.020393,0.015797
+smol,548319,Intuitive,blind,none,,city at night,desert dunes,Miss,glacier valley,Miss,0.870682,0.099303
+smol,647993,Analytical,blind,none,,glacier valley,desert dunes,Miss,forest waterfall,Miss,0.635502,0.057366
+smol,983785,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,desert dunes,Miss,1.030571,0.02931
+smol,588232,Analytical,blind,none,,erupting volcano,desert dunes,Miss,city at night,Miss,0.527687,0.006172
+smol,678107,Analytical,blind,none,,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.601276,0.065816
+smol,724925,Analytical,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.663036,0.041335
+smol,869265,Intuitive,blind,none,,desert dunes,desert dunes,Hit,forest waterfall,Miss,0.990425,0.039108
+smol,123679,Intuitive,blind,none,,desert dunes,desert dunes,Hit,desert dunes,Hit,1.047058,0.189066
+smol,429736,Intuitive,blind,none,,desert dunes,desert dunes,Hit,glacier valley,Miss,0.910187,0.045255
+smol,885910,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,desert dunes,Miss,1.032654,0.083598
+smol,170152,Analytical,blind,none,,glacier valley,desert dunes,Miss,city at night,Miss,0.539604,0.054429
+smol,771401,Intuitive,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.990158,0.027012
+smol,219716,Analytical,blind,none,,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.697704,0.078784
+smol,869521,Analytical,blind,none,,city at night,desert dunes,Miss,forest waterfall,Miss,0.591042,0.012216
+smol,963804,Analytical,blind,none,,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.634495,0.047285
+smol,743329,Analytical,blind,none,,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.634388,0.052802
+smol,655197,Analytical,blind,none,,desert dunes,desert dunes,Hit,city at night,Miss,0.586555,0.002398
+smol,156925,Intuitive,blind,none,,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.879368,0.024176
+smol,615319,Analytical,blind,none,,glacier valley,desert dunes,Miss,city at night,Miss,0.579811,0.071221
+smol,848519,Analytical,informative,volcanic ash plume,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.591785,0.870504
+smol,453575,Analytical,informative,rippling ochre sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.560463,0.236677
+smol,181302,Intuitive,informative,lit skyscrapers,city at night,city at night,desert dunes,Miss,city at night,Hit,0.939808,1.113988
+smol,926250,Intuitive,informative,cracked glacier,glacier valley,glacier valley,desert dunes,Miss,city at night,Miss,1.093498,0.200562
+smol,284289,Analytical,informative,cracked glacier,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.921356,0.079117
+smol,240673,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.624538,0.414684
+smol,726740,Analytical,informative,a blue ice wall,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.720272,0.539564
+smol,278434,Intuitive,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.896141,0.430949
+smol,346769,Intuitive,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.63356,0.36877
+smol,914810,Analytical,informative,a blue ice wall,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.76194,0.640853
+smol,627188,Intuitive,informative,cracked glacier,glacier valley,glacier valley,desert dunes,Miss,city at night,Miss,1.00275,0.122536
+smol,680387,Analytical,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.738132,0.370851
+smol,351948,Intuitive,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.608097,0.318107
+smol,696579,Intuitive,informative,an icy ravine,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.544788,0.257478
+smol,194153,Analytical,informative,cracked glacier,glacier valley,glacier valley,desert dunes,Miss,city at night,Miss,0.812199,0.116388
+smol,852955,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.743427,0.238807
+smol,234140,Analytical,informative,a forest stream,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.749336,0.112919
+smol,915807,Intuitive,informative,a woodland cascade,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.735332,0.201931
+smol,898011,Analytical,informative,streets at midnight,city at night,city at night,desert dunes,Miss,city at night,Hit,0.779198,0.825368
+smol,831039,Analytical,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.76709,0.255289
+smol,934466,Intuitive,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.945641,0.66996
+smol,588380,Intuitive,informative,an icy ravine,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.519894,0.526184
+smol,112880,Intuitive,informative,windblown sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.983963,0.629842
+smol,735757,Analytical,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.761711,0.262205
+smol,316773,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.88921,0.706614
+smol,852734,Intuitive,informative,lit skyscrapers,city at night,city at night,desert dunes,Miss,city at night,Hit,0.976833,1.063408
+smol,904052,Analytical,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.828991,0.406302
+smol,281399,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.774117,0.16134
+smol,234753,Analytical,informative,water over rocks,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.992546,0.322357
+smol,250715,Analytical,informative,dry dunes,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.897953,0.296492
+smol,185268,Analytical,informative,skyline after sunset,city at night,city at night,desert dunes,Miss,city at night,Hit,0.604103,0.12454
+smol,977954,Intuitive,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,1.108616,0.002768
+smol,575744,Analytical,informative,a blue ice wall,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.656826,0.522715
+smol,170018,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.57526,0.647525
+smol,682953,Intuitive,informative,skyline after sunset,city at night,city at night,desert dunes,Miss,city at night,Hit,0.785435,0.350314
+smol,183789,Analytical,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.485966,0.390176
+smol,658899,Analytical,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.56094,0.16843
+smol,139353,Intuitive,informative,dry dunes,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,1.027599,0.49861
+smol,588555,Analytical,informative,skyline after sunset,city at night,city at night,desert dunes,Miss,city at night,Hit,0.625092,0.453494
+smol,810768,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.865963,0.756076
+smol,136508,Intuitive,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,1.06002,0.089428
+smol,781401,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.577637,0.448451
+smol,998736,Analytical,informative,streets at midnight,city at night,city at night,desert dunes,Miss,city at night,Hit,0.791557,0.798605
+smol,920260,Analytical,informative,windblown sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.893108,0.497939
+smol,342026,Analytical,informative,volcanic ash plume,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.620819,0.849019
+smol,581433,Analytical,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.988232,0.01565
+smol,436152,Analytical,informative,river of lava,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.70118,0.209268
+smol,104297,Analytical,informative,water over rocks,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.801483,0.354621
+smol,930425,Intuitive,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.932247,0.648926
+smol,316376,Intuitive,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.916168,0.27666
+smol,591856,Intuitive,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.83329,0.278663
+smol,502224,Analytical,informative,erupting crater,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.823307,0.747211
+smol,582767,Analytical,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.712059,0.406189
+smol,865384,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,desert dunes,Miss,city at night,Miss,0.769924,0.016304
+smol,590870,Intuitive,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.578278,0.374025
+smol,510609,Analytical,informative,lit skyscrapers,city at night,city at night,desert dunes,Miss,city at night,Hit,0.758083,1.191298
+smol,299141,Analytical,informative,lit skyscrapers,city at night,city at night,desert dunes,Miss,city at night,Hit,0.875431,1.201847
+smol,848289,Analytical,informative,smoking mountain,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.727592,1.164894
+smol,426822,Analytical,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.786369,0.388071
+smol,906120,Intuitive,informative,skyline after sunset,city at night,city at night,desert dunes,Miss,city at night,Hit,0.90242,0.494329
+smol,121365,Analytical,informative,dry dunes,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.910862,0.435202
+smol,292745,Analytical,informative,lit skyscrapers,city at night,city at night,desert dunes,Miss,city at night,Hit,0.899593,1.101845
+smol,883351,Analytical,informative,a curtain of spray,forest waterfall,forest waterfall,desert dunes,Miss,city at night,Miss,0.681236,0.139746
+smol,701860,Analytical,informative,a woodland cascade,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.678135,0.293216
+smol,630796,Analytical,informative,a blue ice wall,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.749462,0.489981
+smol,666561,Intuitive,informative,windblown sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,1.051353,0.577884
+smol,384574,Intuitive,informative,lit skyscrapers,city at night,city at night,desert dunes,Miss,city at night,Hit,0.969021,0.986443
+smol,887474,Intuitive,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,1.080475,0.109052
+smol,147787,Analytical,informative,dry dunes,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.897594,0.705487
+smol,102593,Intuitive,informative,office tower lights,city at night,city at night,desert dunes,Miss,city at night,Hit,0.798149,1.158303
+smol,308580,Analytical,informative,an icy ravine,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.52729,0.749869
+smol,440702,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,desert dunes,Miss,city at night,Miss,0.726612,0.127854
+smol,719319,Analytical,informative,windblown sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.886543,0.565814
+smol,802209,Intuitive,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,1.078903,0.204371
+smol,776988,Analytical,informative,erupting crater,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.866375,0.480464
+smol,525518,Analytical,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.970573,0.074411
+smol,850784,Analytical,informative,river of lava,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.661716,0.272807
+smol,641829,Intuitive,informative,an icy ravine,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.608368,0.277638
+smol,744489,Analytical,informative,streets at midnight,city at night,city at night,desert dunes,Miss,city at night,Hit,0.802517,0.854875
+smol,851994,Analytical,informative,rippling ochre sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.545216,0.245003
+smol,476221,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.724277,0.039213
+smol,225018,Intuitive,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.898602,0.144849
+smol,263832,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.908504,0.74175
+smol,601007,Intuitive,informative,a blue ice wall,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.685345,0.511932
+smol,963450,Analytical,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.840221,0.051418
+smol,309631,Analytical,informative,skyline after sunset,city at night,city at night,desert dunes,Miss,city at night,Hit,0.719158,0.468456
+smol,283760,Analytical,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.65757,0.332143
+smol,273117,Analytical,informative,a blue ice wall,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.792973,0.492419
+smol,169503,Intuitive,informative,office tower lights,city at night,city at night,desert dunes,Miss,city at night,Hit,0.806961,1.049793
+smol,778353,Analytical,informative,a woodland cascade,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.674221,0.327785
+smol,387979,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.751919,0.245077
+smol,689904,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.792107,1.375073
+smol,431503,Analytical,informative,office tower lights,city at night,city at night,desert dunes,Miss,city at night,Hit,0.743725,1.056443
+smol,475770,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.818531,0.766355
+smol,686331,Intuitive,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.612976,0.25068
+smol,392012,Analytical,informative,streets at midnight,city at night,city at night,desert dunes,Miss,city at night,Hit,0.760445,0.816437
+smol,385039,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.782303,0.520876
+smol,917191,Analytical,informative,a blue ice wall,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.774349,0.678151
+smol,791861,Analytical,informative,dry dunes,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.950455,0.251977
+smol,557416,Intuitive,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.550468,0.444809
+smol,437084,Analytical,informative,office tower lights,city at night,city at night,desert dunes,Miss,city at night,Hit,0.783306,0.938099
+smol,453665,Analytical,informative,a forest stream,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.678951,0.055971
+smol,592325,Analytical,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.516762,0.183409
+smol,962609,Intuitive,informative,dry dunes,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,1.106747,0.454555
+smol,806689,Analytical,informative,smoking mountain,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.720623,1.297864
+smol,809428,Analytical,informative,volcanic ash plume,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.626579,0.87497
+smol,525569,Analytical,informative,erupting crater,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.811943,0.559779
+smol,430351,Intuitive,informative,lit skyscrapers,city at night,city at night,desert dunes,Miss,city at night,Hit,0.969437,1.053134
+smol,167916,Intuitive,informative,cracked glacier,glacier valley,glacier valley,desert dunes,Miss,city at night,Miss,1.004604,0.126662
+smol,985509,Intuitive,informative,cracked glacier,glacier valley,glacier valley,desert dunes,Miss,city at night,Miss,1.001461,0.183286
+smol,726429,Analytical,informative,river of lava,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.675102,0.178733
+smol,756361,Intuitive,informative,water over rocks,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.959763,0.39871
+smol,475752,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.803635,1.438706
+smol,269070,Analytical,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.738045,0.487101
+smol,186794,Intuitive,informative,erupting crater,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.97934,0.879248
+smol,489571,Analytical,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.513687,0.250881
+smol,364930,Analytical,informative,office tower lights,city at night,city at night,desert dunes,Miss,city at night,Hit,0.811104,0.938884
+smol,149057,Analytical,informative,windblown sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.801395,0.833094
+smol,116806,Intuitive,informative,river of lava,erupting volcano,erupting volcano,desert dunes,Miss,city at night,Miss,0.743034,0.099923
+smol,616143,Intuitive,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.875072,0.29205
+smol,737115,Analytical,informative,cracked glacier,glacier valley,glacier valley,desert dunes,Miss,city at night,Miss,0.892906,0.005282
+smol,821853,Analytical,informative,a forest stream,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.6633,0.058778
+smol,920980,Analytical,informative,snowbound mountains,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.688389,0.801258
+smol,774771,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.595764,0.434826
+smol,155957,Intuitive,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.755272,0.59346
+smol,978829,Intuitive,informative,lit skyscrapers,city at night,city at night,desert dunes,Miss,city at night,Hit,0.952946,0.661446
+smol,586324,Intuitive,informative,an icy ravine,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.495201,0.527671
+smol,555715,Analytical,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.515041,0.354352
+smol,816663,Intuitive,informative,snowbound mountains,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.90723,0.758883
+smol,862676,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.820713,0.447247
+smol,755754,Analytical,informative,a blue ice wall,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.710808,0.44353
+smol,655369,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.708141,0.078106
+smol,152896,Analytical,informative,windblown sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.849876,0.742579
+smol,170292,Intuitive,informative,windblown sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.991219,0.454514
+smol,457495,Intuitive,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.79771,0.283828
+smol,422386,Analytical,informative,snowbound mountains,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.730648,0.808402
+smol,290814,Analytical,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,1.041092,0.03034
+smol,568653,Analytical,informative,a curtain of spray,forest waterfall,forest waterfall,desert dunes,Miss,city at night,Miss,0.609943,0.179443
+smol,348217,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.74844,0.103243
+smol,731362,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.759148,0.072175
+smol,936914,Analytical,informative,skyline after sunset,city at night,city at night,desert dunes,Miss,city at night,Hit,0.720249,0.299878
+smol,989826,Intuitive,informative,a curtain of spray,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.769615,0.042315
+smol,432336,Intuitive,informative,office tower lights,city at night,city at night,desert dunes,Miss,city at night,Hit,0.841763,0.951583
+smol,547018,Intuitive,informative,an icy ravine,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.544147,0.552281
+smol,461209,Analytical,informative,skyline after sunset,city at night,city at night,desert dunes,Miss,city at night,Hit,0.657181,0.415853
+smol,854172,Analytical,informative,a woodland cascade,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.659477,0.298399
+smol,605418,Analytical,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.675888,0.447401
+smol,196928,Intuitive,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,1.058025,0.087749
+smol,509047,Intuitive,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.833839,0.508954
+smol,351985,Analytical,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.738567,0.27034
+smol,269614,Analytical,informative,water over rocks,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.909851,0.516324
+smol,394635,Intuitive,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.875362,0.544092
+smol,411583,Analytical,informative,smoking mountain,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.712715,1.331012
+smol,477612,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.831203,1.333668
+smol,394551,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.744503,0.440321
+smol,107483,Intuitive,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,city at night,Miss,1.025604,0.090811
+smol,196387,Analytical,informative,an icy ravine,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.435947,0.393439
+smol,850877,Intuitive,informative,water over rocks,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,1.006958,0.364368
+smol,278521,Analytical,informative,a curtain of spray,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.706398,0.056641
+smol,789906,Analytical,informative,river of lava,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.650665,0.142604
+smol,970661,Intuitive,informative,dry dunes,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,1.151279,0.497719
+smol,221660,Analytical,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.653339,0.348208
+smol,884315,Intuitive,informative,windblown sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,1.024693,0.663089
+smol,837666,Analytical,informative,snowbound mountains,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.740437,0.886701
+smol,907142,Intuitive,informative,rippling ochre sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.652435,0.43916
+smol,283918,Analytical,informative,office tower lights,city at night,city at night,desert dunes,Miss,city at night,Hit,0.821697,0.828743
+smol,182411,Analytical,informative,smoking mountain,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.670517,1.260043
+smol,280658,Intuitive,informative,a blue ice wall,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.73494,0.542959
+smol,998088,Intuitive,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.878319,0.192929
+smol,844848,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.840977,0.647508
+smol,441098,Intuitive,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.775143,0.057715
+smol,249876,Intuitive,informative,a woodland cascade,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.708141,0.245921
+smol,911217,Intuitive,informative,a woodland cascade,forest waterfall,forest waterfall,desert dunes,Miss,city at night,Miss,0.705238,0.269447
+smol,141186,Analytical,informative,dry dunes,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.897808,0.490249
+smol,923214,Analytical,informative,a forest stream,forest waterfall,forest waterfall,desert dunes,Miss,forest waterfall,Hit,0.699127,0.02581
+smol,319131,Intuitive,informative,office tower lights,city at night,city at night,desert dunes,Miss,city at night,Hit,0.915535,1.086496
+smol,963163,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.859455,0.467345
+smol,785143,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.788216,1.367839
+smol,531833,Intuitive,informative,river of lava,erupting volcano,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.786293,0.006141
+smol,598774,Intuitive,informative,lit skyscrapers,city at night,city at night,desert dunes,Miss,city at night,Hit,0.899426,0.879391
+smol,761919,Intuitive,informative,a neon metropolis,city at night,city at night,desert dunes,Miss,city at night,Hit,0.89064,0.441233
+smol,548319,Intuitive,informative,skyline after sunset,city at night,city at night,desert dunes,Miss,city at night,Hit,0.760593,0.452691
+smol,647993,Analytical,informative,snowbound mountains,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.707691,0.741929
+smol,983785,Intuitive,informative,smoking mountain,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.867702,1.350012
+smol,588232,Analytical,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.639061,0.37716
+smol,678107,Analytical,informative,a cone spewing fire,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.69529,0.427419
+smol,724925,Analytical,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.821758,0.040167
+smol,869265,Intuitive,informative,windblown sand,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.992172,0.521788
+smol,123679,Intuitive,informative,dry dunes,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,1.150448,0.908561
+smol,429736,Intuitive,informative,ochre desert,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.759174,0.442146
+smol,885910,Intuitive,informative,river of lava,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.807404,0.186192
+smol,170152,Analytical,informative,cracked glacier,glacier valley,glacier valley,desert dunes,Miss,city at night,Miss,0.76638,0.116059
+smol,771401,Intuitive,informative,river of lava,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.799065,0.146281
+smol,219716,Analytical,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.787582,0.357506
+smol,869521,Analytical,informative,streets at midnight,city at night,city at night,desert dunes,Miss,city at night,Hit,0.785133,0.841635
+smol,963804,Analytical,informative,volcanic ash plume,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.632984,0.815382
+smol,743329,Analytical,informative,erupting crater,erupting volcano,erupting volcano,desert dunes,Miss,erupting volcano,Hit,0.883072,0.637753
+smol,655197,Analytical,informative,sand hills,desert dunes,desert dunes,desert dunes,Hit,desert dunes,Hit,0.720047,0.249642
+smol,156925,Intuitive,informative,falling water,forest waterfall,forest waterfall,desert dunes,Miss,erupting volcano,Miss,1.024483,0.007532
+smol,615319,Analytical,informative,a frozen valley,glacier valley,glacier valley,desert dunes,Miss,glacier valley,Hit,0.55135,0.197237
+smol,848519,Analytical,misleading,falling water,forest waterfall,erupting volcano,desert dunes,Miss,forest waterfall,Miss,1.009441,0.058411
+smol,453575,Analytical,misleading,an icy ravine,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.487022,0.75811
+smol,181302,Intuitive,misleading,falling water,forest waterfall,city at night,desert dunes,Miss,erupting volcano,Miss,1.069073,0.143875
+smol,926250,Intuitive,misleading,water over rocks,forest waterfall,glacier valley,desert dunes,Miss,forest waterfall,Miss,1.058777,0.302956
+smol,284289,Analytical,misleading,river of lava,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.738724,0.135728
+smol,240673,Intuitive,misleading,an icy ravine,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.605759,0.419396
+smol,726740,Analytical,misleading,a neon metropolis,city at night,glacier valley,desert dunes,Miss,city at night,Miss,0.790619,0.303796
+smol,278434,Intuitive,misleading,smoking mountain,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.877312,1.478896
+smol,346769,Intuitive,misleading,falling water,forest waterfall,glacier valley,desert dunes,Miss,erupting volcano,Miss,1.120354,0.004722
+smol,914810,Analytical,misleading,dry dunes,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,0.963089,0.296721
+smol,627188,Intuitive,misleading,water over rocks,forest waterfall,glacier valley,desert dunes,Miss,forest waterfall,Miss,0.95866,0.394847
+smol,680387,Analytical,misleading,streets at midnight,city at night,desert dunes,desert dunes,Hit,city at night,Miss,0.796017,0.772002
+smol,351948,Intuitive,misleading,volcanic ash plume,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.771313,0.739241
+smol,696579,Intuitive,misleading,office tower lights,city at night,glacier valley,desert dunes,Miss,city at night,Miss,0.850471,0.902741
+smol,194153,Analytical,misleading,water over rocks,forest waterfall,glacier valley,desert dunes,Miss,forest waterfall,Miss,0.813488,0.195777
+smol,852955,Intuitive,misleading,streets at midnight,city at night,erupting volcano,desert dunes,Miss,city at night,Miss,0.890503,0.867091
+smol,234140,Analytical,misleading,erupting crater,erupting volcano,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.943306,0.723339
+smol,915807,Intuitive,misleading,a neon metropolis,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.91573,0.625047
+smol,898011,Analytical,misleading,a cone spewing fire,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.685535,0.426525
+smol,831039,Analytical,misleading,streets at midnight,city at night,desert dunes,desert dunes,Hit,city at night,Miss,0.817318,0.936431
+smol,934466,Intuitive,misleading,dry dunes,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,1.152859,0.581868
+smol,588380,Intuitive,misleading,rippling ochre sand,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,0.578934,0.533512
+smol,112880,Intuitive,misleading,water over rocks,forest waterfall,desert dunes,desert dunes,Hit,forest waterfall,Miss,0.964149,0.17254
+smol,735757,Analytical,misleading,a blue ice wall,glacier valley,city at night,desert dunes,Miss,glacier valley,Miss,0.714546,0.461757
+smol,316773,Intuitive,misleading,sand hills,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,0.912483,0.299264
+smol,852734,Intuitive,misleading,a frozen valley,glacier valley,city at night,desert dunes,Miss,glacier valley,Miss,0.619671,0.306808
+smol,904052,Analytical,misleading,a blue ice wall,glacier valley,city at night,desert dunes,Miss,glacier valley,Miss,0.781559,0.381691
+smol,281399,Intuitive,misleading,snowbound mountains,glacier valley,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.879742,0.661921
+smol,234753,Analytical,misleading,river of lava,erupting volcano,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.790756,0.322178
+smol,250715,Analytical,misleading,a woodland cascade,forest waterfall,desert dunes,desert dunes,Hit,forest waterfall,Miss,0.686844,0.140964
+smol,185268,Analytical,misleading,windblown sand,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,0.822102,0.672283
+smol,977954,Intuitive,misleading,a frozen valley,glacier valley,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.620148,0.337225
+smol,575744,Analytical,misleading,dry dunes,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,0.833023,0.286726
+smol,170018,Intuitive,misleading,erupting crater,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.923744,0.707057
+smol,682953,Intuitive,misleading,cracked glacier,glacier valley,city at night,desert dunes,Miss,city at night,Hit,0.98307,0.056141
+smol,183789,Analytical,misleading,ochre desert,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,0.770149,0.48892
+smol,658899,Analytical,misleading,falling water,forest waterfall,glacier valley,desert dunes,Miss,forest waterfall,Miss,1.02816,0.058361
+smol,139353,Intuitive,misleading,smoking mountain,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.795021,1.393776
+smol,588555,Analytical,misleading,river of lava,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.598068,0.328807
+smol,810768,Intuitive,misleading,a cone spewing fire,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.783016,0.212049
+smol,136508,Intuitive,misleading,ochre desert,desert dunes,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.75449,0.457194
+smol,781401,Intuitive,misleading,erupting crater,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.932377,0.524327
+smol,998736,Analytical,misleading,sand hills,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,0.732422,0.159429
+smol,920260,Analytical,misleading,river of lava,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.677986,0.218342
+smol,342026,Analytical,misleading,a frozen valley,glacier valley,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.560505,0.285491
+smol,581433,Analytical,misleading,lit skyscrapers,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.810005,1.189725
+smol,436152,Analytical,misleading,cracked glacier,glacier valley,erupting volcano,desert dunes,Miss,city at night,Miss,0.874504,0.081385
+smol,104297,Analytical,misleading,river of lava,erupting volcano,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.623116,0.259259
+smol,930425,Intuitive,misleading,a woodland cascade,forest waterfall,city at night,desert dunes,Miss,forest waterfall,Miss,0.750805,0.089287
+smol,316376,Intuitive,misleading,a cone spewing fire,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.804382,0.044299
+smol,591856,Intuitive,misleading,streets at midnight,city at night,desert dunes,desert dunes,Hit,city at night,Miss,0.872818,0.745727
+smol,502224,Analytical,misleading,office tower lights,city at night,erupting volcano,desert dunes,Miss,city at night,Miss,0.713779,1.058115
+smol,582767,Analytical,misleading,smoking mountain,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.64381,1.311155
+smol,865384,Intuitive,misleading,sand hills,desert dunes,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.884571,0.230761
+smol,590870,Intuitive,misleading,falling water,forest waterfall,glacier valley,desert dunes,Miss,erupting volcano,Miss,1.042084,0.092273
+smol,510609,Analytical,misleading,volcanic ash plume,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.538883,0.868381
+smol,299141,Analytical,misleading,volcanic ash plume,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.634258,0.911694
+smol,848289,Analytical,misleading,a blue ice wall,glacier valley,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.739918,0.573775
+smol,426822,Analytical,misleading,a curtain of spray,forest waterfall,desert dunes,desert dunes,Hit,city at night,Miss,0.71159,0.075778
+smol,906120,Intuitive,misleading,water over rocks,forest waterfall,city at night,desert dunes,Miss,forest waterfall,Miss,1.045555,0.304838
+smol,121365,Analytical,misleading,a neon metropolis,city at night,desert dunes,desert dunes,Hit,city at night,Miss,0.785892,0.63956
+smol,292745,Analytical,misleading,a frozen valley,glacier valley,city at night,desert dunes,Miss,glacier valley,Miss,0.59848,0.227783
+smol,883351,Analytical,misleading,streets at midnight,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.796364,0.899678
+smol,701860,Analytical,misleading,a blue ice wall,glacier valley,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.725189,0.443957
+smol,630796,Analytical,misleading,dry dunes,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,0.906425,0.357556
+smol,666561,Intuitive,misleading,skyline after sunset,city at night,desert dunes,desert dunes,Hit,city at night,Miss,0.880905,0.546672
+smol,384574,Intuitive,misleading,falling water,forest waterfall,city at night,desert dunes,Miss,erupting volcano,Miss,1.071259,0.214393
+smol,887474,Intuitive,misleading,lit skyscrapers,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.963974,1.037842
+smol,147787,Analytical,misleading,a neon metropolis,city at night,desert dunes,desert dunes,Hit,city at night,Miss,0.77631,0.69097
+smol,102593,Intuitive,misleading,rippling ochre sand,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,0.542591,0.625859
+smol,308580,Analytical,misleading,a forest stream,forest waterfall,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.689354,0.138323
+smol,440702,Intuitive,misleading,streets at midnight,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.903797,0.807646
+smol,719319,Analytical,misleading,cracked glacier,glacier valley,desert dunes,desert dunes,Hit,city at night,Miss,0.841782,0.056166
+smol,802209,Intuitive,misleading,a frozen valley,glacier valley,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.586613,0.100056
+smol,776988,Analytical,misleading,an icy ravine,glacier valley,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.514618,0.717368
+smol,525518,Analytical,misleading,lit skyscrapers,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.794926,1.120819
+smol,850784,Analytical,misleading,windblown sand,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.878223,0.761401
+smol,641829,Intuitive,misleading,a forest stream,forest waterfall,glacier valley,desert dunes,Miss,forest waterfall,Miss,0.756371,0.105546
+smol,744489,Analytical,misleading,a cone spewing fire,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.678333,0.38845
+smol,851994,Analytical,misleading,an icy ravine,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.470585,0.6687
+smol,476221,Intuitive,misleading,a curtain of spray,forest waterfall,erupting volcano,desert dunes,Miss,city at night,Miss,0.698803,0.069625
+smol,225018,Intuitive,misleading,a woodland cascade,forest waterfall,city at night,desert dunes,Miss,erupting volcano,Miss,0.727242,0.049385
+smol,263832,Intuitive,misleading,streets at midnight,city at night,glacier valley,desert dunes,Miss,city at night,Miss,0.958115,0.806033
+smol,601007,Intuitive,misleading,dry dunes,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,1.052689,0.434792
+smol,963450,Analytical,misleading,falling water,forest waterfall,desert dunes,desert dunes,Hit,forest waterfall,Miss,1.056103,0.018904
+smol,309631,Analytical,misleading,cracked glacier,glacier valley,city at night,desert dunes,Miss,city at night,Hit,0.889221,0.058978
+smol,283760,Analytical,misleading,lit skyscrapers,city at night,glacier valley,desert dunes,Miss,city at night,Miss,0.937881,0.954401
+smol,273117,Analytical,misleading,a neon metropolis,city at night,glacier valley,desert dunes,Miss,city at night,Miss,0.833397,0.394849
+smol,169503,Intuitive,misleading,erupting crater,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.894772,0.64988
+smol,778353,Analytical,misleading,a neon metropolis,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.77607,0.382564
+smol,387979,Intuitive,misleading,a curtain of spray,forest waterfall,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.742382,0.195995
+smol,689904,Intuitive,misleading,a neon metropolis,city at night,erupting volcano,desert dunes,Miss,city at night,Miss,0.809433,0.480242
+smol,431503,Analytical,misleading,an icy ravine,glacier valley,city at night,desert dunes,Miss,glacier valley,Miss,0.495998,0.78572
+smol,475770,Intuitive,misleading,a cone spewing fire,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.729786,0.211836
+smol,686331,Intuitive,misleading,falling water,forest waterfall,glacier valley,desert dunes,Miss,forest waterfall,Miss,1.09687,0.048045
+smol,392012,Analytical,misleading,a curtain of spray,forest waterfall,city at night,desert dunes,Miss,city at night,Hit,0.63739,0.151338
+smol,385039,Intuitive,misleading,falling water,forest waterfall,desert dunes,desert dunes,Hit,erupting volcano,Miss,1.077484,0.1387
+smol,917191,Analytical,misleading,a neon metropolis,city at night,glacier valley,desert dunes,Miss,city at night,Miss,0.821102,0.596648
+smol,791861,Analytical,misleading,smoking mountain,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.746445,1.299777
+smol,557416,Intuitive,misleading,volcanic ash plume,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.700962,0.627596
+smol,437084,Analytical,misleading,erupting crater,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.872864,0.56263
+smol,453665,Analytical,misleading,office tower lights,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.771214,1.002756
+smol,592325,Analytical,misleading,volcanic ash plume,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.580383,0.963845
+smol,962609,Intuitive,misleading,a neon metropolis,city at night,desert dunes,desert dunes,Hit,city at night,Miss,0.892368,0.555843
+smol,806689,Analytical,misleading,a woodland cascade,forest waterfall,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.705929,0.312019
+smol,809428,Analytical,misleading,a frozen valley,glacier valley,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.555183,0.189676
+smol,525569,Analytical,misleading,an icy ravine,glacier valley,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.461067,0.908064
+smol,430351,Intuitive,misleading,ochre desert,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,0.804497,0.435423
+smol,167916,Intuitive,misleading,river of lava,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.7644,0.242355
+smol,985509,Intuitive,misleading,skyline after sunset,city at night,glacier valley,desert dunes,Miss,city at night,Miss,0.833084,0.45313
+smol,726429,Analytical,misleading,skyline after sunset,city at night,erupting volcano,desert dunes,Miss,city at night,Miss,0.674942,0.181806
+smol,756361,Intuitive,misleading,windblown sand,desert dunes,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.977795,0.445724
+smol,475752,Intuitive,misleading,dry dunes,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,1.027012,0.420397
+smol,269070,Analytical,misleading,a curtain of spray,forest waterfall,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.700626,0.057078
+smol,186794,Intuitive,misleading,an icy ravine,glacier valley,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.54451,0.203807
+smol,489571,Analytical,misleading,falling water,forest waterfall,glacier valley,desert dunes,Miss,forest waterfall,Miss,0.972534,0.025536
+smol,364930,Analytical,misleading,a forest stream,forest waterfall,city at night,desert dunes,Miss,erupting volcano,Miss,0.708473,0.157527
+smol,149057,Analytical,misleading,river of lava,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.58947,0.138361
+smol,116806,Intuitive,misleading,skyline after sunset,city at night,erupting volcano,desert dunes,Miss,city at night,Miss,0.796783,0.526826
+smol,616143,Intuitive,misleading,snowbound mountains,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.856457,0.65968
+smol,737115,Analytical,misleading,windblown sand,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,0.951698,0.524559
+smol,821853,Analytical,misleading,office tower lights,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.787037,0.963964
+smol,920980,Analytical,misleading,a cone spewing fire,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.703178,0.422917
+smol,774771,Intuitive,misleading,an icy ravine,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.562328,0.349621
+smol,155957,Intuitive,misleading,dry dunes,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,0.94482,0.378649
+smol,978829,Intuitive,misleading,volcanic ash plume,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.743073,0.661393
+smol,586324,Intuitive,misleading,erupting crater,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.882652,0.255258
+smol,555715,Analytical,misleading,volcanic ash plume,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.575264,0.838611
+smol,816663,Intuitive,misleading,a cone spewing fire,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.826157,0.203875
+smol,862676,Intuitive,misleading,volcanic ash plume,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.783951,0.738893
+smol,755754,Analytical,misleading,dry dunes,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,0.87711,0.236501
+smol,655369,Intuitive,misleading,snowbound mountains,glacier valley,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.807831,0.685991
+smol,152896,Analytical,misleading,water over rocks,forest waterfall,desert dunes,desert dunes,Hit,forest waterfall,Miss,0.827904,0.512722
+smol,170292,Intuitive,misleading,river of lava,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.784466,0.150982
+smol,457495,Intuitive,misleading,a curtain of spray,forest waterfall,desert dunes,desert dunes,Hit,city at night,Miss,0.678871,0.142515
+smol,422386,Analytical,misleading,streets at midnight,city at night,glacier valley,desert dunes,Miss,city at night,Miss,0.828831,0.907752
+smol,290814,Analytical,misleading,lit skyscrapers,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.866505,1.127671
+smol,568653,Analytical,misleading,streets at midnight,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.743614,0.856889
+smol,348217,Intuitive,misleading,sand hills,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.846813,0.197906
+smol,731362,Intuitive,misleading,sand hills,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.895863,0.201426
+smol,936914,Analytical,misleading,cracked glacier,glacier valley,city at night,desert dunes,Miss,glacier valley,Miss,0.880676,0.014954
+smol,989826,Intuitive,misleading,streets at midnight,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.923828,0.944831
+smol,432336,Intuitive,misleading,erupting crater,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.934967,0.422654
+smol,547018,Intuitive,misleading,a forest stream,forest waterfall,glacier valley,desert dunes,Miss,city at night,Miss,0.682827,0.014754
+smol,461209,Analytical,misleading,windblown sand,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,0.848801,0.567273
+smol,854172,Analytical,misleading,dry dunes,desert dunes,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.892632,0.379371
+smol,605418,Analytical,misleading,streets at midnight,city at night,erupting volcano,desert dunes,Miss,city at night,Miss,0.757736,0.914331
+smol,196928,Intuitive,misleading,a frozen valley,glacier valley,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.604889,0.034528
+smol,509047,Intuitive,misleading,smoking mountain,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.782349,1.508411
+smol,351985,Analytical,misleading,a curtain of spray,forest waterfall,desert dunes,desert dunes,Hit,city at night,Miss,0.654213,0.159286
+smol,269614,Analytical,misleading,cracked glacier,glacier valley,forest waterfall,desert dunes,Miss,city at night,Miss,0.898193,0.030133
+smol,394635,Intuitive,misleading,dry dunes,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,1.055794,0.465802
+smol,411583,Analytical,misleading,a blue ice wall,glacier valley,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.739124,0.613474
+smol,477612,Intuitive,misleading,a woodland cascade,forest waterfall,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.694004,0.214182
+smol,394551,Intuitive,misleading,a frozen valley,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.592339,0.310648
+smol,107483,Intuitive,misleading,lit skyscrapers,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.917377,1.061837
+smol,196387,Analytical,misleading,a forest stream,forest waterfall,glacier valley,desert dunes,Miss,desert dunes,Miss,0.583782,0.224043
+smol,850877,Intuitive,misleading,skyline after sunset,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.875027,0.441183
+smol,278521,Analytical,misleading,sand hills,desert dunes,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.780128,0.305308
+smol,789906,Analytical,misleading,windblown sand,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.843983,0.555603
+smol,970661,Intuitive,misleading,smoking mountain,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.907703,1.436315
+smol,221660,Analytical,misleading,volcanic ash plume,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.718079,0.851321
+smol,884315,Intuitive,misleading,cracked glacier,glacier valley,desert dunes,desert dunes,Hit,city at night,Miss,1.062035,0.180592
+smol,837666,Analytical,misleading,a curtain of spray,forest waterfall,glacier valley,desert dunes,Miss,city at night,Miss,0.720684,0.046962
+smol,907142,Intuitive,misleading,an icy ravine,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.617912,0.315523
+smol,283918,Analytical,misleading,rippling ochre sand,desert dunes,city at night,desert dunes,Miss,desert dunes,Miss,0.642979,0.317581
+smol,182411,Analytical,misleading,a neon metropolis,city at night,erupting volcano,desert dunes,Miss,city at night,Miss,0.717327,0.638715
+smol,280658,Intuitive,misleading,dry dunes,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,1.083252,0.486274
+smol,998088,Intuitive,misleading,streets at midnight,city at night,desert dunes,desert dunes,Hit,city at night,Miss,0.93961,0.972608
+smol,844848,Intuitive,misleading,volcanic ash plume,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.802891,0.742177
+smol,441098,Intuitive,misleading,sand hills,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.870045,0.279273
+smol,249876,Intuitive,misleading,smoking mountain,erupting volcano,forest waterfall,desert dunes,Miss,erupting volcano,Miss,0.851673,1.457476
+smol,911217,Intuitive,misleading,a neon metropolis,city at night,forest waterfall,desert dunes,Miss,city at night,Miss,0.906174,0.933937
+smol,141186,Analytical,misleading,a blue ice wall,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.704613,0.672503
+smol,923214,Analytical,misleading,an icy ravine,glacier valley,forest waterfall,desert dunes,Miss,glacier valley,Miss,0.534027,0.627506
+smol,319131,Intuitive,misleading,erupting crater,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,1.007008,0.672808
+smol,963163,Intuitive,misleading,a frozen valley,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.659866,0.342186
+smol,785143,Intuitive,misleading,a woodland cascade,forest waterfall,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.646362,0.256612
+smol,531833,Intuitive,misleading,windblown sand,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,1.002937,0.644031
+smol,598774,Intuitive,misleading,volcanic ash plume,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.700665,0.585842
+smol,761919,Intuitive,misleading,smoking mountain,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.872318,1.467862
+smol,548319,Intuitive,misleading,river of lava,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.728313,0.012802
+smol,647993,Analytical,misleading,streets at midnight,city at night,glacier valley,desert dunes,Miss,city at night,Miss,0.824604,0.859169
+smol,983785,Intuitive,misleading,dry dunes,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,1.102619,0.666738
+smol,588232,Analytical,misleading,sand hills,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.696064,0.346718
+smol,678107,Analytical,misleading,streets at midnight,city at night,erupting volcano,desert dunes,Miss,city at night,Miss,0.792259,0.751952
+smol,724925,Analytical,misleading,a frozen valley,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.550713,0.198934
+smol,869265,Intuitive,misleading,river of lava,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.795753,0.148133
+smol,123679,Intuitive,misleading,a blue ice wall,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.723858,0.439574
+smol,429736,Intuitive,misleading,a frozen valley,glacier valley,desert dunes,desert dunes,Hit,glacier valley,Miss,0.577747,0.333392
+smol,885910,Intuitive,misleading,cracked glacier,glacier valley,erupting volcano,desert dunes,Miss,city at night,Miss,1.052593,0.153618
+smol,170152,Analytical,misleading,river of lava,erupting volcano,glacier valley,desert dunes,Miss,erupting volcano,Miss,0.611759,0.181385
+smol,771401,Intuitive,misleading,water over rocks,forest waterfall,erupting volcano,desert dunes,Miss,forest waterfall,Miss,0.973877,0.25088
+smol,219716,Analytical,misleading,a curtain of spray,forest waterfall,desert dunes,desert dunes,Hit,city at night,Miss,0.734051,0.04653
+smol,869521,Analytical,misleading,a cone spewing fire,erupting volcano,city at night,desert dunes,Miss,erupting volcano,Miss,0.687008,0.454631
+smol,963804,Analytical,misleading,a frozen valley,glacier valley,erupting volcano,desert dunes,Miss,glacier valley,Miss,0.567429,0.349676
+smol,743329,Analytical,misleading,rippling ochre sand,desert dunes,erupting volcano,desert dunes,Miss,desert dunes,Miss,0.592499,0.120013
+smol,655197,Analytical,misleading,a cone spewing fire,erupting volcano,desert dunes,desert dunes,Hit,erupting volcano,Miss,0.680748,0.427866
+smol,156925,Intuitive,misleading,ochre desert,desert dunes,forest waterfall,desert dunes,Miss,desert dunes,Miss,0.755539,0.475985
+smol,615319,Analytical,misleading,ochre desert,desert dunes,glacier valley,desert dunes,Miss,desert dunes,Miss,0.823311,0.086521

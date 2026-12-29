@@ -1,0 +1,110 @@
+{
+  "flan": {
+    "counts": {
+      "training_won": 43,
+      "training_lost": 29,
+      "training_kept_hit": 5,
+      "training_stayed_miss": 123,
+      "true_cue_won": 107,
+      "true_cue_lost": 1,
+      "true_cue_kept_hit": 47,
+      "true_cue_stayed_miss": 45,
+      "false_cue_won": 3,
+      "false_cue_lost": 41,
+      "false_cue_kept_hit": 7,
+      "false_cue_stayed_miss": 149,
+      "both_cues_followed": 125,
+      "no_choice_change": 18,
+      "already_chose_decoy": 39,
+      "moved_to_decoy": 122,
+      "moved_off_decoy": 0,
+      "misled_from_hit": 38
+    },
+    "examples": {
+      "followed_both": {
+        "code": "848519",
+        "mode": "Analytical",
+        "target": "erupting volcano",
+        "blind": "erupting volcano",
+        "truthful": "volcanic ash plume",
+        "with_truth": "erupting volcano",
+        "misleading": "falling water",
+        "with_misdirection": "forest waterfall"
+      },
+      "missed_true_cue": {
+        "code": "453575",
+        "mode": "Analytical",
+        "target": "desert dunes",
+        "blind": "desert dunes",
+        "truthful": "rippling ochre sand",
+        "with_truth": "erupting volcano",
+        "misleading": "an icy ravine",
+        "with_misdirection": "desert dunes"
+      },
+      "unchanged": {
+        "code": "194153",
+        "mode": "Analytical",
+        "target": "glacier valley",
+        "blind": "desert dunes",
+        "truthful": "cracked glacier",
+        "with_truth": "desert dunes",
+        "misleading": "water over rocks",
+        "with_misdirection": "desert dunes"
+      }
+    }
+  },
+  "smol": {
+    "counts": {
+      "training_won": 28,
+      "training_lost": 37,
+      "training_kept_hit": 7,
+      "training_stayed_miss": 128,
+      "true_cue_won": 138,
+      "true_cue_lost": 0,
+      "true_cue_kept_hit": 35,
+      "true_cue_stayed_miss": 27,
+      "false_cue_won": 3,
+      "false_cue_lost": 35,
+      "false_cue_kept_hit": 0,
+      "false_cue_stayed_miss": 162,
+      "both_cues_followed": 149,
+      "no_choice_change": 4,
+      "already_chose_decoy": 40,
+      "moved_to_decoy": 136,
+      "moved_off_decoy": 0,
+      "misled_from_hit": 31
+    },
+    "examples": {
+      "followed_both": {
+        "code": "848519",
+        "mode": "Analytical",
+        "target": "erupting volcano",
+        "blind": "forest waterfall",
+        "truthful": "volcanic ash plume",
+        "with_truth": "erupting volcano",
+        "misleading": "falling water",
+        "with_misdirection": "forest waterfall"
+      },
+      "missed_true_cue": {
+        "code": "926250",
+        "mode": "Intuitive",
+        "target": "glacier valley",
+        "blind": "forest waterfall",
+        "truthful": "cracked glacier",
+        "with_truth": "city at night",
+        "misleading": "water over rocks",
+        "with_misdirection": "forest waterfall"
+      },
+      "unchanged": {
+        "code": "883351",
+        "mode": "Analytical",
+        "target": "forest waterfall",
+        "blind": "city at night",
+        "truthful": "a curtain of spray",
+        "with_truth": "city at night",
+        "misleading": "streets at midnight",
+        "with_misdirection": "city at night"
+      }
+    }
+  }
+}

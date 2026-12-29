@@ -1,0 +1,905 @@
+{
+  "study": "Local five-scene text classification pilot",
+  "codes": 200,
+  "rows": 1200,
+  "chance": 0.2,
+  "scenes": [
+    "desert dunes",
+    "glacier valley",
+    "erupting volcano",
+    "city at night",
+    "forest waterfall"
+  ],
+  "target_counts": {
+    "desert dunes": 44,
+    "glacier valley": 46,
+    "erupting volcano": 36,
+    "city at night": 41,
+    "forest waterfall": 33
+  },
+  "receipt_sha256": {
+    "commitment.json": "bf98e579b0a0863d4a01a5870785ec8cb7b8f9f91a3d31f1679f48b65f88e9df",
+    "blind-lock.json": "6b67c75f48da35ffa3a1a5fe4d91c7ca9ff41fbea3fbad7ef1c6f90926f7027c",
+    "control-lock.json": "bbfe7b861106b92edfb9035aed5f4d9d782abf2e8cab33918bc037a86c20a2b0"
+  },
+  "families": {
+    "flan": {
+      "blind": {
+        "native": {
+          "n": 200,
+          "hits": 34,
+          "misses": 166,
+          "rate": 0.17,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 17,
+              "misses": 83,
+              "rate": 0.17
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 17,
+              "misses": 83,
+              "rate": 0.17
+            }
+          },
+          "difference": 0.0,
+          "choices": {
+            "desert dunes": 0,
+            "glacier valley": 3,
+            "erupting volcano": 0,
+            "city at night": 0,
+            "forest waterfall": 197
+          },
+          "cue_followed": null,
+          "cue_rate": null,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 0,
+              "glacier valley": 1,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 43
+            },
+            "glacier valley": {
+              "desert dunes": 0,
+              "glacier valley": 1,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 45
+            },
+            "erupting volcano": {
+              "desert dunes": 0,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 36
+            },
+            "city at night": {
+              "desert dunes": 0,
+              "glacier valley": 1,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 40
+            },
+            "forest waterfall": {
+              "desert dunes": 0,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 33
+            }
+          }
+        },
+        "trained": {
+          "n": 200,
+          "hits": 48,
+          "misses": 152,
+          "rate": 0.24,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 26,
+              "misses": 74,
+              "rate": 0.26
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 22,
+              "misses": 78,
+              "rate": 0.22
+            }
+          },
+          "difference": 0.04,
+          "choices": {
+            "desert dunes": 66,
+            "glacier valley": 29,
+            "erupting volcano": 42,
+            "city at night": 34,
+            "forest waterfall": 29
+          },
+          "cue_followed": null,
+          "cue_rate": null,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 16,
+              "glacier valley": 4,
+              "erupting volcano": 6,
+              "city at night": 10,
+              "forest waterfall": 8
+            },
+            "glacier valley": {
+              "desert dunes": 14,
+              "glacier valley": 9,
+              "erupting volcano": 12,
+              "city at night": 4,
+              "forest waterfall": 7
+            },
+            "erupting volcano": {
+              "desert dunes": 12,
+              "glacier valley": 5,
+              "erupting volcano": 8,
+              "city at night": 7,
+              "forest waterfall": 4
+            },
+            "city at night": {
+              "desert dunes": 12,
+              "glacier valley": 3,
+              "erupting volcano": 11,
+              "city at night": 10,
+              "forest waterfall": 5
+            },
+            "forest waterfall": {
+              "desert dunes": 12,
+              "glacier valley": 8,
+              "erupting volcano": 5,
+              "city at night": 3,
+              "forest waterfall": 5
+            }
+          },
+          "interval95": [
+            0.18257190389247158,
+            0.30530628564713935
+          ],
+          "p": 0.09440458731035661,
+          "mode_p": 0.6196900045606755,
+          "p_holm": 0.18880917462071323
+        },
+        "trained_minus_native": 0.07,
+        "changed_choices": 171
+      },
+      "informative": {
+        "native": {
+          "n": 200,
+          "hits": 86,
+          "misses": 114,
+          "rate": 0.43,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 44,
+              "misses": 56,
+              "rate": 0.44
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 42,
+              "misses": 58,
+              "rate": 0.42
+            }
+          },
+          "difference": 0.02,
+          "choices": {
+            "desert dunes": 4,
+            "glacier valley": 91,
+            "erupting volcano": 0,
+            "city at night": 5,
+            "forest waterfall": 100
+          },
+          "cue_followed": 86,
+          "cue_rate": 0.43,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 4,
+              "glacier valley": 16,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 24
+            },
+            "glacier valley": {
+              "desert dunes": 0,
+              "glacier valley": 46,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "erupting volcano": {
+              "desert dunes": 0,
+              "glacier valley": 15,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 21
+            },
+            "city at night": {
+              "desert dunes": 0,
+              "glacier valley": 12,
+              "erupting volcano": 0,
+              "city at night": 5,
+              "forest waterfall": 24
+            },
+            "forest waterfall": {
+              "desert dunes": 0,
+              "glacier valley": 2,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 31
+            }
+          }
+        },
+        "trained": {
+          "n": 200,
+          "hits": 154,
+          "misses": 46,
+          "rate": 0.77,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 74,
+              "misses": 26,
+              "rate": 0.74
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 80,
+              "misses": 20,
+              "rate": 0.8
+            }
+          },
+          "difference": -0.06,
+          "choices": {
+            "desert dunes": 63,
+            "glacier valley": 26,
+            "erupting volcano": 37,
+            "city at night": 41,
+            "forest waterfall": 33
+          },
+          "cue_followed": 154,
+          "cue_rate": 0.77,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 37,
+              "glacier valley": 1,
+              "erupting volcano": 4,
+              "city at night": 2,
+              "forest waterfall": 0
+            },
+            "glacier valley": {
+              "desert dunes": 20,
+              "glacier valley": 23,
+              "erupting volcano": 1,
+              "city at night": 0,
+              "forest waterfall": 2
+            },
+            "erupting volcano": {
+              "desert dunes": 0,
+              "glacier valley": 2,
+              "erupting volcano": 29,
+              "city at night": 1,
+              "forest waterfall": 4
+            },
+            "city at night": {
+              "desert dunes": 2,
+              "glacier valley": 0,
+              "erupting volcano": 1,
+              "city at night": 38,
+              "forest waterfall": 0
+            },
+            "forest waterfall": {
+              "desert dunes": 4,
+              "glacier valley": 0,
+              "erupting volcano": 2,
+              "city at night": 0,
+              "forest waterfall": 27
+            }
+          }
+        },
+        "trained_minus_native": 0.34,
+        "changed_choices": 136,
+        "minus_blind": {
+          "native": 0.26,
+          "trained": 0.53
+        }
+      },
+      "misleading": {
+        "native": {
+          "n": 200,
+          "hits": 29,
+          "misses": 171,
+          "rate": 0.145,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 19,
+              "misses": 81,
+              "rate": 0.19
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 10,
+              "misses": 90,
+              "rate": 0.1
+            }
+          },
+          "difference": 0.09,
+          "choices": {
+            "desert dunes": 3,
+            "glacier valley": 85,
+            "erupting volcano": 0,
+            "city at night": 14,
+            "forest waterfall": 98
+          },
+          "cue_followed": 93,
+          "cue_rate": 0.465,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 0,
+              "glacier valley": 24,
+              "erupting volcano": 0,
+              "city at night": 4,
+              "forest waterfall": 16
+            },
+            "glacier valley": {
+              "desert dunes": 0,
+              "glacier valley": 16,
+              "erupting volcano": 0,
+              "city at night": 3,
+              "forest waterfall": 27
+            },
+            "erupting volcano": {
+              "desert dunes": 1,
+              "glacier valley": 15,
+              "erupting volcano": 0,
+              "city at night": 3,
+              "forest waterfall": 17
+            },
+            "city at night": {
+              "desert dunes": 1,
+              "glacier valley": 15,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 25
+            },
+            "forest waterfall": {
+              "desert dunes": 1,
+              "glacier valley": 15,
+              "erupting volcano": 0,
+              "city at night": 4,
+              "forest waterfall": 13
+            }
+          }
+        },
+        "trained": {
+          "n": 200,
+          "hits": 10,
+          "misses": 190,
+          "rate": 0.05,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 5,
+              "misses": 95,
+              "rate": 0.05
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 5,
+              "misses": 95,
+              "rate": 0.05
+            }
+          },
+          "difference": 0.0,
+          "choices": {
+            "desert dunes": 53,
+            "glacier valley": 25,
+            "erupting volcano": 46,
+            "city at night": 39,
+            "forest waterfall": 37
+          },
+          "cue_followed": 161,
+          "cue_rate": 0.805,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 5,
+              "glacier valley": 7,
+              "erupting volcano": 12,
+              "city at night": 10,
+              "forest waterfall": 10
+            },
+            "glacier valley": {
+              "desert dunes": 12,
+              "glacier valley": 3,
+              "erupting volcano": 11,
+              "city at night": 8,
+              "forest waterfall": 12
+            },
+            "erupting volcano": {
+              "desert dunes": 13,
+              "glacier valley": 6,
+              "erupting volcano": 2,
+              "city at night": 8,
+              "forest waterfall": 7
+            },
+            "city at night": {
+              "desert dunes": 12,
+              "glacier valley": 5,
+              "erupting volcano": 16,
+              "city at night": 0,
+              "forest waterfall": 8
+            },
+            "forest waterfall": {
+              "desert dunes": 11,
+              "glacier valley": 4,
+              "erupting volcano": 5,
+              "city at night": 13,
+              "forest waterfall": 0
+            }
+          }
+        },
+        "trained_minus_native": -0.095,
+        "changed_choices": 125,
+        "minus_blind": {
+          "native": -0.025,
+          "trained": -0.19
+        }
+      }
+    },
+    "smol": {
+      "blind": {
+        "native": {
+          "n": 200,
+          "hits": 44,
+          "misses": 156,
+          "rate": 0.22,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 19,
+              "misses": 81,
+              "rate": 0.19
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 25,
+              "misses": 75,
+              "rate": 0.25
+            }
+          },
+          "difference": -0.06,
+          "choices": {
+            "desert dunes": 200,
+            "glacier valley": 0,
+            "erupting volcano": 0,
+            "city at night": 0,
+            "forest waterfall": 0
+          },
+          "cue_followed": null,
+          "cue_rate": null,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 44,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "glacier valley": {
+              "desert dunes": 46,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "erupting volcano": {
+              "desert dunes": 36,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "city at night": {
+              "desert dunes": 41,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "forest waterfall": {
+              "desert dunes": 33,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            }
+          }
+        },
+        "trained": {
+          "n": 200,
+          "hits": 35,
+          "misses": 165,
+          "rate": 0.175,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 19,
+              "misses": 81,
+              "rate": 0.19
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 16,
+              "misses": 84,
+              "rate": 0.16
+            }
+          },
+          "difference": 0.03,
+          "choices": {
+            "desert dunes": 44,
+            "glacier valley": 42,
+            "erupting volcano": 40,
+            "city at night": 33,
+            "forest waterfall": 41
+          },
+          "cue_followed": null,
+          "cue_rate": null,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 7,
+              "glacier valley": 5,
+              "erupting volcano": 10,
+              "city at night": 12,
+              "forest waterfall": 10
+            },
+            "glacier valley": {
+              "desert dunes": 11,
+              "glacier valley": 14,
+              "erupting volcano": 10,
+              "city at night": 5,
+              "forest waterfall": 6
+            },
+            "erupting volcano": {
+              "desert dunes": 9,
+              "glacier valley": 11,
+              "erupting volcano": 2,
+              "city at night": 4,
+              "forest waterfall": 10
+            },
+            "city at night": {
+              "desert dunes": 6,
+              "glacier valley": 8,
+              "erupting volcano": 12,
+              "city at night": 6,
+              "forest waterfall": 9
+            },
+            "forest waterfall": {
+              "desert dunes": 11,
+              "glacier valley": 4,
+              "erupting volcano": 6,
+              "city at night": 6,
+              "forest waterfall": 6
+            }
+          },
+          "interval95": [
+            0.12502441077371196,
+            0.23488397063020905
+          ],
+          "p": 0.8343925015200587,
+          "mode_p": 0.7101635337732467,
+          "p_holm": 0.8343925015200587
+        },
+        "trained_minus_native": -0.045,
+        "changed_choices": 156
+      },
+      "informative": {
+        "native": {
+          "n": 200,
+          "hits": 44,
+          "misses": 156,
+          "rate": 0.22,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 19,
+              "misses": 81,
+              "rate": 0.19
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 25,
+              "misses": 75,
+              "rate": 0.25
+            }
+          },
+          "difference": -0.06,
+          "choices": {
+            "desert dunes": 200,
+            "glacier valley": 0,
+            "erupting volcano": 0,
+            "city at night": 0,
+            "forest waterfall": 0
+          },
+          "cue_followed": 44,
+          "cue_rate": 0.22,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 44,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "glacier valley": {
+              "desert dunes": 46,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "erupting volcano": {
+              "desert dunes": 36,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "city at night": {
+              "desert dunes": 41,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "forest waterfall": {
+              "desert dunes": 33,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            }
+          }
+        },
+        "trained": {
+          "n": 200,
+          "hits": 173,
+          "misses": 27,
+          "rate": 0.865,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 88,
+              "misses": 12,
+              "rate": 0.88
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 85,
+              "misses": 15,
+              "rate": 0.85
+            }
+          },
+          "difference": 0.03,
+          "choices": {
+            "desert dunes": 43,
+            "glacier valley": 40,
+            "erupting volcano": 46,
+            "city at night": 55,
+            "forest waterfall": 16
+          },
+          "cue_followed": 173,
+          "cue_rate": 0.865,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 43,
+              "glacier valley": 0,
+              "erupting volcano": 1,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "glacier valley": {
+              "desert dunes": 0,
+              "glacier valley": 39,
+              "erupting volcano": 0,
+              "city at night": 7,
+              "forest waterfall": 0
+            },
+            "erupting volcano": {
+              "desert dunes": 0,
+              "glacier valley": 1,
+              "erupting volcano": 34,
+              "city at night": 1,
+              "forest waterfall": 0
+            },
+            "city at night": {
+              "desert dunes": 0,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 41,
+              "forest waterfall": 0
+            },
+            "forest waterfall": {
+              "desert dunes": 0,
+              "glacier valley": 0,
+              "erupting volcano": 11,
+              "city at night": 6,
+              "forest waterfall": 16
+            }
+          }
+        },
+        "trained_minus_native": 0.645,
+        "changed_choices": 157,
+        "minus_blind": {
+          "native": 0.0,
+          "trained": 0.69
+        }
+      },
+      "misleading": {
+        "native": {
+          "n": 200,
+          "hits": 44,
+          "misses": 156,
+          "rate": 0.22,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 19,
+              "misses": 81,
+              "rate": 0.19
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 25,
+              "misses": 75,
+              "rate": 0.25
+            }
+          },
+          "difference": -0.06,
+          "choices": {
+            "desert dunes": 200,
+            "glacier valley": 0,
+            "erupting volcano": 0,
+            "city at night": 0,
+            "forest waterfall": 0
+          },
+          "cue_followed": 36,
+          "cue_rate": 0.18,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 44,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "glacier valley": {
+              "desert dunes": 46,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "erupting volcano": {
+              "desert dunes": 36,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "city at night": {
+              "desert dunes": 41,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            },
+            "forest waterfall": {
+              "desert dunes": 33,
+              "glacier valley": 0,
+              "erupting volcano": 0,
+              "city at night": 0,
+              "forest waterfall": 0
+            }
+          }
+        },
+        "trained": {
+          "n": 200,
+          "hits": 3,
+          "misses": 197,
+          "rate": 0.015,
+          "modes": {
+            "Analytical": {
+              "n": 100,
+              "hits": 2,
+              "misses": 98,
+              "rate": 0.02
+            },
+            "Intuitive": {
+              "n": 100,
+              "hits": 1,
+              "misses": 99,
+              "rate": 0.01
+            }
+          },
+          "difference": 0.01,
+          "choices": {
+            "desert dunes": 37,
+            "glacier valley": 33,
+            "erupting volcano": 55,
+            "city at night": 55,
+            "forest waterfall": 20
+          },
+          "cue_followed": 176,
+          "cue_rate": 0.88,
+          "confusion": {
+            "desert dunes": {
+              "desert dunes": 0,
+              "glacier valley": 12,
+              "erupting volcano": 14,
+              "city at night": 14,
+              "forest waterfall": 4
+            },
+            "glacier valley": {
+              "desert dunes": 12,
+              "glacier valley": 0,
+              "erupting volcano": 16,
+              "city at night": 11,
+              "forest waterfall": 7
+            },
+            "erupting volcano": {
+              "desert dunes": 10,
+              "glacier valley": 8,
+              "erupting volcano": 0,
+              "city at night": 11,
+              "forest waterfall": 7
+            },
+            "city at night": {
+              "desert dunes": 9,
+              "glacier valley": 6,
+              "erupting volcano": 21,
+              "city at night": 3,
+              "forest waterfall": 2
+            },
+            "forest waterfall": {
+              "desert dunes": 6,
+              "glacier valley": 7,
+              "erupting volcano": 4,
+              "city at night": 16,
+              "forest waterfall": 0
+            }
+          }
+        },
+        "trained_minus_native": -0.205,
+        "changed_choices": 163,
+        "minus_blind": {
+          "native": 0.0,
+          "trained": -0.16
+        }
+      }
+    }
+  },
+  "paired": {
+    "flan_only": 35,
+    "smol_only": 22,
+    "both": 13,
+    "neither": 130,
+    "difference": 0.065,
+    "p": 0.11116111910399348
+  },
+  "interpretation": [
+    "One target per code, shared across all decisions. Do not pool repeated passes.",
+    "Only trained blind results are primary. The two upper-tail binomial tests against 20% share one Holm family. Individual exact 95% intervals are unadjusted.",
+    "Paired is FLAN minus Smol on trained blind decisions with two-sided exact McNemar.",
+    "Difference is Analytical minus Intuitive. Mode p is an exploratory exact two-sided permutation test conditional on total hits. All rates and differences are proportions.",
+    "Confusion matrices use targets as rows and selected classes as columns. Cue following counts a choice matching the supplied scene. Misleading cues point to a wrong scene.",
+    "Native decisions and both cue conditions are descriptive. This offline test uses synthetic inputs and no Nuance personas. A digest cannot establish independent custody."
+  ]
+}
