@@ -50,3 +50,8 @@ recorded*.json
 *.pt
 # Generated Piper "one two three" calibration with no caller content.
 !voice/Voice-check.wav
+node_modules/
+*.gguf
+*.npy
+local-weights/
+work-v2/

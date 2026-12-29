@@ -89,6 +89,13 @@ def validate(schedule, labels, decisions):
         placements.update((row['mode'], j, s) for j, s in enumerate(order))
         check(code_ok(pred) and pred['code'] == row['code'] and type(pred.get('greedy')) is str,
               f'Prediction code, order or greedy token invalid at row {i}')
+        menu = '\n'.join(f'{letter}. {SCENES[idx]}' for letter, idx in zip(LETTERS, order))
+        mode = ('Compare alternatives analytically.' if row['mode'] == 'Analytical'
+                else 'Use first impressions without analysis.')
+        text = ('<|im_start|>user\nHidden scene ' + row['code'] + '. ' + mode +
+                ' One letter only.\n' + menu + '<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n')
+        check(pred.get('promptHash') == sha256(text.encode('utf8')).hexdigest(),
+              f'Prompt hash mismatch at row {i}')
         z = pred.get('logits')
         check(type(z) is list and len(z) == 5 and
               all(type(v) in (float, int) and math.isfinite(v) for v in z),

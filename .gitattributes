@@ -4,3 +4,7 @@
 *.pdf binary
 *.wav binary
 *.npz binary
+*.jsonl -text
+replication/run/** -text
+replication/protocol.md text eol=lf
+replication/stopwords.txt text eol=lf

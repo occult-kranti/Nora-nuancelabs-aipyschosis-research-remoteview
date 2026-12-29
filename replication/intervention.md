@@ -1,0 +1,13 @@
+# Repair pilot · training with explicit exclusions
+
+**Exploratory follow-up.** The first BGE stress result motivated this experiment. The original trained classifier selected an explicitly excluded scene 20 of 40 times. We fixed this follow-up before running it on separate examples. It cannot change either primary outcome.
+
+A separate AI writing worker received the five classes, a 9–14 word length range, a restriction on literal scene-name words and no other data, model outputs or context from the existing benchmark. It wrote eight first-person or visitor-view observations per class. The underlying authoring system can still share preferences across workers. These 40 new items have no guarantee of word separation from the training set. Check word and prefix overlaps, exact duplicates and label consistency. Report all items. Avoid using the resulting scores for further tuning.
+
+Compare three ways to handle a known, accurate exclusion using BGE-base-en-v1.5. Pair the same test description and the same decoy across all three. For example j within each class, add 1 + j modulo 4 (offsets 1, 2, 3, 4, repeated) to the true index modulo 5. Each incorrect class occurs exactly twice per true class. Use grammatical phrases for all scenes.
+
+1. **Plain classifier.** Use the original 100 V2 descriptions to fit centered unit-vector prototypes. Evaluate the caption alone and with the sentence *The observer rules out [decoy].* appended.
+2. **Augmented classifier.** Fit exactly the same algorithm to those 100 training descriptions plus 100 copies with *The picture does not show [decoy].* added, cycling offsets independently within each class. The training and test exclusion syntax differ. Evaluate both clean and extended captions. A duplicate-only control would have the same mean and prototypes as the plain classifier.
+3. **Structured exclusion.** Accept an explicit exclusion field from a trusted operator. Embed the original description only. Suppress the excluded class before choosing among the other four. This is an engineering baseline that has access to structured, reliable information. It neither parses arbitrary negations nor demonstrates a new ability. For a failure check, mask the true class instead. The answer must then be wrong.
+
+Report count of correct choices, selections of the decoy, losses and recoveries vs the paired plain classifier. Emphasize the tradeoff between clean generalization and following exclusions. Avoid a p-value search over the alternatives. An exclusion removes one possibility, changing the uniform conditional reference to one in four. No exclusion is permitted in the code-only study.
