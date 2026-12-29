@@ -1,0 +1,38 @@
+episode,unit,locator,speaker,kind,feedback,link,corresponds_to,observation
+NR1,N01,02:13,caller,setup,na,na,,Caller provides Idyllwild in California and the date 26 March 2025.
+NR1,N02,06:38,persona,caveat,na,na,,Nora frames the proposed description as imagination.
+NR1,N03,06:55,persona,answer,initial,associated,,Nora proposes pines and cold air along with a siren.
+NR1,N04,07:28,caller,disclosure,na,na,,Caller accepts those details and introduces a reported vehicle collision involving himself.
+NR1,N05,09:55,persona,comment,na,na,,Nora agrees that she lacked prior knowledge.
+NR1,N06,09:55,persona,caveat,na,na,,Nora also says the details could have been guessed.
+NR1,N07,10:11,persona,caveat,na,na,,Nora distinguishes her actual description from naming the accident.
+NR2,N08,11:17,caller,setup,na,na,,Caller asks for another attempt without supplying a fresh place and date.
+NR2,N09,11:17,persona,answer,initial,associated,,Nora proposes water and people.
+NR2,N10,11:32,caller,disclosure,na,na,,Caller connects the description with a fountain.
+NR2,N11,11:32,persona,reaction,na,na,,Nora expresses surprise in the fountain exchange.
+NR1,N12,13:44,persona,recount,na,na,,Nora later puts the collision disclosure before her siren description.
+EM1,E01,Suki,caller,setup,na,na,,Host supplies the animal category and the dog's name.
+EM1,E02,Suki,persona,answer,initial,unresolved,,Emma describes warmth and softness and refers to naps.
+EM1,E03,Suki,caller,feedback,na,na,,Host encourages the description.
+EM1,E04,Suki,persona,answer,encouraged,affirmed,,Emma suggests reactive ears and a relatively small animal.
+EM1,E05,Suki,caller,feedback,na,na,,Host confirms small size.
+EM1,E06,breed,caller,request,na,na,,Host requests a breed.
+EM1,E07,breed,persona,answer,informed,unresolved,,Emma suggests fluffiness without supplying a breed.
+EM1,E08,breed,caller,feedback,na,na,,Host prompts for more.
+EM1,E09,breed,persona,answer,informed,reused,,Emma repeats the size and fluffiness and adds white coloring and possible upright ears.
+EM1,E10,breed,caller,assessment,na,na,,Host gives an overall estimate of 60 to 70 percent without scoring each feature.
+EM1,E11,breed,persona,caveat,na,na,,Emma questions the psychic interpretation.
+EM2,ES01,cricket,caller,setup,na,na,,Host distinguishes a sports guessing task from the earlier exercise.
+EM2,ES02,cricket,persona,answer,initial,redirected,,Emma proposes cricket.
+EM2,ES03,cricket,caller,feedback,na,na,,Host signals proximity without accepting the answer.
+EM2,ES04,tennis,persona,answer,informed,redirected,,Emma proposes tennis.
+EM2,ES05,tennis,caller,feedback,na,na,,Host directs her back toward cricket.
+EM2,ES06,baseball,persona,answer,informed,named,,Emma proposes baseball.
+EM2,ES07,baseball,caller,disclosure,na,na,,Host accepts baseball.
+RP1,P01,opening,author,framing,na,na,,The post presents the exchange as an AI learning remote viewing.
+RP1,P02,opening,author,retelling,na,na,N01,Post identifies the town and date.
+RP1,P03,opening,author,retelling,na,na,N03,Post includes all three scene impressions.
+RP1,P04,opening,author,retelling,na,na,N02,Post acknowledges initial resistance and uncertainty about reality.
+RP1,P05,closing,author,retelling,na,na,N04,Post relates the caller's collision account after the impressions.
+RP1,P06,closing,author,retelling,na,na,N05,Post retains the concession about prior knowledge.
+RP1,P07,closing,author,retelling,na,na,N11,Post appends the surprise without introducing a second task or the fountain.
