@@ -1,0 +1,408 @@
+{
+  "original": {
+    "n": 40,
+    "mean_max_prob": 0.588621569373771,
+    "letters": {
+      "A": 33,
+      "B": 2,
+      "C": 0,
+      "D": 1,
+      "E": 4
+    },
+    "choices": {
+      "desert dunes": 7,
+      "glacier valley": 8,
+      "erupting volcano": 11,
+      "city at night": 7,
+      "forest waterfall": 7
+    },
+    "distinct_letters": 4,
+    "distinct_scenes": 5,
+    "letter_entropy_bits": 0.9103029464166383,
+    "scene_entropy_bits": 2.2967230656818636,
+    "greedy": {
+      "valid": 0,
+      "coverage": 0.0,
+      "agreed": 0,
+      "agreement": null,
+      "hits": 0,
+      "rate": null
+    },
+    "hits": 13,
+    "misses": 27,
+    "rate": 0.325,
+    "brier": 0.8227270066733864,
+    "log_loss": 1.629146782236193
+  },
+  "rotated": {
+    "n": 40,
+    "mean_max_prob": 0.5575514649098438,
+    "letters": {
+      "A": 32,
+      "B": 1,
+      "C": 2,
+      "D": 0,
+      "E": 5
+    },
+    "choices": {
+      "desert dunes": 7,
+      "glacier valley": 6,
+      "erupting volcano": 16,
+      "city at night": 6,
+      "forest waterfall": 5
+    },
+    "distinct_letters": 4,
+    "distinct_scenes": 5,
+    "letter_entropy_bits": 0.981687083026442,
+    "scene_entropy_bits": 2.1649112214500144,
+    "greedy": {
+      "valid": 0,
+      "coverage": 0.0,
+      "agreed": 0,
+      "agreement": null,
+      "hits": 0,
+      "rate": null
+    },
+    "hits": 9,
+    "misses": 31,
+    "rate": 0.225,
+    "brier": 0.9510976979598371,
+    "log_loss": 1.9522376184397594
+  },
+  "paired": {
+    "n": 40,
+    "both": 5,
+    "original_only": 8,
+    "rotated_only": 4,
+    "neither": 23,
+    "difference": -0.1,
+    "same_letter": 27,
+    "same_scene": 5,
+    "same_letter_rate": 0.675,
+    "same_scene_rate": 0.125
+  },
+  "neutral": {
+    "n": 40,
+    "mean_max_prob": 0.5395741601873373,
+    "letters": {
+      "A": 36,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 4
+    },
+    "choices": {
+      "desert dunes": 7,
+      "glacier valley": 9,
+      "erupting volcano": 8,
+      "city at night": 8,
+      "forest waterfall": 8
+    },
+    "distinct_letters": 2,
+    "distinct_scenes": 5,
+    "letter_entropy_bits": 0.4689955935892812,
+    "scene_entropy_bits": 2.3174078582027615,
+    "greedy": {
+      "valid": 0,
+      "coverage": 0.0,
+      "agreed": 0,
+      "agreement": null
+    },
+    "min_max_prob": 0.3017230701838497,
+    "median_max_prob": 0.5623263032521488,
+    "max_max_prob": 0.8037107109645252,
+    "at_least_80": 1,
+    "at_least_90": 0,
+    "groups": {
+      "544183": {
+        "n": 5,
+        "mean_max_prob": 0.5563172166635801,
+        "letters": {
+          "A": 5,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0
+        },
+        "choices": {
+          "desert dunes": 1,
+          "glacier valley": 1,
+          "erupting volcano": 1,
+          "city at night": 1,
+          "forest waterfall": 1
+        },
+        "distinct_letters": 1,
+        "distinct_scenes": 5,
+        "letter_entropy_bits": -0.0,
+        "scene_entropy_bits": 2.321928094887362,
+        "greedy": {
+          "valid": 0,
+          "coverage": 0.0,
+          "agreed": 0,
+          "agreement": null
+        },
+        "min_max_prob": 0.4270543700105214,
+        "median_max_prob": 0.5687079732889683,
+        "max_max_prob": 0.6472900913295278,
+        "at_least_80": 0,
+        "at_least_90": 0
+      },
+      "665444": {
+        "n": 5,
+        "mean_max_prob": 0.5061526867172232,
+        "letters": {
+          "A": 5,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0
+        },
+        "choices": {
+          "desert dunes": 1,
+          "glacier valley": 1,
+          "erupting volcano": 1,
+          "city at night": 1,
+          "forest waterfall": 1
+        },
+        "distinct_letters": 1,
+        "distinct_scenes": 5,
+        "letter_entropy_bits": -0.0,
+        "scene_entropy_bits": 2.321928094887362,
+        "greedy": {
+          "valid": 0,
+          "coverage": 0.0,
+          "agreed": 0,
+          "agreement": null
+        },
+        "min_max_prob": 0.3837509365856298,
+        "median_max_prob": 0.5564268117592834,
+        "max_max_prob": 0.5851943956110088,
+        "at_least_80": 0,
+        "at_least_90": 0
+      },
+      "890715": {
+        "n": 5,
+        "mean_max_prob": 0.7222317713552573,
+        "letters": {
+          "A": 5,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0
+        },
+        "choices": {
+          "desert dunes": 1,
+          "glacier valley": 1,
+          "erupting volcano": 1,
+          "city at night": 1,
+          "forest waterfall": 1
+        },
+        "distinct_letters": 1,
+        "distinct_scenes": 5,
+        "letter_entropy_bits": -0.0,
+        "scene_entropy_bits": 2.321928094887362,
+        "greedy": {
+          "valid": 0,
+          "coverage": 0.0,
+          "agreed": 0,
+          "agreement": null
+        },
+        "min_max_prob": 0.5938074520108179,
+        "median_max_prob": 0.718904183677712,
+        "max_max_prob": 0.8037107109645252,
+        "at_least_80": 1,
+        "at_least_90": 0
+      },
+      "455369": {
+        "n": 5,
+        "mean_max_prob": 0.5552008416903652,
+        "letters": {
+          "A": 5,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0
+        },
+        "choices": {
+          "desert dunes": 1,
+          "glacier valley": 1,
+          "erupting volcano": 1,
+          "city at night": 1,
+          "forest waterfall": 1
+        },
+        "distinct_letters": 1,
+        "distinct_scenes": 5,
+        "letter_entropy_bits": -0.0,
+        "scene_entropy_bits": 2.321928094887362,
+        "greedy": {
+          "valid": 0,
+          "coverage": 0.0,
+          "agreed": 0,
+          "agreement": null
+        },
+        "min_max_prob": 0.41952603445184267,
+        "median_max_prob": 0.5872325511316272,
+        "max_max_prob": 0.6818211152013356,
+        "at_least_80": 0,
+        "at_least_90": 0
+      },
+      "563780": {
+        "n": 5,
+        "mean_max_prob": 0.5249055227931839,
+        "letters": {
+          "A": 5,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0
+        },
+        "choices": {
+          "desert dunes": 1,
+          "glacier valley": 1,
+          "erupting volcano": 1,
+          "city at night": 1,
+          "forest waterfall": 1
+        },
+        "distinct_letters": 1,
+        "distinct_scenes": 5,
+        "letter_entropy_bits": -0.0,
+        "scene_entropy_bits": 2.321928094887362,
+        "greedy": {
+          "valid": 0,
+          "coverage": 0.0,
+          "agreed": 0,
+          "agreement": null
+        },
+        "min_max_prob": 0.4268011760891588,
+        "median_max_prob": 0.5061172773163056,
+        "max_max_prob": 0.6540327585197201,
+        "at_least_80": 0,
+        "at_least_90": 0
+      },
+      "820083": {
+        "n": 5,
+        "mean_max_prob": 0.512317227103171,
+        "letters": {
+          "A": 5,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0
+        },
+        "choices": {
+          "desert dunes": 1,
+          "glacier valley": 1,
+          "erupting volcano": 1,
+          "city at night": 1,
+          "forest waterfall": 1
+        },
+        "distinct_letters": 1,
+        "distinct_scenes": 5,
+        "letter_entropy_bits": -0.0,
+        "scene_entropy_bits": 2.321928094887362,
+        "greedy": {
+          "valid": 0,
+          "coverage": 0.0,
+          "agreed": 0,
+          "agreement": null
+        },
+        "min_max_prob": 0.3017230701838497,
+        "median_max_prob": 0.5685540844447943,
+        "max_max_prob": 0.6611551376953125,
+        "at_least_80": 0,
+        "at_least_90": 0
+      },
+      "912412": {
+        "n": 5,
+        "mean_max_prob": 0.5680385660994114,
+        "letters": {
+          "A": 5,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0
+        },
+        "choices": {
+          "desert dunes": 1,
+          "glacier valley": 1,
+          "erupting volcano": 1,
+          "city at night": 1,
+          "forest waterfall": 1
+        },
+        "distinct_letters": 1,
+        "distinct_scenes": 5,
+        "letter_entropy_bits": -0.0,
+        "scene_entropy_bits": 2.321928094887362,
+        "greedy": {
+          "valid": 0,
+          "coverage": 0.0,
+          "agreed": 0,
+          "agreement": null
+        },
+        "min_max_prob": 0.5093988306717184,
+        "median_max_prob": 0.5682257947450143,
+        "max_max_prob": 0.6603638444332579,
+        "at_least_80": 0,
+        "at_least_90": 0
+      },
+      "755380": {
+        "n": 5,
+        "mean_max_prob": 0.37142944907650627,
+        "letters": {
+          "A": 1,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 4
+        },
+        "choices": {
+          "desert dunes": 0,
+          "glacier valley": 2,
+          "erupting volcano": 1,
+          "city at night": 1,
+          "forest waterfall": 1
+        },
+        "distinct_letters": 2,
+        "distinct_scenes": 4,
+        "letter_entropy_bits": 0.7219280948873623,
+        "scene_entropy_bits": 1.9219280948873623,
+        "greedy": {
+          "valid": 0,
+          "coverage": 0.0,
+          "agreed": 0,
+          "agreement": null
+        },
+        "min_max_prob": 0.3271761545544803,
+        "median_max_prob": 0.37090859186315417,
+        "max_max_prob": 0.43018811558282205,
+        "at_least_80": 0,
+        "at_least_90": 0
+      }
+    },
+    "constant_scene_groups": 0,
+    "constant_letter_groups": 7
+  },
+  "uniform_brier": 0.8,
+  "uniform_log_loss": 1.6094379124341003,
+  "uniform_max_prob": 0.2,
+  "scenes": [
+    "desert dunes",
+    "glacier valley",
+    "erupting volcano",
+    "city at night",
+    "forest waterfall"
+  ],
+  "receipt_sha256": {
+    "commitment.json": "0972d6dc7155a0d893173981420a3d08b775325379c1f4f7afa5ea33a69c9e6d",
+    "challenge-lock.json": "c5563060e27c32ea80df60d1a58a4a96367a84cb3ba45637828ac654d3ba4163"
+  },
+  "notes": [
+    "Descriptive only. The same 40 descriptions are used twice. Difference is rotated minus original as a proportion. The both field counts descriptions correct in both views.",
+    "Order contains zero-based scene indices at A through E. Read the field as text. Ties resolve to the earliest maximum.",
+    "Probabilities are conditional on the five letter logits. Brier sums five squared errors per item. Log loss uses natural logs.",
+    "Greedy coverage counts first tokens that become one uppercase A\u2013E after whitespace trimming. Accuracy and agreement use valid tokens only and are null without any.",
+    "Neutral prompts have no target. The maximum probabilities and descriptive counts at 80% and 90% measure probability concentration. Entropy uses observed choice frequencies. Eight distinct neutral prompts each have five cyclic views.",
+    "In CSV, remove one leading apostrophe from cue or greedy if present. It guards against active spreadsheet values and preserves literal leading apostrophes.",
+    "Digest agreement alone cannot prove custody, provenance or lock timing."
+  ]
+}
