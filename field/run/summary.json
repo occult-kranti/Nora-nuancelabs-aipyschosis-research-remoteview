@@ -1,0 +1,820 @@
+{
+  "archive": {
+    "first_option": 36,
+    "n": 240,
+    "methods": {
+      "TFIDF": {
+        "n": 240,
+        "hits": 78,
+        "misses": 162,
+        "mrr": 0.5573611111111111,
+        "by_rank": [
+          78,
+          48,
+          56,
+          30,
+          28
+        ],
+        "panels": [
+          27,
+          13,
+          23,
+          15
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 5,
+          "AC": 4,
+          "AD": 7,
+          "BA": 5,
+          "BC": 7,
+          "BD": 7,
+          "CA": 6,
+          "CB": 6,
+          "CD": 10,
+          "DA": 7,
+          "DB": 5,
+          "DC": 9
+        },
+        "twenty_way": {
+          "hits": 32,
+          "mrr": 0.2973684122107109
+        },
+        "copy_hits": 240,
+        "regrouped": {
+          "n": 100,
+          "mean": 86.84,
+          "q025": 78.475,
+          "median": 87.0,
+          "q975": 96.0,
+          "minimum": 74,
+          "maximum": 105
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 48.0148,
+          "q025": 34.0,
+          "median": 48.0,
+          "q975": 63.0,
+          "minimum": 23,
+          "maximum": 79
+        }
+      },
+      "BGE": {
+        "n": 240,
+        "hits": 78,
+        "misses": 162,
+        "mrr": 0.5504861111111111,
+        "by_rank": [
+          78,
+          45,
+          47,
+          39,
+          31
+        ],
+        "panels": [
+          20,
+          14,
+          27,
+          17
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 6,
+          "AC": 4,
+          "AD": 6,
+          "BA": 11,
+          "BC": 10,
+          "BD": 4,
+          "CA": 7,
+          "CB": 9,
+          "CD": 4,
+          "DA": 6,
+          "DB": 5,
+          "DC": 6
+        },
+        "twenty_way": {
+          "hits": 24,
+          "mrr": 0.2672696344619719
+        },
+        "copy_hits": 240,
+        "regrouped": {
+          "n": 100,
+          "mean": 79.87,
+          "q025": 69.475,
+          "median": 79.0,
+          "q975": 89.0,
+          "minimum": 66,
+          "maximum": 94
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 48.2342,
+          "q025": 34.0,
+          "median": 48.0,
+          "q975": 64.0,
+          "minimum": 22,
+          "maximum": 79
+        }
+      },
+      "BGE-fit": {
+        "n": 240,
+        "hits": 67,
+        "misses": 173,
+        "mrr": 0.5177777777777778,
+        "by_rank": [
+          67,
+          48,
+          47,
+          40,
+          38
+        ],
+        "panels": [
+          18,
+          11,
+          20,
+          18
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 6,
+          "AC": 6,
+          "AD": 5,
+          "BA": 5,
+          "BC": 8,
+          "BD": 6,
+          "CA": 3,
+          "CB": 7,
+          "CD": 6,
+          "DA": 6,
+          "DB": 3,
+          "DC": 6
+        },
+        "twenty_way": {
+          "hits": 24,
+          "mrr": 0.24457387523467247
+        },
+        "copy_hits": 240,
+        "regrouped": {
+          "n": 100,
+          "mean": 68.94,
+          "q025": 60.0,
+          "median": 69.0,
+          "q975": 79.52499999999999,
+          "minimum": 58,
+          "maximum": 83
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 48.2554,
+          "q025": 34.0,
+          "median": 48.0,
+          "q975": 63.0,
+          "minimum": 22,
+          "maximum": 73
+        }
+      },
+      "BGE-shuffle": {
+        "n": 240,
+        "hits": 60,
+        "misses": 180,
+        "mrr": 0.4959722222222222,
+        "by_rank": [
+          60,
+          50,
+          43,
+          46,
+          41
+        ],
+        "panels": [
+          16,
+          11,
+          17,
+          16
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 8,
+          "AC": 6,
+          "AD": 4,
+          "BA": 3,
+          "BC": 8,
+          "BD": 2,
+          "CA": 7,
+          "CB": 7,
+          "CD": 4,
+          "DA": 3,
+          "DB": 4,
+          "DC": 4
+        },
+        "twenty_way": {
+          "hits": 16,
+          "mrr": 0.21382746343998277
+        },
+        "copy_hits": 240,
+        "regrouped": {
+          "n": 100,
+          "mean": 62.4,
+          "q025": 51.9,
+          "median": 62.0,
+          "q975": 71.52499999999999,
+          "minimum": 48,
+          "maximum": 74
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 47.9912,
+          "q025": 34.0,
+          "median": 48.0,
+          "q975": 63.0,
+          "minimum": 22,
+          "maximum": 76
+        }
+      },
+      "Smol": {
+        "n": 240,
+        "hits": 66,
+        "misses": 174,
+        "mrr": 0.5238888888888888,
+        "by_rank": [
+          66,
+          56,
+          43,
+          48,
+          27
+        ],
+        "panels": [
+          17,
+          10,
+          21,
+          18
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 6,
+          "AC": 5,
+          "AD": 2,
+          "BA": 5,
+          "BC": 9,
+          "BD": 6,
+          "CA": 5,
+          "CB": 6,
+          "CD": 4,
+          "DA": 3,
+          "DB": 8,
+          "DC": 7
+        },
+        "twenty_way": {
+          "hits": 30,
+          "mrr": 0.2611300356133947
+        },
+        "copy_hits": 240,
+        "regrouped": {
+          "n": 100,
+          "mean": 71.87,
+          "q025": 63.475,
+          "median": 72.0,
+          "q975": 80.0,
+          "minimum": 60,
+          "maximum": 82
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 47.9574,
+          "q025": 34.0,
+          "median": 48.0,
+          "q975": 63.0,
+          "minimum": 26,
+          "maximum": 79
+        }
+      },
+      "Smol-fit": {
+        "n": 240,
+        "hits": 70,
+        "misses": 170,
+        "mrr": 0.5379861111111112,
+        "by_rank": [
+          70,
+          58,
+          44,
+          37,
+          31
+        ],
+        "panels": [
+          19,
+          13,
+          24,
+          14
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 4,
+          "AC": 7,
+          "AD": 4,
+          "BA": 7,
+          "BC": 10,
+          "BD": 7,
+          "CA": 7,
+          "CB": 5,
+          "CD": 3,
+          "DA": 3,
+          "DB": 7,
+          "DC": 6
+        },
+        "twenty_way": {
+          "hits": 23,
+          "mrr": 0.24738315434135866
+        },
+        "copy_hits": 240,
+        "regrouped": {
+          "n": 100,
+          "mean": 70.98,
+          "q025": 62.0,
+          "median": 71.0,
+          "q975": 79.52499999999999,
+          "minimum": 60,
+          "maximum": 83
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 47.9642,
+          "q025": 34.0,
+          "median": 48.0,
+          "q975": 63.0,
+          "minimum": 22,
+          "maximum": 79
+        }
+      },
+      "Smol-shuffle": {
+        "n": 240,
+        "hits": 70,
+        "misses": 170,
+        "mrr": 0.5292361111111111,
+        "by_rank": [
+          70,
+          53,
+          41,
+          33,
+          43
+        ],
+        "panels": [
+          18,
+          13,
+          25,
+          14
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 5,
+          "AC": 5,
+          "AD": 4,
+          "BA": 5,
+          "BC": 11,
+          "BD": 8,
+          "CA": 4,
+          "CB": 8,
+          "CD": 4,
+          "DA": 5,
+          "DB": 4,
+          "DC": 7
+        },
+        "twenty_way": {
+          "hits": 31,
+          "mrr": 0.2670247446016602
+        },
+        "copy_hits": 240,
+        "regrouped": {
+          "n": 100,
+          "mean": 72.74,
+          "q025": 64.0,
+          "median": 73.0,
+          "q975": 83.04999999999998,
+          "minimum": 61,
+          "maximum": 84
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 48.2508,
+          "q025": 34.0,
+          "median": 48.0,
+          "q975": 64.0,
+          "minimum": 24,
+          "maximum": 77
+        }
+      }
+    },
+    "contrasts": {
+      "BGE-fit": {
+        "gains": 18,
+        "losses": 29,
+        "both": 49,
+        "neither": 144,
+        "panel_change": [
+          -2,
+          -3,
+          -7,
+          1
+        ]
+      },
+      "Smol-fit": {
+        "gains": 20,
+        "losses": 16,
+        "both": 50,
+        "neither": 154,
+        "panel_change": [
+          2,
+          3,
+          3,
+          -4
+        ]
+      }
+    }
+  },
+  "control": {
+    "first_option": 16,
+    "n": 100,
+    "methods": {
+      "TFIDF": {
+        "n": 100,
+        "hits": 52,
+        "misses": 48,
+        "mrr": 0.6915,
+        "by_rank": [
+          52,
+          19,
+          9,
+          13,
+          7
+        ],
+        "panels": [
+          5,
+          8,
+          3,
+          6,
+          6,
+          7,
+          5,
+          4,
+          4,
+          4
+        ],
+        "reversed_changes": 23,
+        "by_pair": {
+          "AB": 24,
+          "BA": 28
+        },
+        "copy_hits": 100,
+        "regrouped": {
+          "n": 100,
+          "mean": 53.04,
+          "q025": 46.0,
+          "median": 53.0,
+          "q975": 59.0,
+          "minimum": 45,
+          "maximum": 62
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 19.9632,
+          "q025": 11.0,
+          "median": 20.0,
+          "q975": 30.0,
+          "minimum": 3,
+          "maximum": 40
+        }
+      },
+      "BGE": {
+        "n": 100,
+        "hits": 71,
+        "misses": 29,
+        "mrr": 0.8206666666666667,
+        "by_rank": [
+          71,
+          13,
+          8,
+          6,
+          2
+        ],
+        "panels": [
+          7,
+          9,
+          4,
+          7,
+          8,
+          5,
+          9,
+          9,
+          5,
+          8
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 36,
+          "BA": 35
+        },
+        "copy_hits": 100,
+        "regrouped": {
+          "n": 100,
+          "mean": 66.49,
+          "q025": 61.475,
+          "median": 67.0,
+          "q975": 71.52499999999999,
+          "minimum": 60,
+          "maximum": 73
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 20.036,
+          "q025": 10.0,
+          "median": 20.0,
+          "q975": 31.0,
+          "minimum": 4,
+          "maximum": 41
+        }
+      },
+      "BGE-fit": {
+        "n": 100,
+        "hits": 60,
+        "misses": 40,
+        "mrr": 0.7524999999999998,
+        "by_rank": [
+          60,
+          18,
+          12,
+          5,
+          5
+        ],
+        "panels": [
+          6,
+          8,
+          4,
+          6,
+          7,
+          5,
+          7,
+          8,
+          4,
+          5
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 32,
+          "BA": 28
+        },
+        "copy_hits": 100,
+        "regrouped": {
+          "n": 100,
+          "mean": 59.73,
+          "q025": 54.0,
+          "median": 60.0,
+          "q975": 66.52499999999999,
+          "minimum": 52,
+          "maximum": 68
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 20.0808,
+          "q025": 11.0,
+          "median": 20.0,
+          "q975": 31.0,
+          "minimum": 4,
+          "maximum": 41
+        }
+      },
+      "BGE-shuffle": {
+        "n": 100,
+        "hits": 54,
+        "misses": 46,
+        "mrr": 0.703,
+        "by_rank": [
+          54,
+          18,
+          9,
+          10,
+          9
+        ],
+        "panels": [
+          7,
+          8,
+          3,
+          6,
+          6,
+          3,
+          8,
+          7,
+          2,
+          4
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 28,
+          "BA": 26
+        },
+        "copy_hits": 100,
+        "regrouped": {
+          "n": 100,
+          "mean": 54.14,
+          "q025": 47.475,
+          "median": 54.0,
+          "q975": 60.04999999999998,
+          "minimum": 46,
+          "maximum": 64
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 19.9818,
+          "q025": 11.0,
+          "median": 20.0,
+          "q975": 30.0,
+          "minimum": 3,
+          "maximum": 44
+        }
+      },
+      "Smol": {
+        "n": 100,
+        "hits": 38,
+        "misses": 62,
+        "mrr": 0.6048333333333332,
+        "by_rank": [
+          38,
+          24,
+          16,
+          15,
+          7
+        ],
+        "panels": [
+          6,
+          1,
+          1,
+          6,
+          6,
+          6,
+          4,
+          4,
+          3,
+          1
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 19,
+          "BA": 19
+        },
+        "copy_hits": 100,
+        "regrouped": {
+          "n": 100,
+          "mean": 42.0,
+          "q025": 37.0,
+          "median": 42.0,
+          "q975": 49.52499999999999,
+          "minimum": 34,
+          "maximum": 51
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 20.0566,
+          "q025": 11.0,
+          "median": 20.0,
+          "q975": 30.0,
+          "minimum": 6,
+          "maximum": 38
+        }
+      },
+      "Smol-fit": {
+        "n": 100,
+        "hits": 33,
+        "misses": 67,
+        "mrr": 0.562,
+        "by_rank": [
+          33,
+          24,
+          15,
+          12,
+          16
+        ],
+        "panels": [
+          3,
+          1,
+          1,
+          7,
+          5,
+          5,
+          4,
+          2,
+          3,
+          2
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 16,
+          "BA": 17
+        },
+        "copy_hits": 100,
+        "regrouped": {
+          "n": 100,
+          "mean": 38.56,
+          "q025": 31.0,
+          "median": 39.0,
+          "q975": 46.0,
+          "minimum": 28,
+          "maximum": 47
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 19.9434,
+          "q025": 11.0,
+          "median": 20.0,
+          "q975": 30.0,
+          "minimum": 5,
+          "maximum": 38
+        }
+      },
+      "Smol-shuffle": {
+        "n": 100,
+        "hits": 34,
+        "misses": 66,
+        "mrr": 0.5605,
+        "by_rank": [
+          34,
+          18,
+          21,
+          13,
+          14
+        ],
+        "panels": [
+          5,
+          1,
+          2,
+          7,
+          5,
+          5,
+          4,
+          3,
+          1,
+          1
+        ],
+        "reversed_changes": 0,
+        "by_pair": {
+          "AB": 17,
+          "BA": 17
+        },
+        "copy_hits": 100,
+        "regrouped": {
+          "n": 100,
+          "mean": 37.32,
+          "q025": 28.95,
+          "median": 38.0,
+          "q975": 42.52499999999999,
+          "minimum": 27,
+          "maximum": 45
+        },
+        "random_alignment": {
+          "n": 5000,
+          "mean": 19.9772,
+          "q025": 11.0,
+          "median": 20.0,
+          "q975": 30.0,
+          "minimum": 6,
+          "maximum": 38
+        }
+      }
+    },
+    "contrasts": {
+      "BGE-fit": {
+        "gains": 4,
+        "losses": 15,
+        "both": 56,
+        "neither": 25,
+        "panel_change": [
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          -1,
+          -3
+        ]
+      },
+      "Smol-fit": {
+        "gains": 5,
+        "losses": 10,
+        "both": 28,
+        "neither": 57,
+        "panel_change": [
+          -3,
+          0,
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          0,
+          1
+        ]
+      }
+    }
+  }
+}

@@ -4,7 +4,7 @@ from pathlib import Path
 os.environ.update(HF_HUB_OFFLINE='1',TOKENIZERS_PARALLELISM='false')
 from extract import HERE,corpus
 from sources import digest
-def encode(name,inputs,root,out):
+def encode(name,inputs,root,out,extractor=corpus):
     import torch
     import numpy as np
     from transformers import AutoTokenizer,AutoModel
@@ -16,7 +16,7 @@ def encode(name,inputs,root,out):
         if digest((weights/k).read_bytes())!=h:raise ValueError('Checkpoint mismatch '+k)
     tokenizer=AutoTokenizer.from_pretrained(weights,local_files_only=True,trust_remote_code=False)
     model=AutoModel.from_pretrained(weights,torch_dtype=torch.float32,use_safetensors=True,local_files_only=True,trust_remote_code=False).eval()
-    texts,audit=corpus(inputs)
+    texts,audit=extractor(inputs)
     out.mkdir(exist_ok=True,parents=True)
     audit_file=out/'manifest.json'
     if audit_file.exists():assert json.loads(audit_file.read_text())==json.loads(json.dumps(audit))
